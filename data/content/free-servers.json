@@ -2794,6 +2794,56 @@
      "description": "List the newest US federal disaster declarations nationwide or for a specific state, sorted newest first, with incident types, declaration dates, declared aid programs, and FEMA.gov links."
     }
    ]
+  },
+  {
+   "repo": "sec-edgar-filings-10k-8k-mcp",
+   "topic": "SEC EDGAR company filings, Form 4 insider trades, and XBRL financials",
+   "name": "SEC EDGAR Filings, Form 4 & XBRL",
+   "tagline": "Search U.S. public companies on SEC EDGAR, fetch recent 10-K, 10-Q, and 8-K filings with decoded event items, parse Form 4 insider trade XML, and compare audited US-GAAP XBRL financials across up to five companies.",
+   "knows": [
+    "Every SEC-registered U.S. public company ticker, 10-digit CIK, SIC code, industry, exchange, and fiscal year end from official SEC EDGAR submissions.",
+    "Recent 10-K, 10-Q, 8-K, and DEF 14A filings with accession numbers, decoded 8-K item descriptions, direct EDGAR document links, and parsed Form 4 insider buy/sell/grant XML transactions.",
+    "Audited US-GAAP XBRL financial facts from data.sec.gov, including revenue, net income, operating income, assets, liabilities, cash, diluted EPS, and derived margins across annual or quarterly periods."
+   ],
+   "sources": "Official U.S. SEC EDGAR public APIs on sec.gov and data.sec.gov (company_tickers.json, submissions, XBRL companyfacts, and Form 4 XML archives), read live at call time. No key.",
+   "hosted_url": "https://sec-edgar-filings-10k-8k-mcp.lipmichal.workers.dev/mcp",
+   "repo_url": "https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp",
+   "npm": null,
+   "tools_checked": "2026-12-02",
+   "added": "2026-12-02",
+   "money_site": null,
+   "prompts": [
+    "Pull Apple's latest 10-K and 8-K filings from SEC EDGAR and list any decoded 8-K event items.",
+    "Show the latest Form 4 insider trades for AAPL, including executive names, share counts, and dollar values.",
+    "Compare AAPL, MSFT, and NVDA on latest 10-K revenue, net income, operating margin, and cash from SEC XBRL."
+   ],
+   "tools": [
+    {
+     "name": "sec_company_search",
+     "title": "Search SEC EDGAR companies",
+     "description": "Search U.S. SEC EDGAR registered companies by ticker symbol (AAPL, MSFT), company name (Apple, Nvidia), or 10-digit CIK. Returns matching CIKs, tickers, EDGAR URLs, and optional full company profile (SIC, industry, exchange, category, fiscal year end, business address)."
+    },
+    {
+     "name": "sec_company_filings",
+     "title": "Get SEC company filings (10-K, 10-Q, 8-K)",
+     "description": "Retrieve recent official SEC EDGAR filings for a public company by ticker or 10-digit CIK. Filter by form types (10-K, 10-Q, 8-K), start_date, and end_date. Returns filing dates, report dates, accession numbers, decoded 8-K item descriptions, and direct SEC EDGAR document URLs."
+    },
+    {
+     "name": "sec_insider_trades",
+     "title": "Get Form 4 insider trading filings",
+     "description": "Retrieve recent SEC Form 4 insider trading filings for a company by ticker or CIK, and parse the top Form 4 XML documents to extract insider names, officer/director roles, transaction dates, buy/sell/grant codes, share counts, prices, and total transaction values."
+    },
+    {
+     "name": "sec_xbrl_financials",
+     "title": "Get SEC XBRL financial facts",
+     "description": "Query official audited US-GAAP XBRL financial facts from data.sec.gov for a company by ticker or CIK. Supports preset metrics (summary, revenue, net_income, operating_income, assets, liabilities, cash, stockholders_equity, eps_diluted) or any custom US-GAAP concept tag across annual 10-K or quarterly 10-Q filings."
+    },
+    {
+     "name": "sec_filing_compare",
+     "title": "Compare SEC XBRL financials across companies",
+     "description": "Compare 2 to 5 U.S. public companies side by side on their latest SEC EDGAR 10-K or 10-Q XBRL financials, including revenue, net income, operating income, total assets, cash, diluted EPS, net profit margin %, operating margin %, and metric leaders."
+    }
+   ]
   }
  ]
 }

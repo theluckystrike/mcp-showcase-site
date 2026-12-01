@@ -16,7 +16,7 @@ export const CONTENT_REVIEWED = '2026-10-30';
 export const PAGE_MODIFIED: Record<string, string> = {
   '/services/': '2026-11-27',
   '/services/sample-audit/': '2026-11-27',
-  '/free-servers/': '2026-11-27',
+  '/free-servers/': '2026-12-02',
   '/terms/': '2026-11-02',
   '/check/': '2026-11-27',
   '/readiness/': '2026-11-27',
