@@ -14,6 +14,7 @@ import { upsell } from '../../data/content';
 import UpsellBand from '../../components/UpsellBand.astro';
 import JobCard from '../../components/JobCard.astro';
 import { seo, jobsForServer } from '../../data/pages';
+import { PAGE_MODIFIED } from '../../data/schema';
 import { freeServerPathFor } from '../../data/freeServers';
 import { liveAnswersForServer } from '../../data/canClaudeLive';
 
@@ -42,7 +43,8 @@ const seoMeta = seo(`/servers/${s.id}/`, { title: `${s.name} for Claude and Chat
 // servers and the bundle-only office-suite. Use the description built from catalog price data. Keep the sitemap title.
 // A sentence ends at . ! or ? followed by a space or the end, so "4.50" and ".ics" don't cut it short.
 const firstSentence = (s.plain.match(/^.+?[.!?](?=\s|$)/)?.[0] ?? '').trim();
-const meta = { ...seoMeta, description: firstSentence && (metaBase + ' ' + firstSentence).length <= 160 ? `${metaBase} ${firstSentence}` : metaBase };
+const fallbackDesc = firstSentence && (metaBase + ' ' + firstSentence).length <= 160 ? `${metaBase} ${firstSentence}` : metaBase;
+const meta = { ...seoMeta, description: PAGE_MODIFIED[`/servers/${s.id}/`] ? seoMeta.description : fallbackDesc };
 const afterCase = single
   ? upsell('server', 'after_case', { copy: `Doing this every week? Pro removes the free-tier limit for $${s.priceUsd}, once.`, cta_url: buy('after_case') }, vars)
   : { copy: `${s.name} is free. Pro on the other ${paidCount} paid servers: $${bundlePrice()} once.`, cta_url: bundle('after_case') };

@@ -4,7 +4,6 @@ import { brand } from '../config/brand';
 import { getServers, stats, bundlePrice } from '../data/servers';
 import { pagesOfType } from '../data/pages';
 import { COMPARISONS } from '../data/compare';
-import { CONTENT_REVIEWED } from '../data/schema';
 import { getFreeServers } from '../data/freeServers';
 import { getReadiness, readinessPublished } from '../data/readiness';
 import { getRData } from '../data/readinessServers';
@@ -13,16 +12,17 @@ export const GET: APIRoute = ({ site }) => {
   const u = (p: string) => new URL(p, site).href;
   const st = stats();
   const servers = getServers();
+  const freeServers = getFreeServers();
   const line = (s: (typeof servers)[number]) =>
     `- [${s.name}](${u(`/servers/${s.id}/`)}): ${s.tagline.replace(/\s+/g, ' ')} (${s.satellite ? 'free calculator, hosted URL' : `${s.hosted ? 'hosted URL' : 'local install'}, ${s.bundleOnly ? `bundle $${bundlePrice()}` : s.paid ? `free tier, Pro $${s.priceUsd} once` : 'free'}`})`;
   const lines = [
     `# ${brand.name}`,
     '',
     `> ${brand.tagline} ${st.servers} MCP servers make real files (PDF invoices, Word, Excel, reports) from Claude, Cursor and any MCP client.`,
-    `> ${st.hosted} servers run at one hosted URL: free token, no account, 600 calls an hour, valid 30 days.`,
-    `> Every server has a free tier. Pro is $${brand.pricing.serverUsd} once per server, or $${bundlePrice()} once for all ${st.paid} paid servers. No subscription.`,
-    `> Open source (MIT). Also ${st.satellites} free calculator servers.`,
-    `> Full catalog with every tool, price and connect URL: ${u('/llms-full.txt')}. Last reviewed: ${CONTENT_REVIEWED}.`,
+    `> ${st.hosted} office servers run at one hosted URL with a free token (no account, 600 calls an hour, valid 30 days). Every server has a free tier. Pro is $${brand.pricing.serverUsd} once per server, or $${bundlePrice()} once for all ${st.paid} paid servers (${u('/pricing/')}). No subscription.`,
+    `> Also ${freeServers.length} free hosted live-data MCP servers at ${u('/free-servers/')} (paste one URL, no token, no account) and ${st.satellites} free calculator servers.`,
+    `> Free MCP store-readiness checker at ${u('/check/')} (and live MCP endpoint ${brand.backend.origin}/stamp/mcp) plus the November 2026 State of MCP study (${u('/state-of-mcp-2026-11/')}) and paid Readiness Audit ($490) or Store Launch ($4,900) services (${u('/services/')}).`,
+    `> Open source (MIT). Full catalog with every tool, price, free server and service: ${u('/llms-full.txt')}. Last reviewed: 2026-12-01.`,
     '',
     '## Jobs',
     ...pagesOfType('use-case').map((p) => `- [${p.h1}](${u(p.path)}): ${p.meta_description} Server: ${p.servers.join(', ')}.`),
@@ -38,12 +38,13 @@ export const GET: APIRoute = ({ site }) => {
     ...servers.filter((s) => s.satellite).map(line),
     '',
     '## Free live-data servers (no token)',
-    `- [Free live-data MCP servers](${u('/free-servers/')}): paste one URL, no token, no account.`,
-    ...getFreeServers().map((f) => `- [${f.h1}](${u(f.path)}): ${f.tagline} Hosted URL: ${f.hostedUrl}`),
+    `- [All ${freeServers.length} free hosted live-data MCP servers](${u('/free-servers/')}): paste one URL in Claude, ChatGPT or Cursor, no token and no account.`,
+    ...freeServers.map((f) => `- [${f.h1}](${u(f.path)}): ${f.tagline} Hosted URL: ${f.hostedUrl}`),
     '',
-    '## McpStamp Check',
-    `- [McpStamp Check](${u('/check/')}): free check for any remote MCP server URL. Score 0-100, grade A-F, readiness for Claude, ChatGPT, Gemini and the MCP Registry, and the fix for each failed check. JSON API: ${u('/api/check')}?url=<https MCP URL>. README badge: ${u('/badge')}?url=<https MCP URL>.`,
+    '## McpStamp Check and store readiness',
+    `- [McpStamp Check](${u('/check/')}): free store-readiness check for any remote MCP server URL. Score 0-100, grade A-F, readiness for Claude, ChatGPT, Gemini and the MCP Registry, and the exact fix for each failed check. Live MCP endpoint: ${brand.backend.origin}/stamp/mcp. JSON API: ${u('/api/check')}?url=<https MCP URL>. README badge: ${u('/badge')}?url=<https MCP URL>.`,
     `- [Services](${u('/services/')}): paid help from the maintainer. Readiness Audit $490, Store Launch for Claude, ChatGPT, Gemini and the MCP Registry $4,900 (one store $1,900), custom MCP server from $4,500, Care plan $490 a month.`,
+    `- [Sample Readiness Audit](${u('/services/sample-audit/')}): real redacted example of the $490 Readiness Audit deliverable with per-store pass/fail checks, JSON-RPC and OAuth fixes, and re-test evidence.`,
     ...(getRData()?.rows.length ? [
       `- [State of MCP readiness, November 2026](${u('/state-of-mcp-2026-11/')}): study of ${getRData()!.population.toLocaleString('en-US')} registry MCP servers that responded on 2 November 2026. 28.9% were ready for all four stores; the top blocker is missing ChatGPT tool hints (10,372 servers).`,
       `- [MCP server readiness reports](${u('/r/')}): ${getRData()!.rows.length.toLocaleString('en-US')} public reports, one per server at ${u('/r/')}<slug>/ (registry name lowercased, non-alphanumerics as hyphens). Score, grade, store readiness and fixes.`,
