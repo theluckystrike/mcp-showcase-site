@@ -3249,6 +3249,156 @@
           "description": "Map a 12-character stock or bond ISIN (ISO 6166) or an 8- or 11-character bank SWIFT/BIC code (ISO 9362) to its official GLEIF LEI corporate record."
         }
       ]
+    },
+    {
+      "repo": "us-treasury-fiscal-data-mcp",
+      "topic": "U.S. national debt, Treasury interest rates, official exchange rates, federal revenue and outlays, and securities auctions",
+      "name": "U.S. Treasury Fiscal Data",
+      "tagline": "Query live U.S. Treasury Fiscal Data for daily national debt to the penny, monthly Treasury interest rates, official IRS reporting exchange rates, federal revenue and outlays, and Treasury auction results.",
+      "knows": [
+        "Daily U.S. national debt records from Debt to the Penny alongside monthly average interest rates on Treasury Bills, Notes, Bonds, and TIPS.",
+        "Official U.S. Treasury Reporting Rates of Exchange (foreign currency units per USD) for federal financial reporting, IRS tax compliance, and cross-border accounting.",
+        "Monthly Treasury Statement summaries of federal gross receipts, outlays, and deficits plus Treasury securities auction results with CUSIP, high yield, and bid-to-cover ratios."
+      ],
+      "sources": "Official U.S. Department of the Treasury Fiscal Data API v1 and v2 on api.fiscaldata.treasury.gov, read live at call time. No key.",
+      "hosted_url": "https://us-treasury-fiscal-data-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/us-treasury-fiscal-data-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-02",
+      "added": "2026-12-02",
+      "money_site": null,
+      "prompts": [
+        "Show the latest five daily U.S. national debt records from Debt to the Penny.",
+        "Look up the latest official U.S. Treasury reporting exchange rates for Canada, Japan, and the Euro Zone.",
+        "List recent 10-Year Treasury Note auction results with CUSIP, high yield, and bid-to-cover ratio."
+      ],
+      "tools": [
+        {
+          "name": "get_national_debt",
+          "title": "Get U.S. national debt to the penny",
+          "description": "Fetch daily U.S. national debt records from the Treasury Debt to the Penny dataset, sorted newest first. Returns debt held by the public, intragovernmental holdings, and total public debt outstanding."
+        },
+        {
+          "name": "get_treasury_interest_rates",
+          "title": "Get Treasury average interest rates",
+          "description": "Query monthly average interest rates on U.S. Treasury marketable and non-marketable securities such as Treasury Bills, Treasury Notes, Treasury Bonds, and TIPS."
+        },
+        {
+          "name": "get_treasury_exchange_rates",
+          "title": "Get Treasury official exchange rates",
+          "description": "Look up official U.S. Treasury Reporting Rates of Exchange (foreign currency units per USD) used for federal financial reporting, tax compliance, and cross-border accounting."
+        },
+        {
+          "name": "get_federal_revenue_spending",
+          "title": "Get federal monthly revenue and outlays",
+          "description": "Retrieve Monthly Treasury Statement (Table 1) summaries of U.S. federal government gross receipts, gross outlays, and monthly deficit or surplus."
+        },
+        {
+          "name": "get_treasury_securities_auctions",
+          "title": "Get Treasury securities auction results",
+          "description": "Query U.S. Treasury securities auction announcements and results by security type, term, CUSIP, or issue date range. Returns CUSIP, issue and maturity dates, interest rate, high yield, offering amount, and bid-to-cover ratio."
+        }
+      ]
+    },
+    {
+      "repo": "crossref-doi-scholarly-metadata-mcp",
+      "topic": "Crossref DOI resolution, scholarly bibliographic metadata, academic journals, and Open Funder Registry grant search",
+      "name": "Crossref DOI & Scholarly Metadata",
+      "tagline": "Resolve any DOI to full Crossref bibliographic metadata, search scholarly works and academic journals, and trace grant-funded papers through the Open Funder Registry.",
+      "knows": [
+        "Full DOI resolution returning title, authors, ORCIDs, publisher, journal, publication date, citation count, license links, funding awards, and abstracts.",
+        "Scholarly work and academic journal search across Crossref records with publication type, date filters, ISSNs, subject areas, and DOI volume counts.",
+        "Open Funder Registry lookups by agency name or acronym plus filtered lists of scholarly works funded by a specific Funder Registry ID."
+      ],
+      "sources": "Official Crossref REST API v1 on api.crossref.org, read live at call time. No key.",
+      "hosted_url": "https://crossref-doi-scholarly-metadata-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/crossref-doi-scholarly-metadata-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-02",
+      "added": "2026-12-02",
+      "money_site": null,
+      "prompts": [
+        "Resolve DOI 10.1038/nature12373 and return the title, authors, journal, citation count, and license.",
+        "Search Crossref for recent peer-reviewed journal articles on large language model evaluation published since 2025.",
+        "Find the Open Funder Registry ID for the National Science Foundation and list five recent papers it funded."
+      ],
+      "tools": [
+        {
+          "name": "resolve_doi",
+          "title": "Resolve DOI to Crossref metadata",
+          "description": "Resolve a bare DOI (e.g. \"10.1038/nature12373\") or DOI URL to its full Crossref bibliographic record including title, authors, ORCIDs, publisher, journal, publication date, citation count, licenses, funders, and abstract."
+        },
+        {
+          "name": "search_works",
+          "title": "Search Crossref scholarly works",
+          "description": "Search scholarly articles, proceedings, books, and datasets in Crossref by free-text query with optional Crossref filters (such as type:journal-article,from-pub-date:2024) and sort order."
+        },
+        {
+          "name": "search_journals",
+          "title": "Search Crossref journals",
+          "description": "Search academic journals registered in Crossref by title or keyword. Returns journal title, publisher, ISSNs, subject areas, and DOI volume counts."
+        },
+        {
+          "name": "search_funders",
+          "title": "Search Open Funder Registry",
+          "description": "Search research funding bodies in the Crossref Open Funder Registry by agency name or acronym. Returns Funder ID, canonical name, alternate names, location, and URI."
+        },
+        {
+          "name": "get_funder_works",
+          "title": "List works funded by a Crossref funder",
+          "description": "Retrieve scholarly works associated with a specific Crossref Funder Registry ID (e.g. \"100000001\" for National Science Foundation), with optional keyword, filter, and sort parameters."
+        }
+      ]
+    },
+    {
+      "repo": "usaspending-federal-contracts-grants-mcp",
+      "topic": "U.S. federal contracts, grants, agency budgets, prime contractor rankings, and NAICS GovCon procurement spending",
+      "name": "USAspending Federal Contracts & Grants",
+      "tagline": "Search live U.S. federal contracts, grants, IDVs, agency budgets, prime contractor rankings, and 6-digit NAICS procurement totals from USAspending.gov.",
+      "knows": [
+        "Live search across U.S. federal contracts, grants, IDVs, loans, and direct payments filtered by keyword, recipient, agency, NAICS code, state, dollar range, and dates.",
+        "Full structured award records covering total obligations, outlays, contract ceiling, period of performance, recipient UEI, awarding offices, and set-aside competition metadata.",
+        "Federal agency budget comparisons, top prime contractor and grantee rankings, and 6-digit NAICS sector spending totals for GovCon market sizing."
+      ],
+      "sources": "Official USAspending.gov API v2 on api.usaspending.gov, served live over an E2B Node 22 sandbox endpoint at call time. No key.",
+      "hosted_url": "https://3000-ifn3p4xipduica657cjqb.e2b.app/mcp",
+      "repo_url": "https://github.com/theluckystrike/usaspending-federal-contracts-grants-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-02",
+      "added": "2026-12-02",
+      "money_site": null,
+      "prompts": [
+        "Search the largest Department of Defense cybersecurity contracts awarded in Virginia over the last year.",
+        "Compare top U.S. federal agencies by budget authority and show outlays for NASA.",
+        "Rank the top federal prime contractors under NAICS 541512 for computer systems design services."
+      ],
+      "tools": [
+        {
+          "name": "usaspending_search_awards",
+          "title": "Search federal contracts and grants",
+          "description": "Search live U.S. federal contracts, grants, IDVs, loans, and direct payments on USAspending.gov by keyword, recipient name, awarding agency (e.g. \"DOD\", \"HHS\", \"VA\", \"NASA\", \"DHS\"), NAICS codes, state, dollar range, and date range."
+        },
+        {
+          "name": "usaspending_award_detail",
+          "title": "Get federal award details",
+          "description": "Retrieve full structured details for a specific federal contract, grant, or IDV using its generated_unique_award_id (returned by usaspending_search_awards), including total obligations, outlays, contract ceiling, period of performance, recipient UEI and business categories, awarding/funding offices, and NAICS/PSC/set-aside competition metadata."
+        },
+        {
+          "name": "usaspending_agency_spending",
+          "title": "Get federal agency spending and budgets",
+          "description": "Compare top U.S. federal agencies by budget authority (when agency is omitted) or inspect one agency profile with budgetary resources, obligations, outlays, multi-year trend, and fiscal-year award totals (accepts abbreviations like \"DOD\", \"HHS\", \"VA\", \"NASA\", \"DHS\", \"GSA\", \"TREAS\" or 3-digit toptier codes like \"097\")."
+        },
+        {
+          "name": "usaspending_top_recipients",
+          "title": "Get top federal contractors and grant recipients",
+          "description": "Rank the largest U.S. federal prime contractors or grant recipients by obligated dollars over a time window, with optional filters for award category, agency, keywords, NAICS codes, and state."
+        },
+        {
+          "name": "usaspending_naics_spending",
+          "title": "Get federal contract spending by NAICS sector",
+          "description": "Rank U.S. federal contract obligations by 6-digit NAICS industry code to size GovCon markets, identify top procurement categories for an agency, or measure sector spending in a state."
+        }
+      ]
     }
   ]
 }

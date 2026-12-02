@@ -133,6 +133,21 @@ export const PAGE_MODIFIED: Record<string, string> = {
   '/use-cases/tailored-resume-and-cover-letter/': '2026-12-02',
   '/use-cases/resize-and-compress-images/': '2026-12-02',
   '/developers/hosted-endpoints/': '2026-12-02',
+  '/compare/': '2026-12-02',
+  '/compare/zapier-mcp/': '2026-12-02',
+  '/compare/composio/': '2026-12-02',
+  '/compare/quickbooks-and-xero-mcp/': '2026-12-02',
+  '/tools/lease-amortization-schedule/': '2026-12-02',
+  '/tools/macrs-depreciation-calculator/': '2026-12-02',
+  '/tools/mileage-log-template/': '2026-12-02',
+  '/tools/dunning-letter-generator/': '2026-12-02',
+  '/categories/web-dev/': '2026-12-02',
+  '/categories/calculators/': '2026-12-02',
+  '/servers/amortization/': '2026-12-02',
+  '/servers/asset-register/': '2026-12-02',
+  '/servers/clauses/': '2026-12-02',
+  '/servers/purchase-requisition/': '2026-12-02',
+  '/servers/work-order/': '2026-12-02',
 };
 export const modifiedFor = (path: string): string => PAGE_MODIFIED[path] ?? rReportLastmodForPath(path) ?? CONTENT_REVIEWED;
 
