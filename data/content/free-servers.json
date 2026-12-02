@@ -2994,6 +2994,106 @@
           "description": "Retrieve live ClinicalTrials.gov registry metadata, API version, latest data timestamp, total registered studies, and global counts by overall status, phase, and study type. Optionally computes a live filtered count for a condition, sponsor, or phase."
         }
       ]
+    },
+    {
+      "repo": "cisa-kev-nvd-cve-vulnerability-mcp",
+      "topic": "CISA KEV Known Exploited Vulnerabilities and NIST NVD CVE 2.0 intelligence",
+      "name": "CISA KEV & NIST NVD CVE",
+      "tagline": "Search the live CISA Known Exploited Vulnerabilities Catalog and NIST NVD CVE 2.0 database for CVSS scores, ransomware flags, vendor exposure, and federal patch deadlines.",
+      "knows": [
+        "Live CISA Known Exploited Vulnerabilities (KEV) Catalog filterable by keyword, vendor, product, CWE ID, ransomware campaign status, date added, and federal remediation due date.",
+        "Vendor KEV exposure breakdowns showing total exploited flaws, ransomware-linked counts, top affected products, common CWEs, and a cross-catalog vendor leaderboard.",
+        "Single-CVE lookups and filtered searches against the NIST NVD CVE 2.0 API with CVSS scores, vectors, CWEs, affected CPEs, references, and live CISA KEV cross-checks."
+      ],
+      "sources": "Official U.S. CISA Known Exploited Vulnerabilities JSON feed on cisa.gov and NIST National Vulnerability Database CVE 2.0 API on services.nvd.nist.gov, read live at call time. No key.",
+      "hosted_url": "https://cisa-kev-nvd-cve-vulnerability-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-02",
+      "added": "2026-12-02",
+      "money_site": null,
+      "prompts": [
+        "List CISA KEV vulnerabilities added in the last 30 days with vendor names, products, and federal patch due dates.",
+        "Look up CVE-2024-3094 in NIST NVD and check whether it appears in the CISA KEV Catalog.",
+        "Rank the top 10 vendors by CISA KEV count and show how many entries are tied to known ransomware campaigns."
+      ],
+      "tools": [
+        {
+          "name": "kev_search",
+          "title": "Search CISA KEV catalog",
+          "description": "Search the live CISA Known Exploited Vulnerabilities (KEV) Catalog by keyword, vendor, product, CWE ID, known ransomware campaign use, date added range, or due date."
+        },
+        {
+          "name": "kev_recent",
+          "title": "List recently added CISA KEV vulnerabilities",
+          "description": "Retrieve vulnerabilities recently added to the CISA Known Exploited Vulnerabilities (KEV) Catalog within a lookback window (1 to 365 days), sorted newest first with remediation due dates."
+        },
+        {
+          "name": "kev_by_vendor",
+          "title": "Analyze CISA KEV vulnerabilities by vendor",
+          "description": "Summarize CISA KEV exposure for a specific vendor (total KEVs, ransomware-linked count, top products, top CWEs, and latest CVEs) or omit vendor to list the top vendors ranked by KEV count."
+        },
+        {
+          "name": "cve_lookup",
+          "title": "Look up NVD CVE and CISA KEV status",
+          "description": "Look up a specific CVE identifier (e.g. CVE-2024-3094) in the NIST NVD CVE 2.0 API and automatically cross-reference whether it is actively exploited in the CISA KEV Catalog."
+        },
+        {
+          "name": "cve_search",
+          "title": "Search NIST NVD CVE 2.0 database",
+          "description": "Search live CVE records from the NIST NVD CVE 2.0 API by keyword, CVSS v3 severity, CWE ID, CISA KEV membership, or publication date range (up to 120 days)."
+        }
+      ]
+    },
+    {
+      "repo": "world-bank-macro-indicators-mcp",
+      "topic": "World Bank macroeconomic, fiscal, and ESG indicators across 200+ economies",
+      "name": "World Bank Macro & ESG Indicators",
+      "tagline": "Query live World Bank GDP, CPI inflation, unemployment, government debt, CO2 per capita, and trade indicators across more than 200 economies and regional aggregates.",
+      "knows": [
+        "Country macroeconomic, fiscal, and ESG snapshots covering GDP, GDP growth, GDP per capita, CPI inflation, unemployment, central government debt, CO2 emissions per capita, current account balance, trade share, and population.",
+        "Historical World Bank indicator time series and side-by-side comparisons for 2 to 15 countries or regional aggregates with ranked leaderboards.",
+        "Full World Development Indicators (WDI) catalog search with methodology notes plus country and regional filtering by ISO code, region, and income group."
+      ],
+      "sources": "Official World Bank Indicators REST API v2 on api.worldbank.org, read live at call time. No key.",
+      "hosted_url": "https://world-bank-macro-indicators-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/world-bank-macro-indicators-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-02",
+      "added": "2026-12-02",
+      "money_site": null,
+      "prompts": [
+        "Pull the latest World Bank macro and ESG snapshot for Germany, Japan, and the United States.",
+        "Compare GDP per capita, CPI inflation, and CO2 emissions per capita across the G7 economies using World Bank data.",
+        "Fetch the 10-year historical CPI inflation time series for Poland from the World Bank API."
+      ],
+      "tools": [
+        {
+          "name": "wb_country_macro",
+          "title": "Get country macroeconomic and ESG snapshot",
+          "description": "Fetch the latest available macroeconomic, fiscal, and ESG indicators for a country or regional aggregate (GDP, GDP growth, GDP per capita, CPI inflation, unemployment, central government debt % GDP, CO2 emissions per capita, current account balance % GDP, trade % GDP, and population) along with World Bank region and income classification."
+        },
+        {
+          "name": "wb_indicator_series",
+          "title": "Get World Bank indicator time series",
+          "description": "Fetch a historical time series for any World Bank indicator code (e.g. NY.GDP.MKTP.CD, FP.CPI.TOTL.ZG, EN.GHG.CO2.PC.CE.AR5) or friendly alias (gdp, gdp_growth, gdp_per_capita, inflation, unemployment, debt_pct_gdp, co2_per_capita, renewable_energy_pct, fdi_pct_gdp, population) for a country or aggregate."
+        },
+        {
+          "name": "wb_compare_countries",
+          "title": "Compare countries across macro and ESG indicators",
+          "description": "Compare 2 to 15 countries or regional aggregates side by side across 1 to 6 World Bank indicators (official codes or friendly aliases like gdp, inflation, unemployment, debt_pct_gdp, co2_per_capita) for either the latest available value or a specific year. Returns both a country matrix and ranked leaderboards per indicator."
+        },
+        {
+          "name": "wb_search_indicators",
+          "title": "Search World Bank WDI indicators",
+          "description": "Search the official World Bank World Development Indicators (WDI) catalog by keyword, topic name or ID (economy, climate, finance, trade, energy, fiscal, health, poverty), or retrieve full methodology notes for an exact indicator ID."
+        },
+        {
+          "name": "wb_search_countries",
+          "title": "Search World Bank countries and regions",
+          "description": "Search and filter 200+ World Bank economies and regional/income aggregates by name, ISO2/ISO3 code, geographic region, or World Bank income level (HIC, UMC, LMC, LIC)."
+        }
+      ]
     }
   ]
 }

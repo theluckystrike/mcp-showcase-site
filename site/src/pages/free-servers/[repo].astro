@@ -64,6 +64,11 @@ const answers = liveAnswersFor(s.repo);
           <p class="fs-label">Connector URL</p>
           <CopyCode code={s.hostedUrl} />
           <p class="muted mt-3 text-[.92rem]">Paste it as a custom connector in Claude, or add it to Claude Code, Cursor or VS Code. Setup for each is below.</p>
+          <div class="fs-hero-cta mt-5" data-cro="s1206-hero-cta">
+            <p class="text-[.88rem] leading-relaxed">
+              Shipping your own MCP server? Run the <a class="link" href="/check/" data-cta="check" data-cta-slot={`hero_${s.repo}`}>free readiness check</a>, book a <a class="link" href="/services/#audit" data-cta="audit" data-cta-slot={`hero_${s.repo}`}>$490 MCP Readiness Audit</a>, or upgrade to <a class="link" href="https://mcp.zovo.one/pricing" rel="noopener" data-cta="pro_hosted" data-cta-slot={`hero_${s.repo}`}>$19 Pro Hosted servers</a>.
+            </p>
+          </div>
         </div>
       </div>
     </div>
@@ -173,6 +178,7 @@ const answers = liveAnswersFor(s.repo);
     color: var(--text); background: var(--surface-solid); border: 1px solid var(--border-strong); border-bottom-width: 2px; border-radius: 2px; padding: .22rem .5rem .18rem; }
   .fs-tab-quiet { color: var(--muted); background: transparent; border-color: var(--border); border-bottom-width: 1px; }
   .fs-label { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); margin-bottom: .6rem; }
+  .fs-hero-cta { padding: .85rem 1rem; border: 1px solid var(--manila-2); background: var(--manila); border-radius: 3px; }
   .fs-band { background: var(--bg-2); border-block: 1px solid var(--border); }
   .fs-h3 { font-size: 1.1rem; font-weight: 650; }
   .fs-knows { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--text); }
