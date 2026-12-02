@@ -14,7 +14,7 @@ export const CONTENT_REVIEWED = '2026-10-30';
 
 /** Pages reviewed after CONTENT_REVIEWED: path -> date of their last real content change (WebPage dateModified + sitemap lastmod). */
 export const PAGE_MODIFIED: Record<string, string> = {
-  '/services/': '2026-11-27',
+  '/services/': '2026-12-02',
   '/services/sample-audit/': '2026-11-27',
   '/free-servers/': '2026-12-02',
   '/terms/': '2026-11-02',
@@ -60,6 +60,16 @@ export const PAGE_MODIFIED: Record<string, string> = {
   '/can-claude/read-excel-files/': '2026-11-27',
   '/can-claude/convert-currency-at-todays-rate/': '2026-11-27',
   '/can-claude/find-recurring-subscriptions/': '2026-11-27',
+  '/use-cases/three-way-match-invoices/': '2026-12-02',
+  '/use-cases/find-duplicate-invoices/': '2026-12-02',
+  '/use-cases/reconcile-supplier-statement/': '2026-12-02',
+  '/use-cases/categorize-bank-statement/': '2026-12-02',
+  '/use-cases/edit-excel-files-in-claude/': '2026-12-02',
+  '/use-cases/create-invoice-in-claude/': '2026-12-02',
+  '/can-claude/hourly-payroll-calculator/': '2026-12-02',
+  '/can-claude/us-federal-income-tax-estimate/': '2026-12-02',
+  '/can-claude/freelance-contract-template/': '2026-12-02',
+  '/can-claude/statement-account-generator/': '2026-12-02',
 };
 export const modifiedFor = (path: string): string => PAGE_MODIFIED[path] ?? rReportLastmodForPath(path) ?? CONTENT_REVIEWED;
 

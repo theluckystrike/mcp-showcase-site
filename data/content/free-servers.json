@@ -2844,6 +2844,56 @@
      "description": "Compare 2 to 5 U.S. public companies side by side on their latest SEC EDGAR 10-K or 10-Q XBRL financials, including revenue, net income, operating income, total assets, cash, diluted EPS, net profit margin %, operating margin %, and metric leaders."
     }
    ]
+  },
+  {
+   "repo": "federal-register-regulations-mcp",
+   "topic": "U.S. Federal Register rules, proposed rules, executive orders, and public inspection filings",
+   "name": "Federal Register Rules & Executive Orders",
+   "tagline": "Search U.S. Federal Register final rules, proposed rules, executive orders, agency notices, and unpublished Public Inspection filings with CFR references, comment deadlines, and Regulations.gov links.",
+   "knows": [
+    "Official U.S. Federal Register final rules, proposed rules, notices, and presidential documents searchable by keyword, agency code (SEC, FDA, EPA, FTC, IRS, CFPB, OSHA), CFR title or part, significance, and date range.",
+    "Presidential Executive Orders, proclamations, and memoranda with EO numbers, signing dates, Federal Register citations, and full document metadata including effective dates, docket IDs, RINs, and public comment deadlines.",
+    "Unpublished Federal Register Public Inspection filings scheduled for upcoming official publication, giving compliance and legal teams early visibility into imminent federal agency rules."
+   ],
+   "sources": "Official U.S. Federal Register public API on federalregister.gov (National Archives and Records Administration), read live at call time. No key.",
+   "hosted_url": "https://federal-register-regulations-mcp.lipmichal.workers.dev/mcp",
+   "repo_url": "https://github.com/theluckystrike/federal-register-regulations-mcp",
+   "npm": null,
+   "tools_checked": "2026-12-02",
+   "added": "2026-12-02",
+   "money_site": null,
+   "prompts": [
+    "Show the latest Presidential Executive Orders from the Federal Register with signing dates and citations.",
+    "List recent SEC final and proposed rules from the Federal Register that have open public comment periods.",
+    "Check today's Federal Register Public Inspection filings for upcoming agency rules scheduled to publish tomorrow."
+   ],
+   "tools": [
+    {
+     "name": "fr_search_documents",
+     "title": "Search Federal Register documents",
+     "description": "Search official U.S. Federal Register rules, proposed rules, notices, and presidential documents by keyword, document type (RULE, PRORULE, NOTICE, PRESDOCU), agency code or slug (e.g. \"SEC\", \"FDA\", \"EPA\"), CFR title/part, significance, and publication date range."
+    },
+    {
+     "name": "fr_get_document",
+     "title": "Get Federal Register document details",
+     "description": "Retrieve complete structured metadata for a specific U.S. Federal Register document by document_number (e.g. \"2026-24114\"), including citation, dates, effective date, comment deadline, CFR references, docket IDs, RINs, Regulations.gov links, and an optional plain-text body excerpt."
+    },
+    {
+     "name": "fr_executive_orders",
+     "title": "Get Presidential Executive Orders",
+     "description": "Retrieve recent U.S. Presidential Executive Orders, proclamations, memoranda, or determinations from the official Federal Register API, with EO numbers, signing dates, Federal Register citations, and PDF/HTML links."
+    },
+    {
+     "name": "fr_agency_rules",
+     "title": "Get federal agency rules and proposed rules",
+     "description": "Retrieve recent Final Rules and Proposed Rules for a specific U.S. federal agency. Accepts common abbreviations (\"SEC\", \"FDA\", \"EPA\", \"FTC\", \"FCC\", \"IRS\", \"CFPB\", \"OSHA\", \"CFTC\", \"FINCEN\", \"OFAC\", \"HHS\", \"DOD\", \"DOE\") or any Federal Register agency slug. Supports filtering for open public comment periods and significant rules."
+    },
+    {
+     "name": "fr_public_inspection",
+     "title": "Get Federal Register Public Inspection filings",
+     "description": "Retrieve current unpublished Federal Register Public Inspection documents scheduled for upcoming official publication. Ideal for early compliance monitoring of imminent final rules, proposed rules, and presidential documents."
+    }
+   ]
   }
  ]
 }
