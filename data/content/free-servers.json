@@ -284,22 +284,22 @@
         {
           "name": "calculate_uk_take_home",
           "title": "UK take-home pay",
-          "description": "Calculates UK take-home pay for an employee in tax year 2025/26 or 2026/27 from HMRC's published rates: income tax by band (England, Wales and NI, or the six Scottish bands incl. the 2026/27 Scottish starter and basic bands), employee Class 1 National Insurance (8% / 2%), student loan repayments (Plan 1, 2, 4, 5 and Postgraduate, with 2026/27 thresholds), and pension by salary sacrifice or relief at source. Applies the Personal Allowance taper above \u00a3100,000 (\u00a31 per \u00a32, the 60% trap) and reads tax codes such as 1257L, S1257L, K475, BR and D0. Returns net pay a year, a month and a week. Figures copied from gov.uk and HMRC in Oct 2026."
+          "description": "Calculates UK take-home pay for an employee in tax year 2025/26 or 2026/27 from HMRC's published rates: income tax by band (England, Wales and NI, or the six Scottish bands incl. the 2026/27 Scottish starter and basic bands), employee Class 1 National Insurance (8% / 2%), student loan repayments (Plan 1, 2, 4, 5 and Postgraduate, with 2026/27 thresholds), and pension by salary sacrifice or relief at source. Applies the Personal Allowance taper above £100,000 (£1 per £2, the 60% trap) and reads tax codes such as 1257L, S1257L, K475, BR and D0. Returns net pay a year, a month and a week. Figures copied from gov.uk and HMRC in Oct 2026."
         },
         {
           "name": "get_uk_tax_bands",
           "title": "UK income tax bands and thresholds",
-          "description": "Returns the official UK income tax bands for 2025/26 or 2026/27, for England, Wales and Northern Ireland or for Scotland (starter 19%, basic 20%, intermediate 21%, higher 42%, advanced 45%, top 48%), both as taxable-income bands from HMRC's employer tables and as gross-salary bands with the standard \u00a312,570 allowance. Also returns the \u00a3100,000 allowance taper, Class 1 NI thresholds and employee rates by category letter, and student loan thresholds for each plan. A figure that is not published is marked unannounced, never guessed. Copied from gov.uk and HMRC in Oct 2026."
+          "description": "Returns the official UK income tax bands for 2025/26 or 2026/27, for England, Wales and Northern Ireland or for Scotland (starter 19%, basic 20%, intermediate 21%, higher 42%, advanced 45%, top 48%), both as taxable-income bands from HMRC's employer tables and as gross-salary bands with the standard £12,570 allowance. Also returns the £100,000 allowance taper, Class 1 NI thresholds and employee rates by category letter, and student loan thresholds for each plan. A figure that is not published is marked unannounced, never guessed. Copied from gov.uk and HMRC in Oct 2026."
         },
         {
           "name": "compare_salaries",
           "title": "Compare UK salaries after tax",
-          "description": "Compares 1 to 5 UK gross salaries after income tax, National Insurance, student loan and pension for 2025/26 or 2026/27, with the same region, tax code and options for each. Shows net pay a year, month and week, effective and marginal rates, and how much of each pay rise you keep compared with the first salary. Shows when a rise lands in the \u00a3100,000 to \u00a3125,140 Personal Allowance taper (60% in England, 69.5% in Scotland in 2026/27 with NI). Uses HMRC 2025/26 and 2026/27 rates fetched in Oct 2026."
+          "description": "Compares 1 to 5 UK gross salaries after income tax, National Insurance, student loan and pension for 2025/26 or 2026/27, with the same region, tax code and options for each. Shows net pay a year, month and week, effective and marginal rates, and how much of each pay rise you keep compared with the first salary. Shows when a rise lands in the £100,000 to £125,140 Personal Allowance taper (60% in England, 69.5% in Scotland in 2026/27 with NI). Uses HMRC 2025/26 and 2026/27 rates fetched in Oct 2026."
         },
         {
           "name": "marginal_rate_at_income",
           "title": "UK marginal tax rate at a salary",
-          "description": "Returns the true UK marginal rate on the next pounds of salary in 2025/26 or 2026/27: income tax band rate, employee NI and student loan together, plus the Personal Allowance taper between \u00a3100,000 and \u00a3125,140 that makes it 60% plus NI in England, Wales and NI and 67.5% plus NI in Scotland's advanced band. Handles salary sacrifice, relief at source, Scottish bands and tax codes. Measured as the change in deductions over the next `step` pounds (default \u00a3100). Rates from gov.uk and HMRC, fetched Oct 2026."
+          "description": "Returns the true UK marginal rate on the next pounds of salary in 2025/26 or 2026/27: income tax band rate, employee NI and student loan together, plus the Personal Allowance taper between £100,000 and £125,140 that makes it 60% plus NI in England, Wales and NI and 67.5% plus NI in Scotland's advanced band. Handles salary sacrifice, relief at source, Scottish bands and tax codes. Measured as the change in deductions over the next `step` pounds (default £100). Rates from gov.uk and HMRC, fetched Oct 2026."
         }
       ],
       "tools_checked": "2026-11-02",
@@ -955,9 +955,9 @@
       "name": "UK Statutory Sick Pay and Maternity Pay",
       "tagline": "UK Statutory Sick Pay after the April 2026 reform, maternity and paternity pay, and the minimum wage rates for 2026 and 2027.",
       "knows": [
-        "Statutory Sick Pay from 6 April 2026 is paid from the first day of sickness at the lower of \u00a3123.25 or 80% of average weekly earnings. The old waiting days and earnings limit are gone.",
-        "Maternity, paternity, adoption and shared parental pay of \u00a3194.32 a week from April 2026, after six weeks at 90% of earnings.",
-        "The National Living Wage of \u00a312.71 from April 2026 and the \u00a313.21 rate already set for April 2027, with the lower age bands."
+        "Statutory Sick Pay from 6 April 2026 is paid from the first day of sickness at the lower of £123.25 or 80% of average weekly earnings. The old waiting days and earnings limit are gone.",
+        "Maternity, paternity, adoption and shared parental pay of £194.32 a week from April 2026, after six weeks at 90% of earnings.",
+        "The National Living Wage of £12.71 from April 2026 and the £13.21 rate already set for April 2027, with the lower age bands."
       ],
       "sources": "gov.uk rates pages, Employment Rights Act 2025 ss.10-11 and SI 2026/373 on legislation.gov.uk.",
       "hosted_url": "https://uk-statutory-sick-pay-maternity-pay-calculator-mcp.lipmichal.workers.dev/mcp",
@@ -968,30 +968,30 @@
         "url": "https://ukmoneycalc.com"
       },
       "prompts": [
-        "I earn \u00a3400 a week and I am off sick for 8 days in May 2026. How much Statutory Sick Pay do I get?",
-        "My average weekly earnings are \u00a3650 and my baby is due in September 2026. What is my maternity pay week by week?",
+        "I earn £400 a week and I am off sick for 8 days in May 2026. How much Statutory Sick Pay do I get?",
+        "My average weekly earnings are £650 and my baby is due in September 2026. What is my maternity pay week by week?",
         "What is the minimum wage for a 19 year old apprentice in June 2026?"
       ],
       "tools": [
         {
           "name": "calculate_statutory_sick_pay",
           "title": "UK Statutory Sick Pay",
-          "description": "Works out UK Statutory Sick Pay (SSP) for a period of sickness. Knows the Employment Rights Act 2025 changes in force from 6 April 2026: SSP is paid from the first qualifying day (no 3 waiting days), the lower earnings limit is gone, and the weekly rate is the lower of \u00a3123.25 or 80% of average weekly earnings. For sickness starting 6 April 2025 to 5 April 2026 it applies the old rules (\u00a3118.75 flat, \u00a3125 lower earnings limit, 3 waiting days, 4-day period of incapacity) and flags the SI 2026/373 transitional rules. Uses HMRC's unrounded daily rates and 28-week cap. Rates fetched from gov.uk and legislation.gov.uk on 2026-11-02."
+          "description": "Works out UK Statutory Sick Pay (SSP) for a period of sickness. Knows the Employment Rights Act 2025 changes in force from 6 April 2026: SSP is paid from the first qualifying day (no 3 waiting days), the lower earnings limit is gone, and the weekly rate is the lower of £123.25 or 80% of average weekly earnings. For sickness starting 6 April 2025 to 5 April 2026 it applies the old rules (£118.75 flat, £125 lower earnings limit, 3 waiting days, 4-day period of incapacity) and flags the SI 2026/373 transitional rules. Uses HMRC's unrounded daily rates and 28-week cap. Rates fetched from gov.uk and legislation.gov.uk on 2026-11-02."
         },
         {
           "name": "calculate_statutory_maternity_pay",
           "title": "UK Statutory Maternity Pay",
-          "description": "Works out UK Statutory Maternity Pay (SMP) week by week for 39 weeks: 90% of average weekly earnings for 6 weeks, then the lower of the flat rate or 90% for 33 weeks. Flat rate \u00a3187.18 from 6 April 2025 and \u00a3194.32 from 5 April 2026, switching for pay weeks that start after the April uprating. Finds the expected week of childbirth, the qualifying week (15th week before), the latest employment start date for 26 weeks' service and the lower earnings limit for that week (\u00a3125 in 2025/26, \u00a3129 in 2026/27). Same structure applies to Statutory Adoption Pay. Figures from gov.uk, fetched 2026-11-02."
+          "description": "Works out UK Statutory Maternity Pay (SMP) week by week for 39 weeks: 90% of average weekly earnings for 6 weeks, then the lower of the flat rate or 90% for 33 weeks. Flat rate £187.18 from 6 April 2025 and £194.32 from 5 April 2026, switching for pay weeks that start after the April uprating. Finds the expected week of childbirth, the qualifying week (15th week before), the latest employment start date for 26 weeks' service and the lower earnings limit for that week (£125 in 2025/26, £129 in 2026/27). Same structure applies to Statutory Adoption Pay. Figures from gov.uk, fetched 2026-11-02."
         },
         {
           "name": "get_minimum_wage_rates",
           "title": "UK National Minimum Wage and National Living Wage",
-          "description": "Returns the UK National Living Wage and National Minimum Wage hourly rates in force on a date, by age band and apprentice rate, and the rate that applies to a given age. Holds April 2024, April 2025, April 2026 (\u00a312.71 for 21 and over, \u00a310.85 for 18 to 20, \u00a38 under 18 and apprentices) and the published April 2027 rates (\u00a313.21, \u00a311.27, \u00a38.31). Can also give weekly and annual pay at the rate for given hours. Rates fetched from gov.uk on 2026-11-02."
+          "description": "Returns the UK National Living Wage and National Minimum Wage hourly rates in force on a date, by age band and apprentice rate, and the rate that applies to a given age. Holds April 2024, April 2025, April 2026 (£12.71 for 21 and over, £10.85 for 18 to 20, £8 under 18 and apprentices) and the published April 2027 rates (£13.21, £11.27, £8.31). Can also give weekly and annual pay at the rate for given hours. Rates fetched from gov.uk on 2026-11-02."
         },
         {
           "name": "check_eligibility",
           "title": "Check UK statutory pay eligibility",
-          "description": "Checks the qualifying conditions for UK Statutory Sick Pay, Maternity, Paternity, Adoption or Shared Parental Pay and returns each condition as met, not met or not checkable, plus the weekly amounts. Knows that from 6 April 2026 SSP has no earnings threshold and no waiting days, and applies the 26 weeks' continuous employment test into the qualifying week (15th week before the due week, or the matching week for adoption) and the lower earnings limit (\u00a3125 in 2025/26, \u00a3129 in 2026/27). Data from gov.uk and legislation.gov.uk, fetched 2026-11-02."
+          "description": "Checks the qualifying conditions for UK Statutory Sick Pay, Maternity, Paternity, Adoption or Shared Parental Pay and returns each condition as met, not met or not checkable, plus the weekly amounts. Knows that from 6 April 2026 SSP has no earnings threshold and no waiting days, and applies the 26 weeks' continuous employment test into the qualifying week (15th week before the due week, or the matching week for adoption) and the lower earnings limit (£125 in 2025/26, £129 in 2026/27). Data from gov.uk and legislation.gov.uk, fetched 2026-11-02."
         }
       ],
       "added": "2026-11-02",
@@ -3092,6 +3092,161 @@
           "name": "wb_search_countries",
           "title": "Search World Bank countries and regions",
           "description": "Search and filter 200+ World Bank economies and regional/income aggregates by name, ISO2/ISO3 code, geographic region, or World Bank income level (HIC, UMC, LMC, LIC)."
+        }
+      ]
+    },
+    {
+      "repo": "openalex-scientific-research-mcp",
+      "topic": "OpenAlex scientific research, citations, authors, institutions, and grant funders across 250M+ papers",
+      "name": "OpenAlex Scientific Research",
+      "tagline": "Search 250M+ scholarly papers, reconstructed abstracts, citation trajectories, researchers, R&D institutions, and grant funders in OpenAlex with no API key.",
+      "knows": [
+        "Full-text and filtered searches across 250M+ scholarly works with publication year ranges, open-access flags, minimum citation thresholds, and DOI or PMID lookups with reconstructed abstracts.",
+        "Researcher profiles and institutional rankings covering h-index, works counts, universities, hospitals, and biotech or pharma R&D labs by country and type.",
+        "Yearly citation trend series, top citing works, and major scientific grant funders including NIH, NSF, ERC, and Wellcome Trust."
+      ],
+      "sources": "Official OpenAlex REST API on api.openalex.org, read live at call time. No key.",
+      "hosted_url": "https://openalex-scientific-research-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openalex-scientific-research-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-02",
+      "added": "2026-12-02",
+      "money_site": null,
+      "prompts": [
+        "Find the top 10 most-cited open-access papers on CRISPR base editing published since 2022.",
+        "Pull the reconstructed abstract, authors, and yearly citation trend for DOI 10.1186/s13059-014-0550-8.",
+        "Search OpenAlex for biotech R&D institutions in Switzerland ranked by total citations."
+      ],
+      "tools": [
+        {
+          "name": "search_works",
+          "title": "Search scholarly papers and works",
+          "description": "Search 250M+ scholarly papers in OpenAlex by keyword query with optional filters for publication year or year range, open-access status, minimum citation count, and sort order."
+        },
+        {
+          "name": "get_work",
+          "title": "Get paper details and reconstructed abstract",
+          "description": "Fetch full scholarly paper metadata from OpenAlex by OpenAlex ID (e.g. W2179438025), DOI (e.g. 10.1186/s13059-014-0550-8), or PMID, including reconstructed abstract text, authors, affiliations, concepts, topics, open-access links, and yearly citation counts."
+        },
+        {
+          "name": "search_authors",
+          "title": "Search researchers and authors",
+          "description": "Find academic and industry researchers in OpenAlex by name, affiliated institution (name or OpenAlex ID), minimum h-index, or minimum works count."
+        },
+        {
+          "name": "search_institutions",
+          "title": "Search universities, labs, and research institutions",
+          "description": "Search universities, biotech and pharma R&D labs, hospitals, and nonprofit or government research centers in OpenAlex by name, ISO2 country code, institution type, or citation count."
+        },
+        {
+          "name": "get_citation_trends",
+          "title": "Get citation trends and top citing works",
+          "description": "Retrieve yearly citation counts and top citing papers for a specific OpenAlex work ID or DOI, or retrieve yearly publication volume and top cited works for a research topic."
+        },
+        {
+          "name": "search_funders",
+          "title": "Search grant agencies and research funders",
+          "description": "Search major scientific grant agencies and research funders such as NIH, NSF, ERC, and Wellcome Trust by name, country code, funded works count, or citation impact."
+        }
+      ]
+    },
+    {
+      "repo": "osv-supply-chain-vulnerabilities-mcp",
+      "topic": "Google OSV.dev open-source supply chain vulnerabilities, SBOM batch triage, and fixed versions",
+      "name": "OSV.dev Supply Chain Security",
+      "tagline": "Query live Google OSV.dev advisories across npm, PyPI, Go, crates.io, Maven, and NuGet for package CVEs, batch SBOM triage, git commit checks, and upgrade targets.",
+      "knows": [
+        "Single-package and batch SBOM vulnerability lookups (up to 25 dependencies per call) across npm, PyPI, Go, crates.io, Maven, NuGet, Packagist, and RubyGems.",
+        "Full GHSA, CVE, PYSEC, GO, RUSTSEC, and OSV advisory records including CVSS severity scores, CWE identifiers, affected version ranges, and patch releases.",
+        "Git commit SHA vulnerability checks for vendored repositories plus automated fixed-version summaries with the highest recommended upgrade target."
+      ],
+      "sources": "Official Google OSV.dev REST API v1 on api.osv.dev, read live at call time. No key.",
+      "hosted_url": "https://osv-supply-chain-vulnerabilities-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-02",
+      "added": "2026-12-02",
+      "money_site": null,
+      "prompts": [
+        "Check npm package lodash 4.17.20 in OSV.dev and list the fixed versions to upgrade to.",
+        "Batch-triage these dependencies from package.json and requirements.txt for known CVEs and GHSAs.",
+        "Pull full OSV advisory details, CVSS score, and patched releases for GHSA-jfh8-c2jp-5v3q."
+      ],
+      "tools": [
+        {
+          "name": "query_package_vulns",
+          "title": "Query package vulnerabilities",
+          "description": "Query OSV.dev (/v1/query) for known vulnerabilities in an open-source package by registry, package name, and optional version."
+        },
+        {
+          "name": "batch_query_packages",
+          "title": "Batch query packages for SBOM triage",
+          "description": "Query OSV.dev (/v1/querybatch) for up to 25 open-source packages at once for triaging package.json, requirements.txt, go.mod, or Cargo.lock dependencies."
+        },
+        {
+          "name": "get_vulnerability",
+          "title": "Get vulnerability advisory details",
+          "description": "Fetch full OSV.dev advisory details (/v1/vulns/{id}) for a GHSA, CVE, PYSEC, GO, RUSTSEC, or OSV identifier, including severity, CVSS, CWEs, affected ranges, and fixed versions."
+        },
+        {
+          "name": "query_by_commit",
+          "title": "Query vulnerabilities by git commit",
+          "description": "Query OSV.dev (/v1/query) by git commit SHA to detect known vulnerabilities in vendored C, C++, Go, or open-source repository commits."
+        },
+        {
+          "name": "check_fixed_versions",
+          "title": "Check fixed versions and upgrade targets",
+          "description": "Query OSV.dev for a package and registry (with optional current version) and return a summary of patched versions, unpatched advisories, and the highest recommended upgrade target."
+        }
+      ]
+    },
+    {
+      "repo": "gleif-lei-corporate-entities-mcp",
+      "topic": "GLEIF Legal Entity Identifier (LEI) corporate registry, KYB verification, and ownership hierarchy",
+      "name": "GLEIF LEI Corporate Registry",
+      "tagline": "Search the global GLEIF Legal Entity Identifier (LEI) registry for KYB verification, direct and ultimate parent ownership, subsidiaries, and ISIN or SWIFT BIC mappings.",
+      "knows": [
+        "Global corporate entity search by legal name or fulltext query with ISO2 country and ACTIVE or INACTIVE status filters returning 20-character ISO 17442 LEI records.",
+        "Full KYB registration profiles covering managing LOU, renewal dates, legal and headquarters addresses, legal form codes, and mapped BIC or MIC identifiers.",
+        "Corporate ownership trees showing direct and ultimate consolidating parents, direct subsidiaries, and reverse lookups from 12-character ISINs or 8- and 11-character SWIFT BIC codes."
+      ],
+      "sources": "Official Global Legal Entity Identifier Foundation (GLEIF) API v1 on api.gleif.org, read live at call time. No key.",
+      "hosted_url": "https://gleif-lei-corporate-entities-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/gleif-lei-corporate-entities-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-02",
+      "added": "2026-12-02",
+      "money_site": null,
+      "prompts": [
+        "Look up the GLEIF LEI record, headquarters address, and registration status for Apple Inc.",
+        "Find the direct and ultimate consolidating parent entities for LEI HWUPKR0MPOU8FGXBT394.",
+        "Map stock ISIN US0378331005 to its official GLEIF Legal Entity Identifier corporate record."
+      ],
+      "tools": [
+        {
+          "name": "search_entities",
+          "title": "Search GLEIF corporate entities",
+          "description": "Search the global GLEIF Legal Entity Identifier (LEI) registry by company legal name or fulltext query with optional ISO2 country code and entity status filters. Returns LEI, legal name, jurisdiction, entity and registration status, headquarters address, and BIC codes."
+        },
+        {
+          "name": "get_lei_record",
+          "title": "Get full GLEIF LEI KYB record",
+          "description": "Retrieve the KYB corporate record for a 20-character ISO 17442 Legal Entity Identifier (LEI), including legal name, entity status, registration status, next renewal date, managing LOU, legal and headquarters addresses, legal form, and mapped BIC/MIC codes."
+        },
+        {
+          "name": "get_corporate_parents",
+          "title": "Get corporate direct and ultimate parents",
+          "description": "Fetch both the direct consolidating parent and the ultimate consolidating parent for a given 20-character LEI to support KYB, sanctions screening, and ownership risk analysis."
+        },
+        {
+          "name": "get_corporate_children",
+          "title": "List corporate direct subsidiaries",
+          "description": "List reported direct child entities (subsidiaries) consolidating under a parent 20-character LEI, with pagination metadata."
+        },
+        {
+          "name": "lookup_by_isin_or_bic",
+          "title": "Lookup LEI by ISIN or BIC code",
+          "description": "Map a 12-character stock or bond ISIN (ISO 6166) or an 8- or 11-character bank SWIFT/BIC code (ISO 9362) to its official GLEIF LEI corporate record."
         }
       ]
     }

@@ -43,8 +43,9 @@ const rows = ROWS.map((r) => {
       <dt>Pro on all {st.paid} paid servers</dt><dd class="big">${bundlePrice()} once</dd>
       <dt>Monthly fee</dt><dd>none</dd>
     </dl>
-    <div class="r-cta">
+    <div class="r-cta" data-cro="s1207-single-picker-cta">
       <a href={buyUrl(bundleUrl(), 'home', 'pricing')} rel="nofollow" class="btn btn-primary">Get all {st.paid} for ${bundlePrice()}</a>
+      <a href="/pricing/#single" class="btn" data-cta="single_pick" data-cta-slot="home_pricing">Pick one server, ${brand.pricing.serverUsd}</a>
       <a href="/pricing/" class="link text-[.92rem]">Every limit, server by server</a>
     </div>
     <p class="r-src">Limits read from each server's source code, for example {rows[0].src}. Refund within 14 days.</p>
