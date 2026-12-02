@@ -85,6 +85,18 @@ export const PAGE_MODIFIED: Record<string, string> = {
   '/can-claude/create-excel-files/': '2026-12-02',
   '/can-claude/make-a-pdf/': '2026-12-02',
   '/can-claude/accounts-receivable-aging/': '2026-12-02',
+  '/use-cases/bill-of-sale/': '2026-12-02',
+  '/use-cases/sepa-payment-qr-code/': '2026-12-02',
+  '/use-cases/petty-cash-reconciliation/': '2026-12-02',
+  '/use-cases/employee-leave-tracker/': '2026-12-02',
+  '/use-cases/new-hire-onboarding-plan/': '2026-12-02',
+  '/use-cases/schedule-across-time-zones/': '2026-12-02',
+  '/servers/cash-book/': '2026-12-02',
+  '/servers/dunning-letters/': '2026-12-02',
+  '/servers/statement-of-account/': '2026-12-02',
+  '/servers/payroll/': '2026-12-02',
+  '/servers/tax-calc/': '2026-12-02',
+  '/servers/billing-docs/': '2026-12-02',
 };
 export const modifiedFor = (path: string): string => PAGE_MODIFIED[path] ?? rReportLastmodForPath(path) ?? CONTENT_REVIEWED;
 
