@@ -70,6 +70,21 @@ export const PAGE_MODIFIED: Record<string, string> = {
   '/can-claude/us-federal-income-tax-estimate/': '2026-12-02',
   '/can-claude/freelance-contract-template/': '2026-12-02',
   '/can-claude/statement-account-generator/': '2026-12-02',
+  '/use-cases/send-a-quote-from-chat/': '2026-12-02',
+  '/use-cases/purchase-orders-and-credit-notes/': '2026-12-02',
+  '/use-cases/freelance-service-agreement/': '2026-12-02',
+  '/use-cases/change-orders/': '2026-12-02',
+  '/use-cases/work-orders-and-job-cards/': '2026-12-02',
+  '/use-cases/mileage-log-for-taxes/': '2026-12-02',
+  '/use-cases/log-expenses-and-receipts/': '2026-12-02',
+  '/use-cases/recurring-monthly-invoices/': '2026-12-02',
+  '/use-cases/depreciation-schedule/': '2026-12-02',
+  '/use-cases/loan-and-lease-amortization/': '2026-12-02',
+  '/use-cases/create-word-document-in-claude/': '2026-12-02',
+  '/can-chatgpt/create-an-invoice/': '2026-12-02',
+  '/can-claude/create-excel-files/': '2026-12-02',
+  '/can-claude/make-a-pdf/': '2026-12-02',
+  '/can-claude/accounts-receivable-aging/': '2026-12-02',
 };
 export const modifiedFor = (path: string): string => PAGE_MODIFIED[path] ?? rReportLastmodForPath(path) ?? CONTENT_REVIEWED;
 

@@ -76,6 +76,42 @@ const jsonLd = [
     </aside>
   </section>
 
+  {audit && (
+    <section class="wrap py-6" aria-labelledby="audit-proof-h">
+      <div class="border-2 border-fg bg-surface-solid p-6 sm:p-8">
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <h2 id="audit-proof-h" class="font-display text-[1.4rem] font-bold leading-tight sm:text-[1.65rem]">Why teams pay $490 before submitting</h2>
+          <a href="/state-of-mcp-2026-11/" class="link font-mono text-[.82rem]">Read the 33,003-server study</a>
+        </div>
+        <p class="muted mt-3 max-w-3xl text-[.98rem]">Most remote MCP servers bounce on their first store review. In our November scan of 33,003 responding servers in the official registry, only 28.9% passed every blocking check across Claude, ChatGPT, Gemini, and the MCP Registry. Half the tool-listing servers missed required ChatGPT tool hints (only 51.0% set all three, while 10,372 failed), and 1,872 failed Claude resource metadata. Fixing rejections by trial and error usually burns 2 to 4 weeks in review queues.</p>
+        <div class="mt-6 grid gap-4 md:grid-cols-2">
+          <div class="border border-line-strong bg-surface p-5">
+            <p class="font-mono text-[.75rem] uppercase tracking-wider text-faint">Submitting without an audit</p>
+            <p class="mt-2 font-display text-[1.1rem] font-bold">2 to 4 weeks lost to store rejections</p>
+            <ul class="muted mt-3 grid gap-2 text-[.93rem]">
+              <li class="scope-li pl-5">You wait in ChatGPT, Claude, and Gemini review queues only to bounce on OAuth, tool hints, or metadata.</li>
+              <li class="scope-li pl-5">Your engineers spend days cross-checking four separate store checklists instead of shipping product.</li>
+            </ul>
+          </div>
+          <div class="border-2 border-fg bg-surface p-5">
+            <p class="font-mono text-[.75rem] uppercase tracking-wider text-accent">48-hour Readiness Audit ($490)</p>
+            <p class="mt-2 font-display text-[1.1rem] font-bold">Every blocker ranked before you submit</p>
+            <ul class="mt-3 grid gap-2 text-[.93rem]">
+              <li class="scope-li pl-5">We test your live URL and test key against all four store checklists within 48 hours.</li>
+              <li class="scope-li pl-5">You get a prioritized fix list with copy-paste code snippets for your stack and one re-check.</li>
+              <li class="scope-li pl-5">If you upgrade to Store Launch within 30 days, 100% of the $490 credits toward it.</li>
+              <li class="scope-li pl-5">Zero surprise retainers. Fixed price, one repo, your team owns every commit.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <a href={ctaHref(audit, 'services', 'proof')} rel="nofollow" class="btn btn-primary" data-cta="audit" data-cta-slot="proof">Order the $490 Readiness Audit</a>
+          <a href="/services/sample-audit/" class="btn" data-cta="audit_sample" data-cta-slot="proof">See a sample audit</a>
+        </div>
+      </div>
+    </section>
+  )}
+
   <section class="wrap py-8" aria-labelledby="svc-h">
     <h2 id="svc-h" class="h2 font-display">Four ways to get it done</h2>
     <ol class="mt-6 border-t-2 border-fg">
