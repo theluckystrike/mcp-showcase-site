@@ -1251,7 +1251,7 @@
       "repo": "raw-to-cooked-weight-mcp",
       "topic": "Raw to cooked weight",
       "name": "Raw to Cooked Weight",
-      "tagline": "Raw and cooked weight of meat and poultry from the USDA Table of Cooking Yields.",
+      "tagline": "Convert raw to cooked meat and poultry weights using official USDA cooking yield tables right inside Claude or Cursor. Free hosted MCP, no API key.",
       "knows": [
         "The USDA measured cooking yield for each cut and cooking method, with the range across samples.",
         "Cooked weight from raw, raw weight from cooked, and how much raw meat to buy for a number of servings.",
@@ -1304,7 +1304,7 @@
       "repo": "vegetable-yield-percentage-mcp",
       "topic": "Vegetable yield percentage",
       "name": "Vegetable Yield Percentage",
-      "tagline": "Edible yield of raw vegetables and fruit after peel, seeds and trim, from USDA data.",
+      "tagline": "Calculate edible yield percentages for raw vegetables and fruit after peel, seeds, and trim from USDA tables directly in Claude or Cursor. Free MCP, no key.",
       "knows": [
         "The USDA edible yield percent for 305 raw vegetables and fruits, and what the refuse is.",
         "Edible weight from a purchased weight, and how much to buy for a recipe amount.",
@@ -1832,7 +1832,7 @@
       "repo": "aurora-forecast-kp-index-mcp",
       "topic": "Aurora forecast and Kp index",
       "name": "Aurora Forecast",
-      "tagline": "Can you see the northern lights tonight from where you are? NOAA's Kp forecast, the live auroral oval and cloud cover, hour by hour.",
+      "tagline": "Check live NOAA Kp geomagnetic forecasts, auroral oval viewing odds, and hourly cloud cover for any location inside Claude or Cursor. Free hosted MCP.",
       "knows": [
         "Tonight's verdict for a place, hour by hour through the dark hours, from NOAA's predicted Kp index, how far the auroral oval reaches and the cloud cover.",
         "NOAA's three-day Kp forecast in 3-hour blocks with the G-scale storm level, the OVATION nowcast for the next 30 to 90 minutes, and recent space weather alerts."
@@ -1969,7 +1969,7 @@
       "repo": "powerball-mega-millions-winning-numbers-mcp",
       "topic": "Powerball and Mega Millions winning numbers",
       "name": "Powerball and Mega Millions",
-      "tagline": "Last night's Powerball and Mega Millions numbers, any past draw, and a ticket checker that says what you won.",
+      "tagline": "Look up official Powerball and Mega Millions winning numbers, historical draws, and instant prize-tier ticket checks directly inside Claude or Cursor. Free MCP.",
       "knows": [
         "Last night's numbers. Powerball draws Monday, Wednesday and Saturday at 10:59 pm ET; Mega Millions draws Tuesday and Friday at 11:00 pm ET.",
         "The current prize tables: Powerball with Power Play (Match 5 with Power Play is $2,000,000) and the $5 Mega Millions game with its built-in 2x to 10x multiplier since 2025-04-08.",
