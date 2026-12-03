@@ -173,7 +173,7 @@ export const PAGE_MODIFIED: Record<string, string> = {
   '/servers/pomodoro/': '2026-12-03',
   '/servers/resume/': '2026-12-03',
   '/servers/timezone/': '2026-12-03',
-  '/tools/': '2026-12-03',
+  '/can-claude/analyze-excel-file/': '2026-12-03',
   '/can-cursor/edit-word-documents/': '2026-12-03',
   '/can-cursor/read-pdf/': '2026-12-03',
   '/can-chatgpt/open-zip-files/': '2026-12-03',

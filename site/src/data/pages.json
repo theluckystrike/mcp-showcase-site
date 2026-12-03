@@ -3545,9 +3545,9 @@
   },
   {
     "path": "/can-claude/analyze-excel-file/",
-    "title": "Analyze Excel File | McpStamp",
-    "h1": "Analyze Excel File",
-    "meta_description": "Yes. Ask questions of an Excel or CSV file and get exact answers. It runs in Claude and Cursor over MCP. Grouped totals",
+    "title": "Analyze Excel XLSX files and formulas in Claude over MCP",
+    "h1": "Analyze an Excel file in Claude",
+    "meta_description": "Inspect multi-sheet .xlsx workbooks, sum columns, filter rows, and audit formulas directly inside Claude or Cursor using the Spreadsheet MCP server. Free tier.",
     "primary_keyword": "analyze excel file with claude",
     "intent": "informational",
     "priority": 0.72,
