@@ -18,7 +18,7 @@
         "A daily history for up to 365 days, from the same gauge."
       ],
       "sources": "USGS, USACE CWMS, CDEC, Reclamation RISE and TWDB gauges. No key.",
-      "hosted_url": "https://lake-level-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/lake-level-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/lake-level-mcp",
       "npm": "lake-level-mcp",
       "money_site": {
@@ -59,14 +59,14 @@
       "repo": "gold-price-per-gram-mcp",
       "topic": "Gold price per gram",
       "name": "Gold Price per Gram",
-      "tagline": "Live gold price per gram by karat, in about 160 currencies.",
+      "tagline": "Check live gold prices per gram across 24K, 22K, 18K, and 14K karats in 160 currencies directly inside Claude and Cursor. No API key needed.",
       "knows": [
         "The gold spot price right now. Prices change every minute, so a model can't know them.",
         "Silver, platinum and palladium spot prices, with central-bank FX rates for about 160 currencies.",
         "Melt value of a ring or chain from its weight and karat, and units like tola, baht and tael."
       ],
       "sources": "gold-api.com spot feed and Frankfurter central-bank FX rates. No key.",
-      "hosted_url": "https://gold-price-per-gram-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/gold-price-per-gram-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/gold-price-per-gram-mcp",
       "npm": "gold-price-per-gram-mcp",
       "money_site": {
@@ -107,14 +107,14 @@
       "repo": "minimum-wage-mcp",
       "topic": "Minimum wage",
       "name": "Minimum Wage",
-      "tagline": "US state minimum wages for 2026 and 2027, with tipped cash wages and scheduled increases.",
+      "tagline": "Look up 2026 and 2027 US state minimum wages, tipped cash rates, and scheduled increases from Claude or Cursor without signing up for an API key.",
       "knows": [
         "The minimum wage in all 50 states and DC on any date in 2026 or 2027.",
         "Increases set for 2026 and January 1, 2027, many announced after model training ended.",
         "The tipped cash wage and the tip credit for each state."
       ],
       "sources": "US DOL state tables (July 2026), checked against state labor department pages in October 2026.",
-      "hosted_url": "https://minimum-wage-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/minimum-wage-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/minimum-wage-mcp",
       "npm": "minimum-wage-mcp",
       "money_site": {
@@ -155,14 +155,14 @@
       "repo": "no-tax-on-overtime-mcp",
       "topic": "No tax on overtime",
       "name": "No Tax on Overtime",
-      "tagline": "The 2025-2028 overtime, tips and senior deductions, worked out the way Schedule 1-A does.",
+      "tagline": "Calculate 2025 to 2028 federal overtime, tips, and senior deductions using Schedule 1-A rules right in Claude or Cursor. Free hosted MCP, zero setup.",
       "knows": [
         "The One Big Beautiful Bill Act deductions (P.L. 119-21), passed in July 2025. Many models were trained before it.",
         "The caps ($12,500 overtime, $25,000 tips, $6,000 per senior) and the MAGI phase-outs.",
         "The 2025 and 2026 IRS bracket tables, to estimate the federal tax you save."
       ],
       "sources": "IRS Schedule 1-A, Form 1040 instructions, FS-2025-03, FS-2026-13, Rev. Proc. 2024-40 and 2025-32.",
-      "hosted_url": "https://no-tax-on-overtime-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/no-tax-on-overtime-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/no-tax-on-overtime-mcp",
       "npm": "no-tax-on-overtime-mcp",
       "money_site": {
@@ -208,14 +208,14 @@
       "repo": "paycheck-calculator-mcp",
       "topic": "Paycheck calculator",
       "name": "Paycheck Calculator",
-      "tagline": "US take-home pay for 2025 and 2026, federal and all 50 states plus DC.",
+      "tagline": "Estimate 2025 and 2026 US net take-home pay across federal and all 50 state tax tables plus DC directly in Claude or Cursor.",
       "knows": [
         "The 2026 IRS bracket tables and the mid-2025 standard deduction change ($15,750 single for 2025).",
         "Social Security, Medicare and the extra Medicare tax, per paycheck.",
         "Exact 2026 state schedules for CA, NY, NJ, IL, PA, GA and NC. Other states are labeled as estimates."
       ],
       "sources": "IRS Rev. Proc. 2024-40 and 2025-32, IRS Publication 15, and state tax agency tables.",
-      "hosted_url": "https://paycheck-calculator-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/paycheck-calculator-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/paycheck-calculator-mcp",
       "npm": "paycheck-calculator-mcp",
       "money_site": {
@@ -261,14 +261,14 @@
       "repo": "uk-income-tax-salary-mcp",
       "topic": "UK income tax and salary",
       "name": "UK Income Tax and Salary",
-      "tagline": "UK take-home pay for 2025/26 and 2026/27, Scottish bands and student loans included.",
+      "tagline": "Compute 2025/26 and 2026/27 UK take-home pay with PAYE, National Insurance, Scottish bands, and student loans straight from Claude or Cursor.",
       "knows": [
         "HMRC's 2026/27 rates, including the new Scottish bands. Many models stop at an older tax year.",
         "National Insurance, all student loan plans and pension relief, in one calculation.",
         "The real marginal rate, including the 60% trap between 100,000 and 125,140 GBP."
       ],
       "sources": "HMRC rates and thresholds for employers 2025/26 and 2026/27, and gov.uk tax pages.",
-      "hosted_url": "https://uk-income-tax-salary-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/uk-income-tax-salary-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/uk-income-tax-salary-mcp",
       "npm": "uk-income-tax-salary-mcp",
       "money_site": {
@@ -309,14 +309,14 @@
       "repo": "dscr-loan-calculator-mcp",
       "topic": "DSCR loan calculator",
       "name": "DSCR Loan Calculator",
-      "tagline": "Cent-exact DSCR, largest loan and rent needed for a rental property loan.",
+      "tagline": "Run cent-exact DSCR underwriting, max rental loan sizing, and break-even rent math inside Claude or Cursor. Free remote MCP with no API key.",
       "knows": [
         "The exact payment to the cent, with the annuity formula. A model doing this in its head often drifts.",
         "The lender bands: 1.25 and up, 1.00 to 1.24, 0.75 to 0.99, under 0.75.",
         "The largest loan for a target DSCR and the rent you need, solved, not guessed."
       ],
       "sources": "Fannie Mae Selling Guide (PITIA) and published DSCR lender guides.",
-      "hosted_url": "https://dscr-loan-calculator-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/dscr-loan-calculator-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/dscr-loan-calculator-mcp",
       "npm": "dscr-loan-calculator-mcp",
       "money_site": {
@@ -362,14 +362,14 @@
       "repo": "us-federal-holidays-business-days-mcp",
       "topic": "US federal holidays and business days",
       "name": "US Federal Holidays and Business Days",
-      "tagline": "Exact US federal holidays and business-day math, 1971 to 2100.",
+      "tagline": "Count exact US federal holidays and business-day settlement dates from 1971 to 2100 inside Claude or Cursor without writing calendar code.",
       "knows": [
         "Observed-holiday rules: a Saturday holiday moves to Friday, a Sunday holiday to Monday.",
         "The Federal Reserve calendar, which stays open on the Friday before a Saturday holiday.",
         "Exact date math: add business days, count them, and roll an invoice due date."
       ],
       "sources": "OPM federal holiday rules, Federal Reserve holiday schedule, 5 U.S.C. 6103.",
-      "hosted_url": "https://us-federal-holidays-business-days-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/us-federal-holidays-business-days-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/us-federal-holidays-business-days-mcp",
       "npm": "us-federal-holidays-business-days-mcp",
       "money_site": {
@@ -422,7 +422,7 @@
         "Oven temperatures in F, C and gas mark, with the fan oven adjustment."
       ],
       "sources": "USDA FoodData Central, King Arthur Baking weight chart, NIST conversion factors.",
-      "hosted_url": "https://cups-to-grams-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/cups-to-grams-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/cups-to-grams-mcp",
       "npm": "cups-to-grams-mcp",
       "money_site": {
@@ -463,14 +463,14 @@
       "repo": "car-loan-interest-deduction-calculator-mcp",
       "topic": "Car loan interest deduction",
       "name": "Car Loan Interest Deduction",
-      "tagline": "The 2025-2028 car loan interest deduction, the new SALT cap and the 2026 brackets, worked out from IRS forms.",
+      "tagline": "Model the 2025 to 2028 auto loan interest deduction, updated SALT cap, and 2026 IRS brackets directly from Claude or Cursor.",
       "knows": [
         "The car loan interest deduction began in tax year 2025, after most models were trained. You can take it without itemizing.",
         "Only new vehicles assembled in the US qualify, the loan must start after December 31, 2024, and the phase-out rounds up as Schedule 1-A does.",
         "The SALT cap is $40,000 for 2025 and $40,400 for 2026, and the 2026 standard deduction is $16,100 single and $32,200 joint."
       ],
       "sources": "IRS Schedule 1-A, Notice 2025-57, Rev. Proc. 2025-32 and P.L. 119-21.",
-      "hosted_url": "https://car-loan-interest-deduction-calculator-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/car-loan-interest-deduction-calculator-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/car-loan-interest-deduction-calculator-mcp",
       "npm": null,
       "money_site": {
@@ -511,14 +511,14 @@
       "repo": "section-179-deduction-calculator-mcp",
       "topic": "Section 179 deduction",
       "name": "Section 179 Deduction",
-      "tagline": "Section 179, bonus depreciation and vehicle limits for 2025 and 2026, plus the after-tax cost of an asset loan.",
+      "tagline": "Calculate 2025 and 2026 Section 179 expensing, bonus depreciation, vehicle caps, and after-tax equipment loan cost inside Claude or Cursor.",
       "knows": [
         "The Section 179 limit is $2,500,000 for 2025 and $2,560,000 for 2026, with a $4,090,000 phase-out start (Rev. Proc. 2025-32).",
         "Bonus depreciation is 100% again for property acquired after January 19, 2025. The contract date decides it, not delivery.",
         "The 2026 heavy SUV cap is $32,000 and the first-year cap on a car of 6,000 lb or less is $20,300 with bonus."
       ],
       "sources": "IRS Pub. 946, Form 4562 instructions, Rev. Proc. 2025-32 and 2026-15.",
-      "hosted_url": "https://section-179-deduction-calculator-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/section-179-deduction-calculator-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/section-179-deduction-calculator-mcp",
       "npm": null,
       "money_site": {
@@ -559,7 +559,7 @@
       "repo": "subdomain-finder-mcp",
       "topic": "Subdomain finder",
       "name": "Subdomain Finder",
-      "tagline": "Passive subdomain discovery from live certificate transparency logs, with DNS checks for live and dangling hosts.",
+      "tagline": "Run passive subdomain discovery from live certificate transparency logs with DNS checks for active or dangling hosts inside Claude and Cursor.",
       "knows": [
         "A domain's current subdomains. New hosts show up in certificate logs within minutes, and a model's training data never had most of them.",
         "Which hosts resolve right now, which CNAMEs point at a deleted cloud resource, and whether the zone has wildcard DNS.",
@@ -607,14 +607,14 @@
       "repo": "ab-test-sample-size-calculator-mcp",
       "topic": "A/B test sample size calculator",
       "name": "A/B Test Sample Size Calculator",
-      "tagline": "Exact sample sizes, test durations and significance tests for A/B tests, including Fisher exact tests.",
+      "tagline": "Compute exact A/B test sample sizes, run durations, and Fisher exact significance tests from Claude or Cursor. Free hosted endpoint, no key.",
       "knows": [
         "Exact normal quantiles and the full sample size formula. A rounded z-value moves the answer by thousands of users.",
         "Why calculators disagree. It shows the pooled formula (as R power.prop.test) next to the formula Evan Miller publishes.",
         "Exact Fisher-Freeman-Halton p-values for larger tables, and how much daily peeking inflates false positives."
       ],
       "sources": "Checked against R reference examples, scipy and statsmodels, and published sequential testing tables.",
-      "hosted_url": "https://ab-test-sample-size-calculator-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/ab-test-sample-size-calculator-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/ab-test-sample-size-calculator-mcp",
       "npm": null,
       "money_site": {
@@ -715,7 +715,7 @@
         "Score estimates only for the 7 practice exams where College Board printed a conversion chart. It never invents cut scores."
       ],
       "sources": "College Board AP score distribution pages and PDFs for 2024, 2025 and 2026.",
-      "hosted_url": "https://ap-score-distributions-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/ap-score-distributions-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/ap-score-distributions-mcp",
       "npm": null,
       "money_site": {
@@ -761,14 +761,14 @@
       "repo": "retirement-contribution-limits-2027-mcp",
       "topic": "Retirement contribution limits",
       "name": "Retirement Contribution Limits",
-      "tagline": "401(k), IRA and HSA limits, the age 60-63 catch-up and the 2027 Social Security COLA, from IRS and SSA notices.",
+      "tagline": "Verify 401(k), IRA, and HSA contribution caps, age 60 to 63 catch-up limits, and the 2027 Social Security COLA directly in Claude or Cursor.",
       "knows": [
         "The 2027 Social Security COLA of 3.6%, the $192,300 wage base and the earnings test limits, announced in October 2026.",
         "The 2027 HSA limits of $4,500 self and $9,000 family, and the 2025 and 2026 401(k), IRA, SIMPLE and HSA limits.",
         "The age 60 to 63 super catch-up and the Roth catch-up rule for high earners that applies from 2027. 2027 401(k) limits aren't out yet, and the tool says so."
       ],
       "sources": "IRS Notices 2024-80 and 2025-67, Rev. Procs. 2025-19 and 2026-24, IR-2025-91, and SSA Federal Register notices.",
-      "hosted_url": "https://retirement-contribution-limits-2027-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/retirement-contribution-limits-2027-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/retirement-contribution-limits-2027-mcp",
       "npm": null,
       "money_site": {
@@ -809,14 +809,14 @@
       "repo": "student-loan-repayment-assistance-plan-calculator-mcp",
       "topic": "Student loan RAP calculator",
       "name": "Student Loan RAP Calculator",
-      "tagline": "The new federal Repayment Assistance Plan, worked out from the 2025 law, plus the new loan limits and SAVE transition dates.",
+      "tagline": "Model federal Repayment Assistance Plan payments, new borrowing caps, and SAVE transition dates directly from Claude or Cursor.",
       "knows": [
         "The Repayment Assistance Plan created by P.L. 119-21 in July 2025. Payments run from 1% to 10% of AGI, with a $10 minimum and $50 off per dependent.",
         "The interest the Department waives, the principal match that makes each payment cut the balance by at least $50, and cancellation after 360 payments.",
         "The new Grad PLUS and Parent PLUS limits and the dates borrowers leave SAVE. Rules still waiting on regulations are marked as estimates."
       ],
       "sources": "P.L. 119-21 enrolled text on govinfo (sections 81001 and 82001-82004), studentaid.gov and the FSA Handbook 2025-26.",
-      "hosted_url": "https://student-loan-repayment-assistance-plan-calculator-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/student-loan-repayment-assistance-plan-calculator-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/student-loan-repayment-assistance-plan-calculator-mcp",
       "npm": null,
       "money_site": {
@@ -857,14 +857,14 @@
       "repo": "aca-premium-tax-credit-calculator-mcp",
       "topic": "ACA premium tax credit",
       "name": "ACA Premium Tax Credit",
-      "tagline": "Marketplace premium tax credits for 2025 and 2026, including the 400% poverty-line cliff that returned in 2026.",
+      "tagline": "Calculate 2025 and 2026 ACA Marketplace premium tax credits and check the 400% poverty-line subsidy cliff inside Claude or Cursor.",
       "knows": [
         "The enhanced credits ended after 2025. For 2026 coverage, income above 400% of the poverty line gets no credit at all.",
         "The 2026 applicable percentage table from Rev. Proc. 2025-25, from 2.10% to 9.96% of income.",
         "The poverty lines for 2024 to 2026 for the 48 states, Alaska and Hawaii, and the repayment caps, which no longer apply from 2026."
       ],
       "sources": "IRS Rev. Proc. 2025-25, IRS premium tax credit Q&A, Form 8962 instructions, HHS poverty guidelines in the Federal Register, P.L. 119-21 sec. 71305.",
-      "hosted_url": "https://aca-premium-tax-credit-calculator-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/aca-premium-tax-credit-calculator-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/aca-premium-tax-credit-calculator-mcp",
       "npm": null,
       "money_site": {
@@ -905,14 +905,14 @@
       "repo": "estate-gift-tax-exemption-calculator-mcp",
       "topic": "Estate and gift tax exemption",
       "name": "Estate and Gift Tax Exemption",
-      "tagline": "The federal estate and gift tax exemption for 2025 and 2026, with the $15 million amount set by the 2025 tax law.",
+      "tagline": "Check 2025 and 2026 federal estate and gift tax exemptions, including the $15 million threshold under current law, right in Claude or Cursor.",
       "knows": [
         "The 2025 law made the 2026 exemption $15,000,000 per person instead of letting it fall by about half. Many models still expect the cut.",
         "The 2026 annual gift exclusion of $19,000, gift splitting, and the $194,000 limit for gifts to a spouse who is not a US citizen.",
         "The 40% rate table and portability of a late spouse's unused exemption. Federal only, and the tool says so."
       ],
       "sources": "P.L. 119-21 sec. 70106, Rev. Procs. 2024-40 and 2025-32, IRS estate and gift tax pages, 26 USC 2001(c) and 2010(c).",
-      "hosted_url": "https://estate-gift-tax-exemption-calculator-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/estate-gift-tax-exemption-calculator-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/estate-gift-tax-exemption-calculator-mcp",
       "npm": null,
       "money_site": {
@@ -953,14 +953,14 @@
       "repo": "uk-statutory-sick-pay-maternity-pay-calculator-mcp",
       "topic": "UK statutory sick pay and maternity pay",
       "name": "UK Statutory Sick Pay and Maternity Pay",
-      "tagline": "UK Statutory Sick Pay after the April 2026 reform, maternity and paternity pay, and the minimum wage rates for 2026 and 2027.",
+      "tagline": "Calculate UK Statutory Sick Pay under the April 2026 rules, maternity and paternity pay, and statutory wage floors from Claude or Cursor.",
       "knows": [
         "Statutory Sick Pay from 6 April 2026 is paid from the first day of sickness at the lower of £123.25 or 80% of average weekly earnings. The old waiting days and earnings limit are gone.",
         "Maternity, paternity, adoption and shared parental pay of £194.32 a week from April 2026, after six weeks at 90% of earnings.",
         "The National Living Wage of £12.71 from April 2026 and the £13.21 rate already set for April 2027, with the lower age bands."
       ],
       "sources": "gov.uk rates pages, Employment Rights Act 2025 ss.10-11 and SI 2026/373 on legislation.gov.uk.",
-      "hosted_url": "https://uk-statutory-sick-pay-maternity-pay-calculator-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/uk-statutory-sick-pay-maternity-pay-calculator-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/uk-statutory-sick-pay-maternity-pay-calculator-mcp",
       "npm": null,
       "money_site": {
@@ -1001,14 +1001,14 @@
       "repo": "cpi-inflation-calculator-mcp",
       "topic": "CPI inflation calculator",
       "name": "CPI Inflation Calculator",
-      "tagline": "Adjust any dollar amount for US inflation with official BLS CPI data, 1913 to the latest month.",
+      "tagline": "Adjust historical dollar amounts for US inflation using official BLS CPI tables from 1913 to the latest release inside Claude or Cursor.",
       "knows": [
         "The latest monthly CPI-U, CPI-W and core CPI from the Bureau of Labor Statistics. A model only knows the months before its training cutoff.",
         "Exact buying-power math between any two months or years, with the cumulative and yearly inflation rate.",
         "Whether a pay raise beat inflation, and the Social Security cost-of-living adjustment for a given year."
       ],
       "sources": "US Bureau of Labor Statistics CPI series CUUR0000SA0, CWUR0000SA0 and CUUR0000SA0L1E; 42 U.S.C. 415(i) for the COLA rule.",
-      "hosted_url": "https://cpi-inflation-calculator-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/cpi-inflation-calculator-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/cpi-inflation-calculator-mcp",
       "npm": null,
       "money_site": {
@@ -1054,14 +1054,14 @@
       "repo": "irs-mileage-rate-per-diem-mcp",
       "topic": "IRS mileage rate and per diem",
       "name": "IRS Mileage Rate and Per Diem",
-      "tagline": "IRS standard mileage rates for 2026, including the July change, and GSA per diem rates by city or ZIP.",
+      "tagline": "Look up 2026 IRS standard mileage rates and GSA per diem lodging and meal allowances by city or ZIP straight from Claude or Cursor.",
       "knows": [
         "The 2026 business mileage rate: 72.5 cents to June 30 and 76 cents from July 1, 2026 (IRS Notice 2026-10 and Announcement 2026-11).",
         "GSA lodging and meals (M&IE) per diem rates for fiscal years 2026 and 2027, by city, county or ZIP code.",
         "Trip totals with the 75% first and last day rule, and mileage deductions split by date and purpose."
       ],
       "sources": "IRS standard mileage rates page, Notice 2026-10, Announcement 2026-11, GSA per diem files and M&IE breakdowns.",
-      "hosted_url": "https://irs-mileage-rate-per-diem-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/irs-mileage-rate-per-diem-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/irs-mileage-rate-per-diem-mcp",
       "npm": null,
       "money_site": {
@@ -1114,7 +1114,7 @@
         "Melt value of pre-1965 90% US dimes, quarters and halves from face value."
       ],
       "sources": "gold-api.com spot feed, Frankfurter central-bank FX rates, 16 CFR 23.5 and the UK Hallmarking Act 1973 for fineness grades.",
-      "hosted_url": "https://silver-price-per-gram-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/silver-price-per-gram-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/silver-price-per-gram-mcp",
       "npm": null,
       "tools": [
@@ -1162,7 +1162,7 @@
         "Up to a year of daily history for stage, flow or water temperature."
       ],
       "sources": "USGS Water Data OGC API (latest continuous and daily values) and the NOAA National Water Prediction Service. No key.",
-      "hosted_url": "https://river-level-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/river-level-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/river-level-mcp",
       "npm": null,
       "tools": [
@@ -1210,7 +1210,7 @@
         "Average scores and participation for every state, and state rankings."
       ],
       "sources": "College Board SAT understanding scores page and the 2026 SAT Suite of Assessments Annual Reports (total group and by state).",
-      "hosted_url": "https://sat-score-percentiles-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/sat-score-percentiles-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/sat-score-percentiles-mcp",
       "npm": null,
       "tools": [
@@ -1258,7 +1258,7 @@
         "Beef, pork, chicken, turkey, lamb, veal, game and sausage. Fish and seafood are not in the USDA table."
       ],
       "sources": "USDA ARS Table of Cooking Yields for Meat and Poultry (spreadsheet and documentation); NIST SP 811 for pounds and ounces.",
-      "hosted_url": "https://raw-to-cooked-weight-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/raw-to-cooked-weight-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/raw-to-cooked-weight-mcp",
       "npm": null,
       "tools_checked": "2026-11-03",
@@ -1311,7 +1311,7 @@
         "USDA household weights such as 1 medium onion or 1 cup chopped."
       ],
       "sources": "USDA National Nutrient Database for Standard Reference, Release 28 (refuse percent and household weights); NIST SP 811 for pounds and ounces.",
-      "hosted_url": "https://vegetable-yield-percentage-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/vegetable-yield-percentage-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/vegetable-yield-percentage-mcp",
       "npm": null,
       "tools_checked": "2026-11-03",
@@ -1359,7 +1359,7 @@
         "Whether a UV Alert is in effect. The forecast is read at call time, so it is never last week's number."
       ],
       "sources": "EPA Envirofacts UV Index service (data.epa.gov), the daily UV Index forecast from the National Weather Service; EPA UV Index scale.",
-      "hosted_url": "https://uv-index-today-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/uv-index-today-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/uv-index-today-mcp",
       "npm": null,
       "tools_checked": "2026-11-05",
@@ -1484,7 +1484,7 @@
         "The 2027 taxable maximum, earnings test limits and what the earnings test withholds for your own earnings."
       ],
       "sources": "SSA \"Cost-of-Living Increase and Other Determinations\" notices in the Federal Register (2027 notice 2026-21796, published 2026-10-26), read through the Federal Register API; 20 CFR 404.102, 404.311, 404.409 and 404.410 through the eCFR API.",
-      "hosted_url": "https://social-security-cola-2027-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/social-security-cola-2027-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/social-security-cola-2027-mcp",
       "npm": null,
       "tools_checked": "2026-11-05",
@@ -1539,7 +1539,7 @@
         "An estimate of what your I bonds are worth, before and after the 3-month penalty. It gives rates and math, not investment advice."
       ],
       "sources": "TreasuryDirect \"I bonds interest rates\" page, read at call time, and the TreasuryDirect I bond rate chart effective November 1, 2026 as the built-in fallback.",
-      "hosted_url": "https://i-bond-rate-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/i-bond-rate-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/i-bond-rate-mcp",
       "npm": null,
       "tools_checked": "2026-11-05",
@@ -1589,7 +1589,7 @@
         "Monthly principal and interest for your loan amount at this week's average. These are national averages, not a quote from a lender."
       ],
       "sources": "Freddie Mac Primary Mortgage Market Survey (PMMS) weekly history file (freddiemac.com/pmms), read at call time and used with attribution.",
-      "hosted_url": "https://mortgage-rates-today-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/mortgage-rates-today-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/mortgage-rates-today-mcp",
       "npm": null,
       "tools_checked": "2026-11-05",
@@ -1634,7 +1634,7 @@
         "The days left from today in US Eastern time and the slowest service still on time. USPS calls these recommendations, not guarantees. UPS and FedEx are not covered."
       ],
       "sources": "USPS holiday shipping dates page (usps.com/holiday/holiday-shipping-dates.htm), read at call time, with a built-in copy of the 2026 table as the fallback.",
-      "hosted_url": "https://usps-holiday-shipping-deadlines-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/usps-holiday-shipping-deadlines-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/usps-holiday-shipping-deadlines-mcp",
       "npm": null,
       "tools_checked": "2026-11-05",
@@ -1674,7 +1674,7 @@
         "The cost of a delivery at the state average or your own price, and heating oil against propane per million Btu. These are state averages, not a dealer quote."
       ],
       "sources": "U.S. Energy Information Administration (EIA) weekly heating oil and propane survey tables and weekly history pages (eia.gov), read at call time, and EIA heat contents for the Btu comparison.",
-      "hosted_url": "https://heating-oil-propane-prices-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/heating-oil-propane-prices-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/heating-oil-propane-prices-mcp",
       "npm": null,
       "tools_checked": "2026-11-05",
@@ -1714,7 +1714,7 @@
         "Retail Priority Mail and Priority Mail Express flat rate envelope and box prices."
       ],
       "sources": "USPS Notice 123, the official retail price list on Postal Explorer (pe.usps.com/text/dmm300/Notice123.htm), read at call time with its effective date.",
-      "hosted_url": "https://postage-stamp-price-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/postage-stamp-price-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/postage-stamp-price-mcp",
       "npm": null,
       "tools_checked": "2026-11-05",
@@ -1754,7 +1754,7 @@
         "Federal income tax on an income under 2027 and 2026 rules, plus the capital gains thresholds, child tax credit, earned income credit and other adjusted amounts."
       ],
       "sources": "IRS Revenue Procedure 2026-35 (irs.gov/pub/irs-drop/rp-26-35.pdf) and news release IR-2026-133 of November 5, 2026, with the 2026 figures from Revenue Procedure 2025-32. A dated table in code, and the tests check every number against the IRS text.",
-      "hosted_url": "https://tax-brackets-standard-deduction-2027-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-1.lipmichal.workers.dev/tax-brackets-standard-deduction-2027-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/tax-brackets-standard-deduction-2027-mcp",
       "npm": null,
       "tools_checked": "2026-11-07",
@@ -1799,7 +1799,7 @@
         "The cost of a fill-up at the area average or your own price, and the fuel cost of a trip from miles and miles per gallon."
       ],
       "sources": "EIA weekly retail gasoline and diesel price tables (eia.gov/petroleum/gasdiesel/) and the EIA weekly history pages, read at call time. EIA publishes new averages on Mondays.",
-      "hosted_url": "https://gas-prices-today-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/gas-prices-today-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/gas-prices-today-mcp",
       "npm": null,
       "tools_checked": "2026-11-07",
@@ -1838,7 +1838,7 @@
         "NOAA's three-day Kp forecast in 3-hour blocks with the G-scale storm level, the OVATION nowcast for the next 30 to 90 minutes, and recent space weather alerts."
       ],
       "sources": "NOAA Space Weather Prediction Center (Kp forecast, OVATION aurora nowcast, alerts) and Open-Meteo for cloud cover and geocoding, read at call time.",
-      "hosted_url": "https://aurora-forecast-kp-index-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/aurora-forecast-kp-index-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/aurora-forecast-kp-index-mcp",
       "npm": null,
       "tools_checked": "2026-11-14",
@@ -1887,7 +1887,7 @@
         "Low tides at or below a height you choose over the next 90 days, each marked daylight or dark, for tide pooling, clamming or launching a boat."
       ],
       "sources": "NOAA CO-OPS tide predictions and station metadata, with Open-Meteo geocoding for place names, read at call time.",
-      "hosted_url": "https://tide-times-tide-tables-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/tide-times-tide-tables-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/tide-times-tide-tables-mcp",
       "npm": null,
       "tools_checked": "2026-11-14",
@@ -1931,7 +1931,7 @@
         "Any maturity's history over a date range, up to 731 days per call and back to 1990."
       ],
       "sources": "U.S. Department of the Treasury daily interest rate XML feed (home.treasury.gov), read at call time.",
-      "hosted_url": "https://treasury-yields-rates-today-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/treasury-yields-rates-today-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/treasury-yields-rates-today-mcp",
       "npm": null,
       "tools_checked": "2026-11-14",
@@ -1976,7 +1976,7 @@
         "Frequency counts restricted to the current number matrix, so old 75-ball or 59-ball draws do not skew them."
       ],
       "sources": "New York State Gaming Commission winning numbers on data.ny.gov (open data, Socrata), read at call time. No key.",
-      "hosted_url": "https://powerball-mega-millions-winning-numbers-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/powerball-mega-millions-winning-numbers-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/powerball-mega-millions-winning-numbers-mcp",
       "npm": null,
       "tools_checked": "2026-11-17",
@@ -2021,7 +2021,7 @@
         "The prime rate by the rule banks follow: the top of the fed funds target range plus 3 percentage points."
       ],
       "sources": "Federal Reserve Bank of New York reference rates (Markets Data API, markets.newyorkfed.org), read at call time. No key.",
-      "hosted_url": "https://prime-rate-sofr-fed-funds-rate-today-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/prime-rate-sofr-fed-funds-rate-today-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/prime-rate-sofr-fed-funds-rate-today-mcp",
       "npm": null,
       "tools_checked": "2026-11-17",
@@ -2151,7 +2151,7 @@
         "Whether a frost or freeze is forecast in the next 16 days, and the frost of the current season so far."
       ],
       "sources": "USDA 2023 Plant Hardiness Zone Map by ZIP (phzmapi.org) and Open-Meteo historical weather, forecast and geocoding, read at call time. No key.",
-      "hosted_url": "https://last-frost-date-hardiness-zone-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/last-frost-date-hardiness-zone-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/last-frost-date-hardiness-zone-mcp",
       "npm": null,
       "tools_checked": "2026-11-17",
@@ -2241,7 +2241,7 @@
         "Model years up to next year as soon as the EPA lists them, plus the average MPG that real drivers report on fueleconomy.gov when there are reports."
       ],
       "sources": "U.S. DOE and EPA fueleconomy.gov web services (vehicle records, My MPG and national fuel prices), read at call time. No key.",
-      "hosted_url": "https://fuel-economy-gas-mileage-mpg-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/fuel-economy-gas-mileage-mpg-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/fuel-economy-gas-mileage-mpg-mcp",
       "npm": null,
       "tools_checked": "2026-11-17",
@@ -2451,7 +2451,7 @@
         "Whether a center is issuing ratings yet: early and late in the season most zones publish only a summary, and the server says so instead of inventing a number."
       ],
       "sources": "avalanche.org public API (National Avalanche Center map layer and the US avalanche centers' zone forecasts) and the Open-Meteo geocoder, read at call time. No key.",
-      "hosted_url": "https://avalanche-forecast-danger-rating-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/avalanche-forecast-danger-rating-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/avalanche-forecast-danger-rating-mcp",
       "npm": null,
       "tools_checked": "2026-11-17",
@@ -2491,7 +2491,7 @@
         "Which months are missing and why (BLS published no October 2025 prices during the federal government shutdown), and which regional averages BLS still publishes for each item."
       ],
       "sources": "U.S. Bureau of Labor Statistics CPI Average Price Data (APU series), read from the St. Louis Fed FRED CSV endpoints at call time. No key.",
-      "hosted_url": "https://egg-prices-grocery-prices-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/egg-prices-grocery-prices-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/egg-prices-grocery-prices-mcp",
       "npm": null,
       "tools_checked": "2026-11-24",
@@ -2581,7 +2581,7 @@
         "Each station's season so far against last season and against the median dates when snow usually starts, peaks and melts out."
       ],
       "sources": "USDA NRCS SNOTEL network via the AWDB REST API (wcc.sc.egov.usda.gov), read at call time, with Open-Meteo geocoding for place names and phzmapi.org for ZIP codes. No key.",
-      "hosted_url": "https://snow-depth-snowpack-snotel-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/snow-depth-snowpack-snotel-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/snow-depth-snowpack-snotel-mcp",
       "npm": null,
       "tools_checked": "2026-11-24",
@@ -3397,6 +3397,206 @@
           "name": "usaspending_naics_spending",
           "title": "Get federal contract spending by NAICS sector",
           "description": "Rank U.S. federal contract obligations by 6-digit NAICS industry code to size GovCon markets, identify top procurement categories for an agency, or measure sector spending in a state."
+        }
+      ]
+    },
+    {
+      "repo": "ecb-fx-rates-frankfurter-mcp",
+      "topic": "European Central Bank daily reference FX rates, currency conversion, and historical exchange rate time series since 1999",
+      "name": "ECB FX Rates (Frankfurter)",
+      "tagline": "Pull live and historical European Central Bank daily reference exchange rates back to 1999, convert currencies, and compute time-series stats in Claude or Cursor. No API key.",
+      "knows": [
+        "Latest ECB daily reference exchange rates across supported ISO 4217 currencies with selectable base currency and target symbols.",
+        "Exact currency conversions and single-date historical lookups back to 1999-01-04, resolving weekends and holidays to the prior ECB business day.",
+        "Multi-day FX time series returning daily rates alongside computed min, max, average, and percent change statistics."
+      ],
+      "sources": "Official European Central Bank reference rates via Frankfurter API v1 on api.frankfurter.dev, read live at call time. No key.",
+      "hosted_url": "https://ecb-fx-rates-frankfurter-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ecb-fx-rates-frankfurter-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Convert 1000 USD to EUR using the latest European Central Bank reference rate.",
+        "Look up the ECB exchange rate for EUR to GBP and CHF on 2024-06-15.",
+        "Show the EUR to USD rate time series for Q3 2026 with min, max, average, and percent change."
+      ],
+      "tools": [
+        {
+          "name": "get_latest_rates",
+          "title": "Get latest ECB exchange rates",
+          "description": "Fetch the latest European Central Bank daily reference exchange rates from the Frankfurter API. Defaults to base currency EUR and all supported target currencies."
+        },
+        {
+          "name": "convert_currency",
+          "title": "Convert currency using ECB rates",
+          "description": "Convert a numeric amount from one currency to another using the latest or a historical European Central Bank reference exchange rate."
+        },
+        {
+          "name": "get_historical_rate",
+          "title": "Get historical ECB exchange rates",
+          "description": "Look up European Central Bank daily reference exchange rates for a specific historical date (YYYY-MM-DD, starting from 1999-01-04). Weekends and holidays resolve to the prior ECB business day."
+        },
+        {
+          "name": "get_rate_timeseries",
+          "title": "Get ECB FX rate time series",
+          "description": "Retrieve daily European Central Bank reference exchange rates across a date range, including computed min, max, average, and percent change statistics."
+        },
+        {
+          "name": "list_currencies",
+          "title": "List ECB supported currencies",
+          "description": "List all ISO 4217 currencies supported by the European Central Bank Frankfurter API, with optional substring filter by code or name."
+        }
+      ]
+    },
+    {
+      "repo": "pubmed-biomedical-literature-mcp",
+      "topic": "NCBI PubMed biomedical literature search, structured abstracts, MeSH terms, related studies, and citation links",
+      "name": "PubMed Biomedical Literature",
+      "tagline": "Search NCBI PubMed biomedical articles, fetch full abstracts and MeSH terms, and trace citing or related studies directly in Claude or Cursor. No API key required.",
+      "knows": [
+        "Keyword, boolean, and MeSH literature searches across NCBI PubMed returning total match counts, query translations, and PubMed IDs.",
+        "Batch bibliographic summaries for up to 20 PMIDs plus full structured abstracts, MeSH descriptors, DOIs, and PMC IDs.",
+        "NCBI elink citation graphs covering citing articles, reference lists, and computationally similar biomedical papers."
+      ],
+      "sources": "Official NCBI PubMed E-utilities API on eutils.ncbi.nlm.nih.gov, read live at call time. No key.",
+      "hosted_url": "https://pubmed-biomedical-literature-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/pubmed-biomedical-literature-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Search PubMed for recent clinical trials on GLP-1 agonists and cardiovascular outcomes sorted by publication date.",
+        "Fetch the full abstract and MeSH terms for PubMed ID 22745249.",
+        "Find citing articles and computationally related studies for PMID 22745249."
+      ],
+      "tools": [
+        {
+          "name": "search_pubmed",
+          "title": "Search PubMed biomedical literature",
+          "description": "Search NCBI PubMed biomedical literature by keyword, boolean expression, or MeSH terms. Returns total match count, query translation, and matching PubMed IDs (PMIDs)."
+        },
+        {
+          "name": "get_article_summary",
+          "title": "Get PubMed article summaries",
+          "description": "Retrieve bibliographic metadata (title, authors, journal, publication dates, volume, issue, pages, DOI, PMC ID, and publication types) for one or up to 20 PubMed IDs."
+        },
+        {
+          "name": "get_article_abstract",
+          "title": "Get PubMed article abstract and MeSH terms",
+          "description": "Fetch the full structured or unstructured abstract text, MeSH descriptor terms, authors, journal, publication date, DOI, and PMC ID for a PubMed article."
+        },
+        {
+          "name": "get_related_articles",
+          "title": "Get related PubMed articles",
+          "description": "Find computationally similar biomedical articles in PubMed linked to a given PMID using NCBI E-utilities elink."
+        },
+        {
+          "name": "get_citation_links",
+          "title": "Get PubMed citation links",
+          "description": "Retrieve PubMed citing articles (cited_by) and reference lists (references) for a given PMID using NCBI E-utilities elink."
+        }
+      ]
+    },
+    {
+      "repo": "depsdev-oss-supply-chain-mcp",
+      "topic": "Google Open Source Insights (deps.dev) package versions, transitive dependency graphs, OpenSSF Scorecards, and security advisories",
+      "name": "deps.dev OSS Supply Chain",
+      "tagline": "Audit npm, PyPI, Go, Cargo, Maven, and NuGet packages, resolve transitive dependency graphs, and pull OpenSSF Scorecard ratings inside Claude or Cursor. Free, no API key.",
+      "knows": [
+        "Package version metadata, SPDX licenses, SLSA provenance attestations, and deprecation status across npm, PyPI, Go, Cargo, Maven, and NuGet.",
+        "Transitive dependency graph resolution reporting direct, indirect, bundled, and errored dependency counts.",
+        "OpenSSF Scorecard security checks (0 to 10) for source repositories plus GHSA and OSV advisory details with CVSS v3 scores."
+      ],
+      "sources": "Official Google Open Source Insights API v3 on api.deps.dev, read live at call time. No key.",
+      "hosted_url": "https://depsdev-oss-supply-chain-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/depsdev-oss-supply-chain-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Check the OpenSSF Scorecard rating and security checks for github.com/expressjs/express.",
+        "Resolve the transitive dependency graph for npm package express version 4.21.2.",
+        "Look up security advisory GHSA-rv95-896h-c2vc and return its CVE aliases and CVSS v3 score."
+      ],
+      "tools": [
+        {
+          "name": "get_package_info",
+          "title": "Get package versions and metadata",
+          "description": "Look up an open-source package on Google Open Source Insights (deps.dev) across npm, PyPI, Go, Cargo, Maven, or NuGet. Returns total indexed versions, default version, recent releases, and deprecation notices."
+        },
+        {
+          "name": "get_version_details",
+          "title": "Get package version security details",
+          "description": "Retrieve full metadata for a specific package version including SPDX licenses, linked security advisory IDs, SLSA provenances, attestations, and associated source repositories."
+        },
+        {
+          "name": "get_dependency_graph",
+          "title": "Resolve package dependency graph",
+          "description": "Resolve the transitive dependency graph for a specific package version. Returns counts of direct, indirect, bundled, and errored dependencies alongside a structured node list."
+        },
+        {
+          "name": "get_project_scorecard",
+          "title": "Get OpenSSF Scorecard for repository",
+          "description": "Fetch OpenSSF Scorecard security checks, overall score (0 to 10), repository stars, forks, open issues, and license for a source code repository such as \"github.com/expressjs/express\"."
+        },
+        {
+          "name": "get_advisory",
+          "title": "Get security advisory details",
+          "description": "Look up a security advisory by OSV or GHSA identifier (e.g. \"GHSA-rv95-896h-c2vc\"). Returns title, CVE aliases, CVSS v3 score, CVSS vector, and OSV reference URL."
+        }
+      ]
+    },
+    {
+      "repo": "epa-echo-environmental-compliance-mcp",
+      "topic": "U.S. EPA ECHO facility compliance reports, Clean Air and Water permits, enforcement actions, penalties, and regional ESG summaries",
+      "name": "EPA ECHO Environmental Compliance",
+      "tagline": "Search U.S. EPA ECHO regulated facilities, pull Detailed Facility Reports, inspect environmental permits, and audit enforcement penalties from Claude or Cursor. No key needed.",
+      "knows": [
+        "EPA-regulated facility search by state, city, ZIP code, facility name, NAICS or SIC code, and violation status.",
+        "Detailed Facility Reports and permit rosters spanning Clean Air Act, Clean Water Act, RCRA, TRI, and Safe Drinking Water programs.",
+        "Formal enforcement actions, informal notices, penalty totals, and aggregate state or ZIP compliance summaries for ESG due diligence."
+      ],
+      "sources": "Official U.S. EPA ECHO API on echodata.epa.gov, read live at call time. No key.",
+      "hosted_url": "https://epa-echo-environmental-compliance-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/epa-echo-environmental-compliance-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Pull the EPA Detailed Facility Report and active permits for Registry ID 110000350174.",
+        "Search EPA ECHO for facilities in Houston, TX with active environmental violations.",
+        "Get the regional EPA compliance summary and total penalties for ZIP code 28401 in NC."
+      ],
+      "tools": [
+        {
+          "name": "search_facilities",
+          "title": "Search EPA-regulated facilities",
+          "description": "Search U.S. EPA ECHO facilities by state, city, ZIP code, facility name, NAICS/SIC industry code, or violation flag. Returns EPA Registry IDs, addresses, compliance status, quarters in noncompliance, inspections, and penalties."
+        },
+        {
+          "name": "get_facility_compliance_report",
+          "title": "Get EPA Detailed Facility Report",
+          "description": "Retrieve a facility compliance summary from EPA ECHO Detailed Facility Report (DFR) by EPA Registry ID (e.g. \"110000350174\"). Includes per-statute compliance status, inspection counts, quarters in noncompliance, and NAICS/SIC codes."
+        },
+        {
+          "name": "get_facility_permits",
+          "title": "List facility environmental permits",
+          "description": "Extract all EPA environmental permits and program registrations (FRS, Clean Air Act, Clean Water Act, RCRA, TRI, SDWA) for a facility by EPA Registry ID."
+        },
+        {
+          "name": "get_facility_enforcement_actions",
+          "title": "Get facility enforcement actions and penalties",
+          "description": "Retrieve formal enforcement actions, informal violation notices, and penalty totals for a specific facility by EPA Registry ID."
+        },
+        {
+          "name": "search_state_compliance_summary",
+          "title": "Get regional EPA compliance summary",
+          "description": "Retrieve aggregate EPA ECHO compliance statistics for a U.S. state, ZIP code, city, or NAICS sector including total facilities, significant violators, current violators, inspections, enforcement actions, and total penalties."
         }
       ]
     }
