@@ -566,7 +566,7 @@
         "When each name first got a certificate, which CA issued it and when the current one expires."
       ],
       "sources": "certspotter and crt.sh certificate transparency logs, Cloudflare DNS over HTTPS. Passive only, for authorized recon.",
-      "hosted_url": "https://subdomain-finder-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/subdomain-finder-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/subdomain-finder-mcp",
       "npm": null,
       "money_site": {
@@ -667,7 +667,7 @@
         "The FDA label rounding rules and current Daily Values, copied from 21 CFR 101.9."
       ],
       "sources": "USDA FoodData Central (SR Legacy and the April 2026 Foundation Foods release) and the eCFR text of 21 CFR 101.9.",
-      "hosted_url": "https://recipe-nutrition-calculator-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/recipe-nutrition-calculator-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/recipe-nutrition-calculator-mcp",
       "npm": null,
       "money_site": {
@@ -1399,7 +1399,7 @@
         "Recent listings and counts by therapeutic category or reason. It reports FDA data only and gives no medical advice."
       ],
       "sources": "FDA Drug Shortages database through the openFDA drug shortages API (api.fda.gov/drug/shortages.json), updated daily.",
-      "hosted_url": "https://drug-shortage-list-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/drug-shortage-list-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/drug-shortage-list-mcp",
       "npm": null,
       "tools_checked": "2026-11-05",
@@ -1444,7 +1444,7 @@
         "Today's geographies by default, or the 2020 Census or a matching ACS release."
       ],
       "sources": "US Census Bureau Geocoder (geocoding.geo.census.gov), geographies lookup by address and by coordinates.",
-      "hosted_url": "https://address-to-census-tract-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/address-to-census-tract-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/address-to-census-tract-mcp",
       "npm": null,
       "tools_checked": "2026-11-05",
@@ -2071,7 +2071,7 @@
         "Which crossing serves a Mexican or Canadian city (Tijuana: San Ysidro and Otay Mesa; Juarez: the El Paso bridges; Windsor: the Detroit crossings)."
       ],
       "sources": "U.S. Customs and Border Protection Border Wait Times feed (bwt.cbp.gov), read at call time. No key.",
-      "hosted_url": "https://border-wait-times-canada-mexico-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/border-wait-times-canada-mexico-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/border-wait-times-canada-mexico-mcp",
       "npm": null,
       "tools_checked": "2026-11-17",
@@ -2111,7 +2111,7 @@
         "Which closures matter: night curfews and full closures are reported, while NOTAMs that only close an airport to private transient aircraft are kept as notices."
       ],
       "sources": "FAA National Airspace System status (nasstatus.faa.gov), read at call time. No key.",
-      "hosted_url": "https://airport-delays-faa-status-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/airport-delays-faa-status-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/airport-delays-faa-status-mcp",
       "npm": null,
       "tools_checked": "2026-11-17",
@@ -2196,7 +2196,7 @@
         "Which states have not reported the newest week yet, so an older reading is never passed off as this week's."
       ],
       "sources": "CDC National Wastewater Surveillance System viral activity levels, ARI emergency department activity and test positivity on data.cdc.gov (open data), read at call time. No key.",
-      "hosted_url": "https://covid-flu-rsv-wastewater-levels-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/covid-flu-rsv-wastewater-levels-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/covid-flu-rsv-wastewater-levels-mcp",
       "npm": null,
       "tools_checked": "2026-11-17",
@@ -2286,7 +2286,7 @@
         "How close the floodplain is: the straight-line distance to the nearest high-risk, floodway and 0.2% annual chance zones."
       ],
       "sources": "FEMA National Flood Hazard Layer (hazards.fema.gov) and the U.S. Census Bureau geocoder, read at call time. No key.",
-      "hosted_url": "https://flood-zone-lookup-fema-flood-map-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/flood-zone-lookup-fema-flood-map-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/flood-zone-lookup-fema-flood-map-mcp",
       "npm": null,
       "tools_checked": "2026-11-17",
@@ -2326,7 +2326,7 @@
         "Reported nurse and RN staffing hours per resident per day, weekend staffing and staff turnover, next to the state and national averages."
       ],
       "sources": "CMS Provider Data Catalog on data.cms.gov (nursing home Provider Information, Penalties, Health Deficiencies, State and US Averages), the data behind Medicare.gov Care Compare, read at call time. No key.",
-      "hosted_url": "https://nursing-home-ratings-medicare-care-compare-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/nursing-home-ratings-medicare-care-compare-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/nursing-home-ratings-medicare-care-compare-mcp",
       "npm": null,
       "tools_checked": "2026-11-17",
@@ -2366,7 +2366,7 @@
         "The latest kindergarten MMR coverage by state (2025-26), which is published after any model's training data was collected."
       ],
       "sources": "CDC Measles Cases and Outbreaks page and its chart data files, including SchoolVaxView kindergarten MMR coverage, read at call time. No key.",
-      "hosted_url": "https://measles-cases-by-state-outbreak-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/measles-cases-by-state-outbreak-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/measles-cases-by-state-outbreak-mcp",
       "npm": null,
       "tools_checked": "2026-11-17",
@@ -2411,7 +2411,7 @@
         "Each hospital's ER median time from arrival to leaving and its rate of patients who left before being seen, against the state and national averages."
       ],
       "sources": "CMS Care Compare hospital datasets in the Provider Data Catalog on data.cms.gov (Hospital General Information, Patient survey (HCAHPS), Timely and Effective Care), read at call time. No key.",
-      "hosted_url": "https://hospital-ratings-cms-star-ratings-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/hospital-ratings-cms-star-ratings-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/hospital-ratings-cms-star-ratings-mcp",
       "npm": null,
       "tools_checked": "2026-11-17",
@@ -2536,7 +2536,7 @@
         "Which restaurants in a city, NYC borough or ZIP code failed an inspection or were closed by the Health Department in the last days or weeks."
       ],
       "sources": "City open data read at call time with no key: NYC DOHMH Restaurant Inspection Results, Chicago CDPH Food Inspections, Austin Public Health Food Establishment Inspection Scores and Boston Inspectional Services Food Establishment Inspections.",
-      "hosted_url": "https://restaurant-health-inspection-scores-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/restaurant-health-inspection-scores-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/restaurant-health-inspection-scores-mcp",
       "npm": null,
       "tools_checked": "2026-11-24",
@@ -2626,7 +2626,7 @@
         "Each agency's quality measures, hospital use, Medicare spending and (for hospices) the Hospice Care Index and visits in the last days of life, next to the state and national averages."
       ],
       "sources": "CMS Provider Data Catalog on data.cms.gov (Home Health Care Agencies, HHCAHPS, Hospice General Information, Provider Data, CAHPS Hospice Survey, ZIP codes served, state and national data), the data behind Medicare.gov Care Compare, read at call time. No key.",
-      "hosted_url": "https://home-health-hospice-ratings-care-compare-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/home-health-hospice-ratings-care-compare-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/home-health-hospice-ratings-care-compare-mcp",
       "npm": null,
       "tools_checked": "2026-11-24",
@@ -2671,7 +2671,7 @@
         "Live consumer ODI safety complaint counts (crashes, fires, injuries, deaths, top defect components) and official NHTSA 5-Star NCAP crash-test ratings and rollover risk percentages."
       ],
       "sources": "US DOT NHTSA vPIC API (vpic.nhtsa.dot.gov/api/vehicles) and NHTSA Safety APIs (api.nhtsa.gov/recalls, /complaints, /SafetyRatings), read at call time. No key.",
-      "hosted_url": "https://nhtsa-vehicle-recalls-vin-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/nhtsa-vehicle-recalls-vin-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/nhtsa-vehicle-recalls-vin-mcp",
       "npm": null,
       "tools_checked": "2026-11-24",
@@ -2716,7 +2716,7 @@
         "Every US bank failure on the official FDIC Failed Bank List from 1934 through 2026, with assets, deposits, and estimated Deposit Insurance Fund (DIF) cost."
       ],
       "sources": "FDIC BankFind Suite public API on api.fdic.gov/banks (institutions, financials/Call Reports, failures, and branch locations), read live at call time. No key.",
-      "hosted_url": "https://fdic-bank-health-financials-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/fdic-bank-health-financials-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/fdic-bank-health-financials-mcp",
       "npm": null,
       "tools_checked": "2026-11-24",
@@ -2761,7 +2761,7 @@
         "Official FEMA federal aid obligation totals for any disaster number: Individual Assistance approvals, IHP/Housing/Other Needs dollars, Public Assistance emergency vs permanent work, and Hazard Mitigation grants."
       ],
       "sources": "OpenFEMA public API on fema.gov/api/open (FemaWebDisasterDeclarations v1, DisasterDeclarationsSummaries v2, and FemaWebDisasterSummaries v1), read live at call time. No key.",
-      "hosted_url": "https://fema-disaster-declarations-aid-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/fema-disaster-declarations-aid-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/fema-disaster-declarations-aid-mcp",
       "npm": null,
       "tools_checked": "2026-11-24",
@@ -2806,7 +2806,7 @@
         "Audited US-GAAP XBRL financial facts from data.sec.gov, including revenue, net income, operating income, assets, liabilities, cash, diluted EPS, and derived margins across annual or quarterly periods."
       ],
       "sources": "Official U.S. SEC EDGAR public APIs on sec.gov and data.sec.gov (company_tickers.json, submissions, XBRL companyfacts, and Form 4 XML archives), read live at call time. No key.",
-      "hosted_url": "https://sec-edgar-filings-10k-8k-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/sec-edgar-filings-10k-8k-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp",
       "npm": null,
       "tools_checked": "2026-12-02",
@@ -2856,7 +2856,7 @@
         "Unpublished Federal Register Public Inspection filings scheduled for upcoming official publication, giving compliance and legal teams early visibility into imminent federal agency rules."
       ],
       "sources": "Official U.S. Federal Register public API on federalregister.gov (National Archives and Records Administration), read live at call time. No key.",
-      "hosted_url": "https://federal-register-regulations-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/federal-register-regulations-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/federal-register-regulations-mcp",
       "npm": null,
       "tools_checked": "2026-12-02",
@@ -2906,7 +2906,7 @@
         "FAERS post-market drug safety reports with top MedDRA reaction counts plus Structured Product Labeling (SPL) prescribing data including boxed warnings, indications, dosage, and interactions."
       ],
       "sources": "Official U.S. FDA openFDA public APIs on api.fda.gov (drug and device enforcement, 510(k) clearances, FAERS adverse events, and SPL drug labels), read live at call time. No key.",
-      "hosted_url": "https://fda-drug-device-recalls-openfda-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/fda-drug-device-recalls-openfda-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/fda-drug-device-recalls-openfda-mcp",
       "npm": null,
       "tools_checked": "2026-12-02",
@@ -2956,7 +2956,7 @@
         "Active pharma and biotech sponsor trial pipelines with phase breakdowns plus live global registry counts across more than 614,000 registered clinical studies."
       ],
       "sources": "Official U.S. National Library of Medicine ClinicalTrials.gov REST API v2 on clinicaltrials.gov, read live at call time. No key.",
-      "hosted_url": "https://clinicaltrials-gov-biotech-studies-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/clinicaltrials-gov-biotech-studies-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/clinicaltrials-gov-biotech-studies-mcp",
       "npm": null,
       "tools_checked": "2026-12-02",
@@ -3006,7 +3006,7 @@
         "Single-CVE lookups and filtered searches against the NIST NVD CVE 2.0 API with CVSS scores, vectors, CWEs, affected CPEs, references, and live CISA KEV cross-checks."
       ],
       "sources": "Official U.S. CISA Known Exploited Vulnerabilities JSON feed on cisa.gov and NIST National Vulnerability Database CVE 2.0 API on services.nvd.nist.gov, read live at call time. No key.",
-      "hosted_url": "https://cisa-kev-nvd-cve-vulnerability-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/cisa-kev-nvd-cve-vulnerability-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp",
       "npm": null,
       "tools_checked": "2026-12-02",
@@ -3056,7 +3056,7 @@
         "Full World Development Indicators (WDI) catalog search with methodology notes plus country and regional filtering by ISO code, region, and income group."
       ],
       "sources": "Official World Bank Indicators REST API v2 on api.worldbank.org, read live at call time. No key.",
-      "hosted_url": "https://world-bank-macro-indicators-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-3.lipmichal.workers.dev/world-bank-macro-indicators-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/world-bank-macro-indicators-mcp",
       "npm": null,
       "tools_checked": "2026-12-02",
@@ -4397,6 +4397,256 @@
           "name": "search_datasets",
           "title": "Search GBIF biodiversity datasets",
           "description": "Search GBIF published biodiversity datasets, checklists, and sampling event studies by keyword, type, or publishing country."
+        }
+      ]
+    },
+    {
+      "repo": "noaa-aviation-weather-metar-taf-mcp",
+      "topic": "NOAA aviation weather METAR observations, TAF forecasts, airport metadata, PIREPs, and AIRMET/SIGMET advisories",
+      "name": "NOAA Aviation Weather METAR & TAF",
+      "tagline": "Check live METAR observations, TAF terminal forecasts, airport runway data, PIREPs, and active US AIRMET or SIGMET advisories for dispatch and flight ops inside Claude or Cursor.",
+      "knows": [
+        "Live METAR surface weather observations and Terminal Aerodrome Forecasts (TAF) for ICAO airport codes.",
+        "Official airport metadata including IATA/FAA codes, elevation, coordinates, runway counts, and radio frequencies.",
+        "Recent Pilot Reports (PIREPs) and active US AIRMET/SIGMET hazard advisories for turbulence, icing, and IFR conditions."
+      ],
+      "sources": "Official NOAA Aviation Weather Center API on aviationweather.gov, read live at call time. No key.",
+      "hosted_url": "https://noaa-aviation-weather-metar-taf-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/noaa-aviation-weather-metar-taf-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Fetch the current METAR weather observation and flight category for KJFK and KORD.",
+        "Pull the latest TAF forecast and airport radio frequencies for KSFO.",
+        "Check active US AIRMET and SIGMET turbulence advisories and nearby PIREPs around KDEN."
+      ],
+      "tools": [
+        {
+          "name": "get_metar",
+          "title": "Get METAR aviation weather observations",
+          "description": "Fetch live METAR surface aviation weather observations (temperature, dewpoint, wind, visibility, altimeter, flight category, raw METAR) for one or more ICAO airport codes."
+        },
+        {
+          "name": "get_taf",
+          "title": "Get TAF terminal aerodrome forecasts",
+          "description": "Fetch live Terminal Aerodrome Forecasts (TAF) with validity periods and raw forecast text for one or more ICAO airport codes."
+        },
+        {
+          "name": "get_airport_info",
+          "title": "Get airport metadata and frequencies",
+          "description": "Retrieve official airport metadata including IATA/FAA codes, coordinates, elevation, runway count, tower status, and radio frequencies."
+        },
+        {
+          "name": "get_pireps",
+          "title": "Get pilot reports (PIREPs)",
+          "description": "Retrieve recent Pilot Reports (PIREPs) for turbulence, icing, and in-flight weather near an airport or within a geographic bounding box."
+        },
+        {
+          "name": "get_airsigmets",
+          "title": "Get active US AIRMET and SIGMET advisories",
+          "description": "Fetch active US AIRMET and SIGMET weather hazard advisories (convective, turbulence, icing, IFR) with altitude bounds and movement."
+        }
+      ]
+    },
+    {
+      "repo": "us-census-geocoder-fips-mcp",
+      "topic": "US Census TIGER/Line geocoding, State and County FIPS codes, Census tracts, blocks, and Congressional districts",
+      "name": "US Census Geocoder & FIPS",
+      "tagline": "Geocode US street addresses, reverse-lookup coordinates, and pull official State or County FIPS codes, Census tracts, and Congressional districts for underwriting and GIS work inside Claude or Cursor.",
+      "knows": [
+        "Single-line and structured US street address geocoding backed by official Census TIGER/Line files.",
+        "Reverse coordinate lookups returning State FIPS, County FIPS, Census Tract, Block Group, and Block GEOID.",
+        "Current US Congressional District and state legislative district lookups for compliance and territory mapping."
+      ],
+      "sources": "Official US Census Bureau Geocoder API on geocoding.geo.census.gov, read live at call time. No key.",
+      "hosted_url": "https://us-census-geocoder-fips-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/us-census-geocoder-fips-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Geocode 4600 Silver Hill Rd, Washington, DC 20233 and return its Census Tract and Block GEOID.",
+        "Look up the US Congressional District and County FIPS code for 38.8450, -76.9274.",
+        "Match the structured address 1600 Amphitheatre Pkwy, Mountain View, CA 94043 with FIPS geography."
+      ],
+      "tools": [
+        {
+          "name": "geocode_address",
+          "title": "Geocode a US street address",
+          "description": "Geocode a single-line US street address using the official US Census TIGER/Line Geocoder, returning coordinates and standardized components."
+        },
+        {
+          "name": "geocode_coordinates",
+          "title": "Reverse geocode US coordinates to Census geographies",
+          "description": "Resolve US latitude and longitude coordinates to official Census geographies including State/County FIPS, Census Tract, Block GEOID, and districts."
+        },
+        {
+          "name": "get_census_tract_block",
+          "title": "Get Census tract, block, and FIPS codes",
+          "description": "Extract State FIPS, County FIPS, Census Tract, Block Group, and Census Block GEOID from a US street address or latitude/longitude pair."
+        },
+        {
+          "name": "get_congressional_district",
+          "title": "Get US Congressional and legislative districts",
+          "description": "Look up the current US Congressional District, State Senate District, State House District, and County FIPS for any US address or coordinate."
+        },
+        {
+          "name": "match_structured_address",
+          "title": "Match a structured US street address",
+          "description": "Geocode a structured US address with separate street, city, state, and ZIP fields, optionally returning Census FIPS and tract data."
+        }
+      ]
+    },
+    {
+      "repo": "nhtsa-vpic-vin-decoder-mcp",
+      "topic": "NHTSA vPIC VIN decoding, extended ADAS and EV specs, make/model-year catalogs, WMI manufacturers, and DOT plant codes",
+      "name": "NHTSA vPIC VIN Decoder",
+      "tagline": "Decode US vehicle VINs, inspect ADAS and EV battery specs, look up WMI manufacturers, and query DOT plant codes for auto insurance, fleet, and dealer workflows inside Claude or Cursor.",
+      "knows": [
+        "Standard and extended 17-character or wildcard VIN decoding for make, model, engine, ADAS safety, and EV specs.",
+        "Official NHTSA make and model-year catalogs plus 3-character and 6-character WMI manufacturer lookups.",
+        "DOT manufacturing plant codes for tire, brake hose, glazing, and retread facilities by report year."
+      ],
+      "sources": "Official NHTSA vPIC Vehicle API on vpic.nhtsa.dot.gov, read live at call time. No key.",
+      "hosted_url": "https://nhtsa-vpic-vin-decoder-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nhtsa-vpic-vin-decoder-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Decode partial VIN 5UXWX7C5*BA with NHTSA vPIC and show make, model, year, and body class.",
+        "Look up the manufacturer behind WMI prefix 1FD and list Ford models for model year 2024.",
+        "Query NHTSA DOT tire equipment plant codes reported for 2023."
+      ],
+      "tools": [
+        {
+          "name": "decode_vin",
+          "title": "Decode vehicle VIN via NHTSA vPIC",
+          "description": "Decode a full 17-character or partial US VIN (wildcards * supported) into populated NHTSA vPIC make, model, year, engine, body class, and plant fields."
+        },
+        {
+          "name": "decode_vin_extended",
+          "title": "Decode extended VIN attributes via NHTSA vPIC",
+          "description": "Decode extended NHTSA vPIC vehicle data including ADAS driver-assistance features, safety restraints, GVWR, and EV/battery specifications."
+        },
+        {
+          "name": "get_models_for_make_year",
+          "title": "List vehicle models by make and model year",
+          "description": "Retrieve NHTSA-registered vehicle models for a manufacturer make and model year, optionally filtered by vehicle type."
+        },
+        {
+          "name": "get_wmi_manufacturer",
+          "title": "Decode World Manufacturer Identifier (WMI)",
+          "description": "Look up the legal manufacturer, common name, parent company, and vehicle type for a 3-character or 6-character VIN WMI prefix."
+        },
+        {
+          "name": "get_equipment_plant_codes",
+          "title": "Get NHTSA DOT equipment plant codes",
+          "description": "Query official NHTSA DOT plant codes for tire (1), brake hose (3), glazing (13), or retread (16) manufacturing facilities by year."
+        }
+      ]
+    },
+    {
+      "repo": "peeringdb-isp-network-asn-mcp",
+      "topic": "PeeringDB ISP ASN profiles, global Internet Exchange Points (IXPs), colocation facilities, peering ports, and telecom organizations",
+      "name": "PeeringDB ISP Network & ASN",
+      "tagline": "Inspect ISP and enterprise ASN peering policies, search global IXPs and carrier-neutral colocation facilities, and audit peering ports for network ops inside Claude or Cursor.",
+      "knows": [
+        "Autonomous System (ASN) network profiles including peering policy, IRR AS-SET, and IPv4/IPv6 prefix counts.",
+        "Global Internet Exchange Point (IXP) and colocation data center lookups by city, country, or CLLI code.",
+        "Per-ASN IXP peering LAN connections, port speeds, route-server status, and telecom organization directories."
+      ],
+      "sources": "Official PeeringDB API on www.peeringdb.com, read live at call time. No key.",
+      "hosted_url": "https://peeringdb-isp-network-asn-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/peeringdb-isp-network-asn-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Look up ASN 13335 in PeeringDB and show its IRR AS-SET, peering policy, and prefix limits.",
+        "Search colocation data center facilities in Ashburn, US with Equinix in the name.",
+        "List the Internet Exchange peering ports and speeds for AS15169."
+      ],
+      "tools": [
+        {
+          "name": "lookup_network_by_asn",
+          "title": "Look up ISP or enterprise network by ASN",
+          "description": "Query PeeringDB for an ISP, CDN, or enterprise Autonomous System by ASN or organization name, returning peering policy, IRR AS-SET, and IPv4/IPv6 prefix counts."
+        },
+        {
+          "name": "search_internet_exchanges",
+          "title": "Search global Internet Exchange Points (IXPs)",
+          "description": "Search PeeringDB for Internet Exchange Points (IXPs) by name, city, or 2-letter ISO country code."
+        },
+        {
+          "name": "search_colocation_facilities",
+          "title": "Search colocation data center facilities",
+          "description": "Search PeeringDB for carrier-neutral data centers and colocation facilities by name, city, country, or CLLI code."
+        },
+        {
+          "name": "get_network_peering_exchanges",
+          "title": "Get IXP peering ports for an ASN",
+          "description": "List the Internet Exchange LAN connections, IPv4/IPv6 peering addresses, route-server status, and port speeds for a given ASN."
+        },
+        {
+          "name": "search_telecom_organizations",
+          "title": "Search telecom and network organizations",
+          "description": "Search PeeringDB organizations (ISPs, IXP operators, data center providers) by name or 2-letter country code."
+        }
+      ]
+    },
+    {
+      "repo": "nominatim-osm-geocoding-mcp",
+      "topic": "OpenStreetMap Nominatim worldwide forward and reverse geocoding, OSM object lookups, structured addresses, and bounding boxes",
+      "name": "Nominatim OSM Geocoding",
+      "tagline": "Run worldwide forward and reverse geocoding, inspect OpenStreetMap nodes and ways, and pull city bounding boxes for logistics and mapping workflows inside Claude or Cursor.",
+      "knows": [
+        "Worldwide forward geocoding for free-text and structured street addresses via OpenStreetMap Nominatim.",
+        "Reverse geocoding from global coordinates to street address, neighborhood, postal code, and country.",
+        "Typed OSM node, way, and relation lookups plus geographic bounding boxes for cities and regions."
+      ],
+      "sources": "Official OpenStreetMap Nominatim API on nominatim.openstreetmap.org, read live at call time. No key.",
+      "hosted_url": "https://nominatim-osm-geocoding-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nominatim-osm-geocoding-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Geocode the Empire State Building in New York and return its coordinates and OSM ID.",
+        "Reverse geocode 40.7484, -73.9857 into a street address and postal code.",
+        "Get the geographic bounding box for Greater London from OpenStreetMap Nominatim."
+      ],
+      "tools": [
+        {
+          "name": "geocode_place",
+          "title": "Forward geocode a global place or address",
+          "description": "Search OpenStreetMap Nominatim for any worldwide address, city, landmark, or POI, returning coordinates, address breakdown, and OSM metadata."
+        },
+        {
+          "name": "reverse_geocode",
+          "title": "Reverse geocode global coordinates",
+          "description": "Convert any global latitude and longitude into a human-readable street address, neighborhood, city, postal code, and country via OpenStreetMap Nominatim."
+        },
+        {
+          "name": "lookup_osm_object",
+          "title": "Look up OpenStreetMap objects by OSM ID",
+          "description": "Fetch coordinates, address details, and bounding boxes for one or more OpenStreetMap nodes (N), ways (W), or relations (R)."
+        },
+        {
+          "name": "search_structured_address",
+          "title": "Geocode a structured global address",
+          "description": "Search OpenStreetMap Nominatim using separate street, city, county, state, country, and postalcode parameters."
+        },
+        {
+          "name": "get_place_bounding_box",
+          "title": "Get geographic bounding box for a place",
+          "description": "Retrieve south, north, west, and east bounding box coordinates and center points for any global city, state, country, or landmark."
         }
       ]
     }

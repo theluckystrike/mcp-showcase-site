@@ -911,6 +911,806 @@
     "io-alls-well-monitoring",
     "com-leadfriendly-lead-friendly"
    ]
+  },
+  "com-sendpaybusiness-app-free-business-tools": {
+   "title": "SendPay free business MCP server review, 21 tools, grade A",
+   "description": "SendPay free business MCP (Free VAT, card fee, loan, mortgage, margin, ROI and break-even calculators). 21 tools, no sign-in, grade A (98/100) on 2 Nov 2026.",
+   "lead": "SendPay free business runs a hosted MCP endpoint at https://www.sendpaybusiness.com/api/mcp. Its registry listing covers free VAT, card fee, loan, mortgage, margin, ROI and break-even calculators plus IBAN/SWIFT checks. It doesn't require sign-in. On 2 November 2026 our check found 21 live tools and scored it 98 of 100 (grade A). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "ai-melso-mcp",
+    "ai-saifs-payment-reconciliation",
+    "ai-thoughtbox-api-thoughts"
+   ]
+  },
+  "com-chatwithhal-mcp": {
+   "title": "HAL MCP server review, 134 tools, grade D",
+   "description": "HAL MCP (Customer conversations, help center, CRM, deals and email campaigns on HAL). 134 tools, API key sign-in, grade D (58/100) on 2 Nov 2026.",
+   "lead": "HAL runs a hosted MCP endpoint at https://api.chatwithhal.com/mcp. Its registry listing covers customer conversations, help center, CRM, deals and email campaigns on HAL (chatwithhal.com). It uses custom authentication. On 2 November 2026 it listed 134 tools and scored 58 of 100 (grade D). Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "com-deepseoanalysis-seo-audit",
+    "io-usefulapi-copper",
+    "ai-alvinsclub-studio-seo"
+   ]
+  },
+  "io-usefulapi-lightspeed-r-series": {
+   "title": "Lightspeed Retail MCP server review, 17 tools, grade A",
+   "description": "Lightspeed Retail (R-Series) MCP (Read Lightspeed R-Series items, stock, sales, customers and POs). 17 tools, OAuth sign-in, grade A (96/100) on 2 Nov 2026.",
+   "lead": "Lightspeed Retail (R-Series) runs a hosted MCP endpoint at https://lightspeed-r-series.usefulapi.io/mcp. Its registry listing covers read Lightspeed R-Series items, stock, sales, customers and POs, create customers and set stock. You sign in with OAuth. On 2 November 2026 it exposed 17 tools and scored 96 of 100 (grade A). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "io-usefulapi-copper",
+    "ai-alvinsclub-studio-seo",
+    "ai-gtmworks-apollo-audit"
+   ]
+  },
+  "ai-waj-waj": {
+   "title": "WAJ MCP server review, grade B (85/100)",
+   "description": "WAJ MCP (Bookings, clients, staff, services, marketing, inventory and reports for salons, spas and clinics). OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "WAJ runs a hosted MCP endpoint at https://mcp.waj.ai/mcp. Its registry listing covers bookings, clients, staff, services, marketing, inventory and reports for salons, spas and clinics. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "ai-alvinsclub-studio-seo",
+    "ai-gtmworks-apollo-audit",
+    "com-jojapi-linkedin"
+   ]
+  },
+  "com-deepseoanalysis-seo-audit": {
+   "title": "Seo audit MCP server review, grade F (46/100)",
+   "description": "Seo audit MCP (Run SEO + AI-visibility (GEO) audits from Claude, Cursor & other AI clients). API key sign-in, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Seo audit runs a hosted MCP endpoint at https://deepseoanalysis.com/api/mcp. Its registry listing covers run SEO + AI-visibility (GEO) audits from Claude, Cursor & other AI clients. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 46 of 100 (grade F) on 2 November 2026. Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "ai-gtmworks-apollo-audit",
+    "com-jojapi-linkedin",
+    "ai-viite-business-studio"
+   ]
+  },
+  "com-getfairquery-agent-trust-mcp": {
+   "title": "Fairquery Agent Trust & MCP server review, 21 tools, grade A",
+   "description": "Fairquery Agent Trust & MCP (PII/secret redaction, email checks, sanctions screening, OSV lookups and). 21 tools, no sign-in, grade A (97/100) on 2 Nov 2026.",
+   "lead": "Fairquery Agent Trust & runs a hosted MCP endpoint at https://mcp.getfairquery.com/mcp. Its registry listing covers PII/secret redaction, email checks, sanctions screening, OSV lookups and an MCP server pre-check. It doesn't require sign-in. On 2 November 2026 our check found 21 live tools and scored it 97 of 100 (grade A). Testing another remote endpoint before rollout? Run a live [MCP readiness check](/check/) or review our [MCP readiness audit](/services/).",
+   "related": [
+    "com-odilelabs-odile",
+    "io-usefulapi-ns1",
+    "com-orabrain-prax-data-services"
+   ]
+  },
+  "io-usefulapi-copper": {
+   "title": "Copper MCP server review, 22 tools, grade A",
+   "description": "Copper MCP (Read and write Copper CRM people, companies, opportunities and activities). 22 tools, OAuth sign-in, grade A (94/100) on 2 Nov 2026.",
+   "lead": "Copper runs a hosted MCP endpoint at https://copper.usefulapi.io/mcp. Its registry listing covers read and write Copper CRM people, companies, opportunities and activities. You sign in with OAuth. On 2 November 2026 it exposed 22 tools and scored 94 of 100 (grade A). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "ai-viite-business-studio",
+    "com-aframeonline-aframe",
+    "com-frazzlecrm-frazzlecrm"
+   ]
+  },
+  "com-mcp-revenue-empire-japan-public-ledgers": {
+   "title": "Japan Public Ledgers MCP server review, 172 tools, grade C",
+   "description": "Japan Public Ledgers MCP (Tamper-evident daily ledgers of 12 Japanese public-data domains, with). 172 tools, no sign-in, grade C (67/100) on 2 Nov 2026.",
+   "lead": "Japan Public Ledgers runs a hosted MCP endpoint at https://mcp.mcp-revenue-empire.com/mcp. Its registry listing covers tamper-evident daily ledgers of 12 Japanese public-data domains, with cross-ledger entity search. It doesn't require sign-in. On 2 November 2026 our check found 172 live tools and scored it 67 of 100 (grade C). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "com-textforagents-paper-rails-payment-rehearsal",
+    "com-crm-connector-crm-connector",
+    "com-imperioutils-fisco-it"
+   ]
+  },
+  "ai-alvinsclub-studio-seo": {
+   "title": "SEO & GEO by Alvin's MCP server review, grade B (85/100)",
+   "description": "SEO & GEO by Alvin's Club MCP (SEO audit and AI visibility check for your website, plus Search Console keyword). OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "SEO & GEO by Alvin's Club runs a hosted MCP endpoint at https://studio.alvinsclub.ai/seo/mcp. Its registry listing covers SEO audit and AI visibility check for your website, plus Search Console keyword opportunities. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "com-frazzlecrm-frazzlecrm",
+    "io-betterlytics-mcp",
+    "com-traceflowlabs-lens-geo-audit"
+   ]
+  },
+  "ai-gtmworks-apollo-audit": {
+   "title": "Apollo.io Audit by GTM MCP server review, grade B (85/100)",
+   "description": "Apollo.io Audit by GTM Works MCP (Free, read-only Apollo.io audit, duplicate accounts, double-enrolled). OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "Apollo.io Audit by GTM Works runs a hosted MCP endpoint at https://app.gtmworks.ai/mcp. Its registry listing covers free, read-only Apollo.io audit, duplicate accounts, double-enrolled contacts, stalled workflows. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "io-betterlytics-mcp",
+    "com-traceflowlabs-lens-geo-audit",
+    "ai-pickrun-pickrun"
+   ]
+  },
+  "ai-levelfour-levelfour-mcp": {
+   "title": "Levelfour MCP server review, grade B (85/100)",
+   "description": "Levelfour MCP (Cloud, SaaS and AI spend in one system of record. Each saving applied for you or shipped as code). OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "Levelfour runs a hosted MCP endpoint at https://mcp.levelfour.ai/mcp. Its registry listing covers cloud, SaaS and AI spend in one system of record. Each saving applied for you or shipped as code. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). Comparing hosted connectors against self-hosting? Read [run your own MCP stack](/run-your-own-mcp-stack/) or explore our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "io-accurecord-icd10-coding",
+    "io-smartroutes-smartroutes",
+    "com-emailkind-emailkind"
+   ]
+  },
+  "io-mcp-marketplace-search": {
+   "title": "MCP Marketplace MCP server review, 7 tools, grade B",
+   "description": "MCP Marketplace MCP (Search and install 4,000+ security-scanned MCP servers from inside any MCP-aware AI). 7 tools, no sign-in, grade B (81/100) on 2 Nov 2026.",
+   "lead": "MCP Marketplace runs a hosted MCP endpoint at https://mcp-marketplace.io/api/mcp/mcp. Its registry listing covers search and install 4,000+ security-scanned MCP servers from inside any MCP-aware AI client. It doesn't require sign-in. On 2 November 2026 our check found 7 live tools and scored it 81 of 100 (grade B). Testing another remote endpoint before rollout? Run a live [MCP readiness check](/check/) or review our [MCP readiness audit](/services/).",
+   "related": [
+    "com-sanctionlistcheck-sanctionlistcheck",
+    "com-getfairquery-agent-trust-mcp",
+    "ai-gomain-domains"
+   ]
+  },
+  "ai-gomain-domains": {
+   "title": "GoMain MCP server review, 15 tools, grade A",
+   "description": "GoMain MCP (Domain availability and prices from 40+ registrars, name checks, DNS setup, and a domain). 15 tools, no sign-in, grade A (98/100) on 2 Nov 2026.",
+   "lead": "GoMain runs a hosted MCP endpoint at https://gomain.hottub.workers.dev/mcp. Its registry listing covers domain availability and prices from 40+ registrars, name checks, DNS setup, and a domain broker. It doesn't require sign-in. On 2 November 2026 our check found 15 live tools and scored it 98 of 100 (grade A). Testing another remote endpoint before rollout? Run a live [MCP readiness check](/check/) or review our [MCP readiness audit](/services/).",
+   "related": [
+    "com-getfairquery-agent-trust-mcp",
+    "io-mcp-marketplace-search",
+    "com-corporary-corporary"
+   ]
+  },
+  "io-usefulapi-hdphotohub": {
+   "title": "HDPhotoHub MCP server review, 20 tools, grade B",
+   "description": "HDPhotoHub MCP (Manage HDPhotoHub sites, clients, orders and media for real estate photography). 20 tools, OAuth sign-in, grade B (88/100) on 2 Nov 2026.",
+   "lead": "HDPhotoHub runs a hosted MCP endpoint at https://hdphotohub.usefulapi.io/mcp. Its registry listing covers manage HDPhotoHub sites, clients, orders and media for real estate photography. You sign in with OAuth. On 2 November 2026 it exposed 20 tools and scored 88 of 100 (grade B). Comparing hosted connectors against self-hosting? Read [run your own MCP stack](/run-your-own-mcp-stack/) or explore our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "io-usefulapi-taleez",
+    "com-evryroom-property-search",
+    "io-forthclear-liquidation"
+   ]
+  },
+  "com-jojapi-linkedin": {
+   "title": "LinkedIn API MCP server review, 12 tools, grade B",
+   "description": "LinkedIn API MCP (LinkedIn, The LinkedIn Data API offers access to detailed information on individuals). 12 tools, no sign-in, grade B (86/100) on 2 Nov 2026.",
+   "lead": "LinkedIn API runs a hosted MCP endpoint at https://mcp.jojapi.com/linkedin. Its registry listing covers linkedIn, The LinkedIn Data API offers access to detailed information on individuals, companies. It doesn't require sign-in. On 2 November 2026 our check found 12 live tools and scored it 86 of 100 (grade B). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "ai-contentsweep-data-quality-gate",
+    "com-listsignal-listsignal",
+    "com-addsynapse-woocommerce"
+   ]
+  },
+  "ai-viite-business-studio": {
+   "title": "Business Studio MCP server review, grade B (85/100)",
+   "description": "Business Studio MCP (Your business board for Claude and ChatGPT, tasks, sub-cards, CRM, posts, tracked links). OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "Business Studio runs a hosted MCP endpoint at https://platform-api.viite.ai/api/mcp. Its registry listing covers your business board for Claude and ChatGPT, tasks, sub-cards, CRM, posts, tracked links. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "com-listsignal-listsignal",
+    "com-addsynapse-woocommerce",
+    "io-linkfetch-linkedin"
+   ]
+  },
+  "com-codestringers-mcp": {
+   "title": "CodeStringers MCP server review, 10 tools, grade D",
+   "description": "CodeStringers MCP (Search CodeStringers' Zoho & custom-software content and business details, live). 10 tools, API key sign-in, grade D (59/100) on 2 Nov 2026.",
+   "lead": "CodeStringers runs a hosted MCP endpoint at https://www.codestringers.com/_api/mcp. Its registry listing covers search CodeStringers' Zoho & custom-software content and business details, live. It uses custom authentication. On 2 November 2026 it listed 10 tools and scored 59 of 100 (grade D). Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "com-screenrove-screenrove",
+    "ai-levelfour-levelfour-mcp",
+    "ai-calendarmcp-server"
+   ]
+  },
+  "com-aframeonline-aframe": {
+   "title": "AFrame Real Estate MCP server review, grade F (39/100)",
+   "description": "AFrame Real Estate MCP (Manage real estate transactions, contacts, tasks, dates, notes and files, and search). API key sign-in, grade F (39/100) on 2 Nov 2026.",
+   "lead": "AFrame Real Estate runs a hosted MCP endpoint at https://api.aframeonline.com/api-pub/mcp. Its registry listing covers manage real estate transactions, contacts, tasks, dates, notes and files, and search AFrame help. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 39 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "io-linkfetch-linkedin",
+    "com-clientposture-mcp",
+    "io-simulis-brain"
+   ]
+  },
+  "com-frazzlecrm-frazzlecrm": {
+   "title": "FrazzleCRM MCP server review, grade F (34/100)",
+   "description": "FrazzleCRM MCP (CRM + visual automation builder AI agents can drive via MCP, contacts, tags, maps, email/SMS). API key sign-in, grade F (34/100) on 2 Nov 2026.",
+   "lead": "FrazzleCRM runs a hosted MCP endpoint at https://app.frazzlecrm.com/api/mcp. Its registry listing covers CRM + visual automation builder AI agents can drive via MCP, contacts, tags, maps, email/SMS flows. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 34 of 100 (grade F) on 2 November 2026. Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "com-clientposture-mcp",
+    "io-simulis-brain",
+    "com-poolproflorida-pool-pro-florida"
+   ]
+  },
+  "io-usefulapi-finale-inventory": {
+   "title": "Finale Inventory MCP server review, 13 tools, grade A",
+   "description": "Finale Inventory MCP (Read Finale Inventory products, stock, orders and shipments, create draft). 13 tools, OAuth sign-in, grade A (96/100) on 2 Nov 2026.",
+   "lead": "Finale Inventory runs a hosted MCP endpoint at https://finale-inventory.usefulapi.io/mcp. Its registry listing covers read Finale Inventory products, stock, orders and shipments, create draft purchase orders. You sign in with OAuth. On 2 November 2026 it exposed 13 tools and scored 96 of 100 (grade A). Comparing hosted connectors against self-hosting? Read [run your own MCP stack](/run-your-own-mcp-stack/) or explore our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "com-tvc-mall-customer-mcp",
+    "com-kvartiry-phuket-phuket",
+    "io-usefulapi-hirehop"
+   ]
+  },
+  "ai-melso-mcp": {
+   "title": "Melso MCP server review, grade B (85/100)",
+   "description": "Melso MCP (Spanish invoicing (Verifactu/TicketBAI), bookkeeping, bank and tax returns for autónomos and SLs). OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "Melso runs a hosted MCP endpoint at https://mcp.melso.ai/mcp. Its registry listing covers spanish invoicing (Verifactu/TicketBAI), bookkeeping, bank and tax returns for autónomos and SLs. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "io-usefulapi-superfaktura",
+    "ai-fincontext-fincontext",
+    "ai-bankee-inferventis-mcp"
+   ]
+  },
+  "ai-saifs-payment-reconciliation": {
+   "title": "Payment Reconciliation & MCP server review, grade B (85/100)",
+   "description": "Payment Reconciliation & MCP (Match bank receipts and payments to invoices with confidence, deductions and). OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "Payment Reconciliation & runs a hosted MCP endpoint at https://payment-reconciliation-mcp-microsoft.saifs.ai/mcp. Its registry listing covers match bank receipts and payments to invoices with confidence, deductions and exceptions. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "ai-fincontext-fincontext",
+    "ai-bankee-inferventis-mcp",
+    "com-textforagents-paper-rails-payment-rehearsal"
+   ]
+  },
+  "io-betterlytics-mcp": {
+   "title": "Betterlytics MCP server review, grade F (46/100)",
+   "description": "Betterlytics MCP (Query your Betterlytics web analytics from AI agents, traffic, funnels, journeys, errors). API key sign-in, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Betterlytics runs a hosted MCP endpoint at https://betterlytics.io/api/mcp. Its registry listing covers query your Betterlytics web analytics from AI agents, traffic, funnels, journeys, errors, uptime. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 46 of 100 (grade F) on 2 November 2026. Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "ai-xcut-xcutai",
+    "io-usefulapi-courtreserve",
+    "io-usefulapi-parsley"
+   ]
+  },
+  "com-traceflowlabs-lens-geo-audit": {
+   "title": "TraceFlow Lens MCP server review, grade F (39/100)",
+   "description": "TraceFlow Lens MCP (SEO and GEO audit, check if a site can be read and cited by Google, ChatGPT, Perplexity). API key sign-in, grade F (39/100) on 2 Nov 2026.",
+   "lead": "TraceFlow Lens runs a hosted MCP endpoint at https://lens.traceflowlabs.com/mcp. Its registry listing covers SEO and GEO audit, check if a site can be read and cited by Google, ChatGPT, Perplexity and Claude. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 39 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "io-usefulapi-courtreserve",
+    "io-usefulapi-parsley",
+    "com-gtmotto-linkedin"
+   ]
+  },
+  "ai-pickrun-pickrun": {
+   "title": "Pickrun MCP server review, grade B (85/100)",
+   "description": "Pickrun MCP (One key for 4,000+ tools, web search, scraping, people and company data, SEO, calls and email). OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "Pickrun runs a hosted MCP endpoint at https://pickrun.ai/mcp. Its registry listing covers one key for 4,000+ tools, web search, scraping, people and company data, SEO, calls and email. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "io-usefulapi-parsley",
+    "com-gtmotto-linkedin",
+    "com-therevenueaireport-the-revenue-ai-report"
+   ]
+  },
+  "ai-thoughtbox-api-thoughts": {
+   "title": "Thoughts MCP server review, grade B (85/100)",
+   "description": "Thoughts MCP (An MCP server that provides read access to your cloud storage providers, bank accounts and more). OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "Thoughts runs a hosted MCP endpoint at https://api.thoughtbox.ai/mcp. Its registry listing covers an MCP server that provides read access to your cloud storage providers, bank accounts and more. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "com-imperioutils-fisco-it",
+    "com-getaxionlabs-axion-gateway",
+    "com-crosswirepay-crosswire"
+   ]
+  },
+  "com-gmapsleadfinder-gmaps-lead-finder": {
+   "title": "GMaps Lead Finder MCP server review, 10 tools, grade D",
+   "description": "GMaps Lead Finder MCP (Scrape Google Maps business leads, reviews, and photos via hosted Remote MCP). 10 tools, API key sign-in, grade D (60/100) on 2 Nov 2026.",
+   "lead": "GMaps Lead Finder runs a hosted MCP endpoint at https://gmapsleadfinder.com/mcp. Its registry listing covers scrape Google Maps business leads, reviews, and photos via hosted Remote MCP. It uses custom authentication. On 2 November 2026 it listed 10 tools and scored 60 of 100 (grade D). Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "com-therevenueaireport-the-revenue-ai-report",
+    "com-chatwithhal-mcp",
+    "io-usefulapi-lightspeed-r-series"
+   ]
+  },
+  "com-flexonthejob-mcp": {
+   "title": "Flex on the Job MCP server review, grade F (46/100)",
+   "description": "Flex on the Job MCP (MCP server for Flex on the Job, inventory, jobs, customers, invoices, purchasing, sales). API key sign-in, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Flex on the Job runs a hosted MCP endpoint at https://app.flexonthejob.com/mcp. Its registry listing covers MCP server for Flex on the Job, inventory, jobs, customers, invoices, purchasing, sales orders. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 46 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "com-chatwithhal-mcp",
+    "io-usefulapi-lightspeed-r-series",
+    "ai-waj-waj"
+   ]
+  },
+  "com-jsonpage-mcp": {
+   "title": "Jsonpage MCP server review, grade F (46/100)",
+   "description": "Jsonpage MCP (Company data for 14 countries, search firms, check company IDs, validate VAT and EORI numbers). API key sign-in, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Jsonpage runs a hosted MCP endpoint at https://mcp.jsonpage.com/mcp. Its registry listing covers company data for 14 countries, search firms, check company IDs, validate VAT and EORI numbers. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 46 of 100 (grade F) on 2 November 2026. Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "com-mhsbloom-neutral-skincare-reference",
+    "ai-arcreport-ask",
+    "com-tools-berry-paycheck"
+   ]
+  },
+  "ai-contentsweep-data-quality-gate": {
+   "title": "Data Quality Gate MCP server review, grade F (39/100)",
+   "description": "Data Quality Gate MCP (Check entire lead, order and inventory CSV/JSONL against approved contracts before). API key sign-in, grade F (39/100) on 2 Nov 2026.",
+   "lead": "Data Quality Gate runs a hosted MCP endpoint at https://mcp.contentsweep.ai/v1/quality/mcp/. Its registry listing covers check entire lead, order and inventory CSV/JSONL against approved contracts before writes. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 39 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "ai-waj-waj",
+    "com-deepseoanalysis-seo-audit",
+    "io-usefulapi-copper"
+   ]
+  },
+  "com-listsignal-listsignal": {
+   "title": "ListSignal MCP server review, grade F (27/100)",
+   "description": "ListSignal MCP (B2B sales intelligence, tech stack, Shopify apps, revenue, hiring, contacts and change). API key sign-in, grade F (27/100) on 2 Nov 2026.",
+   "lead": "ListSignal runs a hosted MCP endpoint at https://listsignal.com/mcp. Its registry listing covers b2B sales intelligence, tech stack, Shopify apps, revenue, hiring, contacts and change signals. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 27 of 100 (grade F) on 2 November 2026. Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "com-deepseoanalysis-seo-audit",
+    "io-usefulapi-copper",
+    "ai-alvinsclub-studio-seo"
+   ]
+  },
+  "io-usefulapi-superfaktura": {
+   "title": "SuperFaktura MCP server review, 25 tools, grade A",
+   "description": "SuperFaktura MCP (Read SuperFaktura invoices, clients, expenses, bank and stock, create clients). 25 tools, OAuth sign-in, grade A (96/100) on 2 Nov 2026.",
+   "lead": "SuperFaktura runs a hosted MCP endpoint at https://superfaktura.usefulapi.io/mcp. Its registry listing covers read SuperFaktura invoices, clients, expenses, bank and stock, create clients, expenses and drafts. You sign in with OAuth. On 2 November 2026 it exposed 25 tools and scored 96 of 100 (grade A). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "com-sendpaybusiness-app-free-business-tools",
+    "com-mcp-revenue-empire-japan-public-ledgers",
+    "ai-melso-mcp"
+   ]
+  },
+  "ai-fincontext-fincontext": {
+   "title": "Fincontext MCP server review, grade B (85/100)",
+   "description": "Fincontext MCP (Read-only bank & investment accounts via Plaid, balances, holdings, transactions, SQL analytics). OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "Fincontext runs a hosted MCP endpoint at https://fincontext.ai/mcp. Its registry listing covers read-only bank & investment accounts via Plaid, balances, holdings, transactions, SQL analytics. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "com-mcp-revenue-empire-japan-public-ledgers",
+    "ai-melso-mcp",
+    "ai-saifs-payment-reconciliation"
+   ]
+  },
+  "com-addsynapse-woocommerce": {
+   "title": "Store Manager for MCP server review, grade B (85/100)",
+   "description": "Store Manager for MCP (Run a WooCommerce store from Claude, reports, SEO, prices, stock. You approve every). OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "Store Manager for runs a hosted MCP endpoint at https://api.addsynapse.com/mcp/woocommerce. Its registry listing covers run a WooCommerce store from Claude, reports, SEO, prices, stock. You approve every change first. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "ai-gtmworks-apollo-audit",
+    "com-jojapi-linkedin",
+    "ai-viite-business-studio"
+   ]
+  },
+  "ai-bankee-inferventis-mcp": {
+   "title": "Inferventis MCP server review, 20 tools, grade D",
+   "description": "Inferventis MCP (Loan & mortgage calculator, compound interest, ROI, crypto prices, FX conversion). 20 tools, API key sign-in, grade D (56/100) on 2 Nov 2026.",
+   "lead": "Inferventis runs a hosted MCP endpoint at https://mcp-server-295985738387.europe-west1.run.app/mcp. Its registry listing covers loan & mortgage calculator, compound interest, ROI, crypto prices, FX conversion for AI agents. It uses custom authentication. On 2 November 2026 it listed 20 tools and scored 56 of 100 (grade D). Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "ai-saifs-payment-reconciliation",
+    "ai-thoughtbox-api-thoughts",
+    "com-jsonpage-mcp"
+   ]
+  },
+  "com-corporary-corporary": {
+   "title": "Corporary MCP server review, grade F (46/100)",
+   "description": "Corporary MCP (French company data, SIREN search, legal profile, financials, changes, groups, filings, scores). API key sign-in, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Corporary runs a hosted MCP endpoint at https://corporary.com/mcp. Its registry listing covers french company data, SIREN search, legal profile, financials, changes, groups, filings, scores. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 46 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "io-usefulapi-tailscale",
+    "ai-ssid-ssid-mcp",
+    "com-sanctionlistcheck-sanctionlistcheck"
+   ]
+  },
+  "ai-calendarmcp-server": {
+   "title": "Calendar MCP server review, grade F (35/100)",
+   "description": "Calendar MCP (Hosted Google Calendar MCP server for AI agents. No self-hosting or Google Cloud setup). API key sign-in, grade F (35/100) on 2 Nov 2026.",
+   "lead": "Calendar runs a hosted MCP endpoint at https://calendarmcp.ai/api/mcp. Its registry listing covers hosted Google Calendar MCP server for AI agents. No self-hosting or Google Cloud setup. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 35 of 100 (grade F) on 2 November 2026. Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "com-codestringers-mcp",
+    "io-accurecord-icd10-coding",
+    "io-smartroutes-smartroutes"
+   ]
+  },
+  "com-textforagents-paper-rails-payment-rehearsal": {
+   "title": "Paper rails MCP server review, grade F (33/100)",
+   "description": "Paper rails MCP (Paper trading for agent payments, rehearse buying flows, earn policy-bound receipts). API key sign-in, grade F (33/100) on 2 Nov 2026.",
+   "lead": "Paper rails runs a hosted MCP endpoint at https://textforagents.com/products/paper-rails-payment-rehearsal/mcp. Its registry listing covers paper trading for agent payments, rehearse buying flows, earn policy-bound receipts. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 33 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "io-usefulapi-superfaktura",
+    "ai-fincontext-fincontext",
+    "ai-bankee-inferventis-mcp"
+   ]
+  },
+  "com-crm-connector-crm-connector": {
+   "title": "CRM Connector MCP server review, 30 tools, grade A",
+   "description": "CRM Connector MCP (The integration hub for your CRM, field service and accounting apps, integrations). 30 tools, OAuth sign-in, grade A (98/100) on 2 Nov 2026.",
+   "lead": "CRM Connector runs a hosted MCP endpoint at https://platform-mcp.crm-connector.com/. Its registry listing covers the integration hub for your CRM, field service and accounting apps, integrations and AI agents. You sign in with OAuth. On 2 November 2026 it exposed 30 tools and scored 98 of 100 (grade A). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "ai-fincontext-fincontext",
+    "ai-bankee-inferventis-mcp",
+    "com-textforagents-paper-rails-payment-rehearsal"
+   ]
+  },
+  "com-imperioutils-fisco-it": {
+   "title": "Imperio MCP server review, 28 tools, grade A",
+   "description": "Imperio MCP (Italian tax + anti-fraud, CF, P.IVA, IBAN, ATECO, IMU, F24, FatturaPA, NIS2. 23 free + 5). 28 tools, no sign-in, grade A (98/100) on 2 Nov 2026.",
+   "lead": "Imperio runs a hosted MCP endpoint at https://imperioutils.com/api/mcp. Its registry listing covers italian tax + anti-fraud, CF, P.IVA, IBAN, ATECO, IMU, F24, FatturaPA, NIS2. 23 free + 5 with key. It doesn't require sign-in. On 2 November 2026 our check found 28 live tools and scored it 98 of 100 (grade A). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "ai-bankee-inferventis-mcp",
+    "com-textforagents-paper-rails-payment-rehearsal",
+    "com-crm-connector-crm-connector"
+   ]
+  },
+  "com-getaxionlabs-axion-gateway": {
+   "title": "Axion gateway MCP server review, 11 tools, grade A",
+   "description": "Axion gateway MCP (Verified answers with named sources, UK parking appeals, NYC dismissal rates, UK MTD). 11 tools, no sign-in, grade A (94/100) on 2 Nov 2026.",
+   "lead": "Axion gateway runs a hosted MCP endpoint at https://mcp.getaxionlabs.com/mcp. Its registry listing covers verified answers with named sources, UK parking appeals, NYC dismissal rates, UK MTD tax facts. It doesn't require sign-in. On 2 November 2026 our check found 11 live tools and scored it 94 of 100 (grade A). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "com-textforagents-paper-rails-payment-rehearsal",
+    "com-crm-connector-crm-connector",
+    "com-imperioutils-fisco-it"
+   ]
+  },
+  "com-crosswirepay-crosswire": {
+   "title": "Crosswire MCP server review, 15 tools, grade A",
+   "description": "Crosswire MCP (Indicative pricing, coverage and stack design for high-risk and crypto payment). 15 tools, no sign-in, grade A (90/100) on 2 Nov 2026.",
+   "lead": "Crosswire runs a hosted MCP endpoint at https://crosswirepay.com/mcp. Its registry listing covers indicative pricing, coverage and stack design for high-risk and crypto payment infrastructure. It doesn't require sign-in. On 2 November 2026 our check found 15 live tools and scored it 90 of 100 (grade A). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "com-crm-connector-crm-connector",
+    "com-imperioutils-fisco-it",
+    "com-getaxionlabs-axion-gateway"
+   ]
+  },
+  "com-mhsbloom-neutral-skincare-reference": {
+   "title": "MHS BLOOM MCP server review, 4 tools, grade B",
+   "description": "MHS BLOOM MCP (Neutral, payment-blind reference of 1,682 dermacosmetic products, lookup, search). 4 tools, no sign-in, grade B (86/100) on 2 Nov 2026.",
+   "lead": "MHS BLOOM runs a hosted MCP endpoint at https://europe-west3-mhs-bloom.cloudfunctions.net/bloomMcp. Its registry listing covers neutral, payment-blind reference of 1,682 dermacosmetic products, lookup, search, alternatives. It doesn't require sign-in. On 2 November 2026 our check found 4 live tools and scored it 86 of 100 (grade B). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "com-imperioutils-fisco-it",
+    "com-getaxionlabs-axion-gateway",
+    "com-crosswirepay-crosswire"
+   ]
+  },
+  "ai-arcreport-ask": {
+   "title": "ARC (arcreport.ai) MCP server review, 17 tools, grade B",
+   "description": "ARC (arcreport.ai) MCP (Free open check, can an AI agent reach checkout on this store? Advisory, ARC). 17 tools, OAuth sign-in, grade B (83/100) on 2 Nov 2026.",
+   "lead": "ARC (arcreport.ai) runs a hosted MCP endpoint at https://www.arcreport.ai/api/ask. Its registry listing covers free open check, can an AI agent reach checkout on this store? Advisory, ARC stops before payment. You sign in with OAuth. On 2 November 2026 it exposed 17 tools and scored 83 of 100 (grade B). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "com-getaxionlabs-axion-gateway",
+    "com-crosswirepay-crosswire",
+    "com-mhsbloom-neutral-skincare-reference"
+   ]
+  },
+  "com-tools-berry-paycheck": {
+   "title": "Tools Berry Paycheck MCP server review, 4 tools, grade B",
+   "description": "Tools Berry Paycheck MCP (Live US paycheck and payroll-tax math for 2026, all 50 states and DC, powered). 4 tools, no sign-in, grade B (81/100) on 2 Nov 2026.",
+   "lead": "Tools Berry Paycheck runs a hosted MCP endpoint at https://mcp.tools-berry.com/. Its registry listing covers live US paycheck and payroll-tax math for 2026, all 50 states and DC, powered by tools-berry.com. It doesn't require sign-in. On 2 November 2026 our check found 4 live tools and scored it 81 of 100 (grade B). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "com-crosswirepay-crosswire",
+    "com-mhsbloom-neutral-skincare-reference",
+    "ai-arcreport-ask"
+   ]
+  },
+  "io-accurecord-icd10-coding": {
+   "title": "Icd10 coding MCP server review, grade F (46/100)",
+   "description": "Icd10 coding MCP (ICD-10-CM / HCC medical coding tools with database-verified accuracy and denial-prevention). API key sign-in, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Icd10 coding runs a hosted MCP endpoint at https://api.accurecord.io/mcp. Its registry listing covers ICD-10-CM / HCC medical coding tools with database-verified accuracy and denial-prevention rules. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 46 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "com-codestringers-mcp",
+    "ai-calendarmcp-server",
+    "io-smartroutes-smartroutes"
+   ]
+  },
+  "io-linkfetch-linkedin": {
+   "title": "LinkFetch MCP server review, grade F (46/100)",
+   "description": "LinkFetch MCP (LinkedIn jobs, companies and people for AI agents, plus messages and invites via your own). API key sign-in, grade F (46/100) on 2 Nov 2026.",
+   "lead": "LinkFetch runs a hosted MCP endpoint at https://linkfetch.io/mcp. Its registry listing covers linkedIn jobs, companies and people for AI agents, plus messages and invites via your own account. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 46 of 100 (grade F) on 2 November 2026. Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "com-clientposture-mcp",
+    "io-simulis-brain",
+    "com-poolproflorida-pool-pro-florida"
+   ]
+  },
+  "io-smartroutes-smartroutes": {
+   "title": "Smartroutes MCP server review, grade F (46/100)",
+   "description": "Smartroutes MCP (Route optimisation, orders, booking and fleet management for a SmartRoutes depot). API key sign-in, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Smartroutes runs a hosted MCP endpoint at https://mcp.smartroutes.io/mcp. Its registry listing covers route optimisation, orders, booking and fleet management for a SmartRoutes depot. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 46 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "io-accurecord-icd10-coding",
+    "com-emailkind-emailkind",
+    "com-kingminos-mcp"
+   ]
+  },
+  "com-clientposture-mcp": {
+   "title": "Client Posture MCP server review, grade F (40/100)",
+   "description": "Client Posture MCP (Client Posture scans, findings, prospect deal stages, pipeline summary, and quote drafts). API key sign-in, grade F (40/100) on 2 Nov 2026.",
+   "lead": "Client Posture runs a hosted MCP endpoint at https://www.clientposture.com/api/mcp. Its registry listing covers client Posture scans, findings, prospect deal stages, pipeline summary, and quote drafts for MSPs. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 40 of 100 (grade F) on 2 November 2026. Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "com-poolproflorida-pool-pro-florida",
+    "io-notify-me-preorder-back-in-stock-wishlist",
+    "ai-xcut-xcutai"
+   ]
+  },
+  "com-emailkind-emailkind": {
+   "title": "Emailkind MCP server review, grade F (39/100)",
+   "description": "Emailkind MCP (Classify email addresses and domains by provider and type (business, personal, disposable)). API key sign-in, grade F (39/100) on 2 Nov 2026.",
+   "lead": "Emailkind runs a hosted MCP endpoint at https://emailkind.com/v1/mcp. Its registry listing covers classify email addresses and domains by provider and type (business, personal, disposable). It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 39 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "com-kingminos-mcp",
+    "com-contractlily-contract-lily",
+    "ai-com-mcp-contabo"
+   ]
+  },
+  "com-kingminos-mcp": {
+   "title": "KingMinos MCP server review, grade F (39/100)",
+   "description": "KingMinos MCP (B2B company and person enrichment for agents. Multiple data providers, pay only for results). API key sign-in, grade F (39/100) on 2 Nov 2026.",
+   "lead": "KingMinos runs a hosted MCP endpoint at https://mcp.kingminos.com/mcp. Its registry listing covers b2B company and person enrichment for agents. Multiple data providers, pay only for results. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 39 of 100 (grade F) on 2 November 2026. Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "com-contractlily-contract-lily",
+    "ai-com-mcp-contabo",
+    "com-screenrove-screenrove"
+   ]
+  },
+  "io-czechai-firmy": {
+   "title": "CzechAI MCP server review, grade F (39/100)",
+   "description": "CzechAI MCP (Czech business & property intelligence, AML/KYC, company registers, cadastre, valuation, law). API key sign-in, grade F (39/100) on 2 Nov 2026.",
+   "lead": "CzechAI runs a hosted MCP endpoint at https://router.czechai.io/mcp-firmy/mcp. Its registry listing covers czech business & property intelligence, AML/KYC, company registers, cadastre, valuation, law, OSINT. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 39 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "io-forthclear-liquidation",
+    "io-usefulapi-farmbrite",
+    "io-usefulapi-hdphotohub"
+   ]
+  },
+  "io-guardr-guardr": {
+   "title": "Guardr MCP server review, grade F (39/100)",
+   "description": "Guardr MCP (Hosted MCP for website health monitoring. Tools, check_site, list_sites, get_site). API key sign-in, grade F (39/100) on 2 Nov 2026.",
+   "lead": "Guardr runs a hosted MCP endpoint at https://api.guardr.io/mcp. Its registry listing covers hosted MCP for website health monitoring. Tools, check_site, list_sites, get_site. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 39 of 100 (grade F) on 2 November 2026. Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "io-mcp-marketplace-search",
+    "ai-gomain-domains",
+    "com-corporary-corporary"
+   ]
+  },
+  "io-simulis-brain": {
+   "title": "simulis MCP server review, grade F (39/100)",
+   "description": "simulis MCP (A business's marketing memory, campaigns, results, decisions, brand and audience knowledge). API key sign-in, grade F (39/100) on 2 Nov 2026.",
+   "lead": "simulis runs a hosted MCP endpoint at https://simulis.io/mcp. Its registry listing covers a business's marketing memory, campaigns, results, decisions, brand and audience knowledge. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 39 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "com-gtmotto-linkedin",
+    "com-therevenueaireport-the-revenue-ai-report",
+    "com-chatwithhal-mcp"
+   ]
+  },
+  "com-tvc-mall-customer-mcp": {
+   "title": "TVCMall Customer MCP server review, grade F (34/100)",
+   "description": "TVCMall Customer MCP (Read-only TVCMall customer queries, products, orders, tracking, shipping, points and). API key sign-in, grade F (34/100) on 2 Nov 2026.",
+   "lead": "TVCMall Customer runs a hosted MCP endpoint at https://openai.tvc-mall.com/mcp. Its registry listing covers read-only TVCMall customer queries, products, orders, tracking, shipping, points and balance. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 34 of 100 (grade F) on 2 November 2026. Need this server ready for Claude or ChatGPT directories? Book a fixed-price [MCP readiness audit](/services/) or test any endpoint in [McpStamp Check](/check/).",
+   "related": [
+    "io-usefulapi-finale-inventory",
+    "io-czechai-firmy",
+    "com-kvartiry-phuket-phuket"
+   ]
+  },
+  "com-poolproflorida-pool-pro-florida": {
+   "title": "Pool Pro Florida MCP server review, grade F (27/100)",
+   "description": "Pool Pro Florida MCP (Pool service scheduling and lead management for Pool Pro Florida in St. Lucie County). API key sign-in, grade F (27/100) on 2 Nov 2026.",
+   "lead": "Pool Pro Florida runs a hosted MCP endpoint at https://poolproflorida.com/mcp/. Its registry listing covers pool service scheduling and lead management for Pool Pro Florida in St. Lucie County, Florida. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 27 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "com-chatwithhal-mcp",
+    "io-usefulapi-lightspeed-r-series",
+    "ai-waj-waj"
+   ]
+  },
+  "com-aistrail-ais": {
+   "title": "AIS Trail MCP server review, 11 tools, grade A",
+   "description": "AIS Trail MCP (Live AIS ship positions, vessel history, port calls and events, plus sanctions flags.). 11 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "AIS Trail runs a hosted MCP endpoint at https://api.aistrail.com/mcp. Its registry listing covers live AIS ship positions, vessel history, port calls and events, plus sanctions flags. Read-only. It doesn't require sign-in. On 2 November 2026 our check found 11 live tools and scored it 100 of 100 (grade A). Testing another remote endpoint before rollout? Run a live [MCP readiness check](/check/) or review our [MCP readiness audit](/services/).",
+   "related": [
+    "com-satsdns-satsdns",
+    "com-odilelabs-odile",
+    "io-usefulapi-ns1"
+   ]
+  },
+  "com-contractlily-contract-lily": {
+   "title": "Contract Lily MCP server review, 11 tools, grade A",
+   "description": "Contract Lily MCP (UK tenancy and employment rule checks, deposits, notice, rent increases, holiday). 11 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Contract Lily runs a hosted MCP endpoint at https://api.contractlily.com/mcp. Its registry listing covers UK tenancy and employment rule checks, deposits, notice, rent increases, holiday and minimum wage. You sign in with OAuth. On 2 November 2026 it exposed 11 tools and scored 100 of 100 (grade A). Comparing hosted connectors against self-hosting? Read [run your own MCP stack](/run-your-own-mcp-stack/) or explore our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "io-smartroutes-smartroutes",
+    "com-emailkind-emailkind",
+    "com-kingminos-mcp"
+   ]
+  },
+  "com-satsdns-satsdns": {
+   "title": "SatsDNS MCP server review, 20 tools, grade A",
+   "description": "SatsDNS MCP (DNS hosting, secondary DNS and dynamic DNS paid per call in sats, optional Nostr account). 20 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "SatsDNS runs a hosted MCP endpoint at https://api.satsdns.com/mcp. Its registry listing covers DNS hosting, secondary DNS and dynamic DNS paid per call in sats, optional Nostr account tools. It doesn't require sign-in. On 2 November 2026 our check found 20 live tools and scored it 100 of 100 (grade A). Testing another remote endpoint before rollout? Run a live [MCP readiness check](/check/) or review our [MCP readiness audit](/services/).",
+   "related": [
+    "io-usefulapi-ns1",
+    "com-orabrain-prax-data-services",
+    "com-unifiedchambers-legal"
+   ]
+  },
+  "com-odilelabs-odile": {
+   "title": "Odile Labs MCP server review, 10 tools, grade A",
+   "description": "Odile Labs MCP (Odile Labs, AI agents reach businesses by phone number (Direct), Gate keys, audit.). 10 tools, OAuth sign-in, grade A (99/100) on 2 Nov 2026.",
+   "lead": "Odile Labs runs a hosted MCP endpoint at https://odilelabs.com/mcp/direct. Its registry listing covers odile Labs, AI agents reach businesses by phone number (Direct), Gate keys, audit. Agentforce-ready. You sign in with OAuth. On 2 November 2026 it exposed 10 tools and scored 99 of 100 (grade A). Testing another remote endpoint before rollout? Run a live [MCP readiness check](/check/) or review our [MCP readiness audit](/services/).",
+   "related": [
+    "com-orabrain-prax-data-services",
+    "com-unifiedchambers-legal",
+    "io-usefulapi-tailscale"
+   ]
+  },
+  "io-usefulapi-ns1": {
+   "title": "NS1 Connect MCP server review, 18 tools, grade A",
+   "description": "NS1 Connect MCP (Read NS1 zones, records, monitors, data feeds and usage, create or update one DNS). 18 tools, OAuth sign-in, grade A (99/100) on 2 Nov 2026.",
+   "lead": "NS1 Connect runs a hosted MCP endpoint at https://ns1.usefulapi.io/mcp. Its registry listing covers read NS1 zones, records, monitors, data feeds and usage, create or update one DNS record. You sign in with OAuth. On 2 November 2026 it exposed 18 tools and scored 99 of 100 (grade A). Testing another remote endpoint before rollout? Run a live [MCP readiness check](/check/) or review our [MCP readiness audit](/services/).",
+   "related": [
+    "com-unifiedchambers-legal",
+    "io-usefulapi-tailscale",
+    "ai-ssid-ssid-mcp"
+   ]
+  },
+  "com-orabrain-prax-data-services": {
+   "title": "Prax Data Services MCP server review, 9 tools, grade A",
+   "description": "Prax Data Services MCP (Screen EVM wallets, contracts and transactions against sanctions, exploit). 9 tools, OAuth sign-in, grade A (98/100) on 2 Nov 2026.",
+   "lead": "Prax Data Services runs a hosted MCP endpoint at https://mcp.orabrain.com/mcp. Its registry listing covers screen EVM wallets, contracts and transactions against sanctions, exploit, phishing and scam intel. You sign in with OAuth. On 2 November 2026 it exposed 9 tools and scored 98 of 100 (grade A). Testing another remote endpoint before rollout? Run a live [MCP readiness check](/check/) or review our [MCP readiness audit](/services/).",
+   "related": [
+    "io-usefulapi-tailscale",
+    "ai-ssid-ssid-mcp",
+    "com-sanctionlistcheck-sanctionlistcheck"
+   ]
+  },
+  "com-unifiedchambers-legal": {
+   "title": "Unified Chambers Legal MCP server review, 19 tools, grade A",
+   "description": "Unified Chambers Legal MCP (Indian debt recovery law reference, DRT benches, tribunal fees, SARFAESI). 19 tools, OAuth sign-in, grade A (98/100) on 2 Nov 2026.",
+   "lead": "Unified Chambers Legal runs a hosted MCP endpoint at https://www.unifiedchambers.com/mcp. Its registry listing covers indian debt recovery law reference, DRT benches, tribunal fees, SARFAESI periods, bare acts. You sign in with OAuth. On 2 November 2026 it exposed 19 tools and scored 98 of 100 (grade A). Testing another remote endpoint before rollout? Run a live [MCP readiness check](/check/) or review our [MCP readiness audit](/services/).",
+   "related": [
+    "ai-ssid-ssid-mcp",
+    "com-sanctionlistcheck-sanctionlistcheck",
+    "com-getfairquery-agent-trust-mcp"
+   ]
+  },
+  "io-usefulapi-tailscale": {
+   "title": "Tailscale MCP server review, 22 tools, grade A",
+   "description": "Tailscale MCP (Read devices, users, keys, ACLs and DNS for a tailnet, manage devices, routes and). 22 tools, OAuth sign-in, grade A (96/100) on 2 Nov 2026.",
+   "lead": "Tailscale runs a hosted MCP endpoint at https://tailscale.usefulapi.io/mcp. Its registry listing covers read devices, users, keys, ACLs and DNS for a tailnet, manage devices, routes and auth keys. You sign in with OAuth. On 2 November 2026 it exposed 22 tools and scored 96 of 100 (grade A). Testing another remote endpoint before rollout? Run a live [MCP readiness check](/check/) or review our [MCP readiness audit](/services/).",
+   "related": [
+    "com-sanctionlistcheck-sanctionlistcheck",
+    "com-getfairquery-agent-trust-mcp",
+    "io-mcp-marketplace-search"
+   ]
+  },
+  "ai-com-mcp-contabo": {
+   "title": "Contabo (VPS) MCP server review, 124 tools, grade B",
+   "description": "Contabo (VPS) MCP (Contabo API (v1.0.0) as MCP tools for cloud provisioning, and management. Powered). 124 tools, no sign-in, grade B (89/100) on 2 Nov 2026.",
+   "lead": "Contabo (VPS) runs a hosted MCP endpoint at https://contabo.run.mcp.com.ai/mcp. Its registry listing covers contabo API (v1.0.0) as MCP tools for cloud provisioning, and management. Powered by HAPI MCP server. It doesn't require sign-in. On 2 November 2026 our check found 124 live tools and scored it 89 of 100 (grade B). Comparing hosted connectors against self-hosting? Read [run your own MCP stack](/run-your-own-mcp-stack/) or explore our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "ai-calendarmcp-server",
+    "io-accurecord-icd10-coding",
+    "io-smartroutes-smartroutes"
+   ]
+  },
+  "ai-ssid-ssid-mcp": {
+   "title": "ssid.ai MCP server review, 4 tools, grade B",
+   "description": "ssid.ai MCP (Router default logins, compliance index, MAC/OUI lookup. Reads free, submit_correction is). 4 tools, no sign-in, grade B (86/100) on 2 Nov 2026.",
+   "lead": "ssid.ai runs a hosted MCP endpoint at https://ssid.ai/mcp/http. Its registry listing covers router default logins, compliance index, MAC/OUI lookup. Reads free, submit_correction is Pro. It doesn't require sign-in. On 2 November 2026 our check found 4 live tools and scored it 86 of 100 (grade B). Testing another remote endpoint before rollout? Run a live [MCP readiness check](/check/) or review our [MCP readiness audit](/services/).",
+   "related": [
+    "io-mcp-marketplace-search",
+    "ai-gomain-domains",
+    "com-corporary-corporary"
+   ]
+  },
+  "com-sanctionlistcheck-sanctionlistcheck": {
+   "title": "Sanctionlistcheck.com MCP server review, 4 tools, grade B",
+   "description": "Sanctionlistcheck.com MCP (Checks names against OFAC, UK, EU, UN and more sanctions lists, returns). 4 tools, OAuth sign-in, grade B (86/100) on 2 Nov 2026.",
+   "lead": "Sanctionlistcheck.com runs a hosted MCP endpoint at https://sanctionlistcheck.com/mcp. Its registry listing covers checks names against OFAC, UK, EU, UN and more sanctions lists, returns scored possible matches. You sign in with OAuth. On 2 November 2026 it exposed 4 tools and scored 86 of 100 (grade B). Testing another remote endpoint before rollout? Run a live [MCP readiness check](/check/) or review our [MCP readiness audit](/services/).",
+   "related": [
+    "ai-gomain-domains",
+    "com-corporary-corporary",
+    "io-guardr-guardr"
+   ]
+  },
+  "io-notify-me-preorder-back-in-stock-wishlist": {
+   "title": "Notify Me. Back in MCP server review, grade F (46/100)",
+   "description": "Notify Me. Back in Stock, MCP (Read analytics and change back-in-stock, pre-order, wishlist and low-stock). API key sign-in, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Notify Me. Back in Stock, runs a hosted MCP endpoint at https://mcp.notify-me.app/mcp. Its registry listing covers read analytics and change back-in-stock, pre-order, wishlist and low-stock settings on Shopify. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 46 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or run [McpStamp Check](/check/).",
+   "related": [
+    "com-traceflowlabs-lens-geo-audit",
+    "ai-pickrun-pickrun",
+    "com-gmapsleadfinder-gmaps-lead-finder"
+   ]
+  },
+  "ai-xcut-xcutai": {
+   "title": "XCut AI MCP server review, 39 tools, grade A",
+   "description": "XCut AI MCP (Find viral posts, outliers, hooks and ads on Instagram, TikTok, YouTube and Facebook). 39 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "XCut AI runs a hosted MCP endpoint at https://mcp.xcut.ai/mcp. Its registry listing covers find viral posts, outliers, hooks and ads on Instagram, TikTok, YouTube and Facebook, then write. You sign in with OAuth. On 2 November 2026 it exposed 39 tools and scored 100 of 100 (grade A). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "ai-pickrun-pickrun",
+    "com-gmapsleadfinder-gmaps-lead-finder",
+    "com-flexonthejob-mcp"
+   ]
+  },
+  "com-kvartiry-phuket-phuket": {
+   "title": "Kvartiry-Phuket MCP server review, 14 tools, grade A",
+   "description": "Kvartiry-Phuket MCP (Phuket property guides, asking prices, weather, webcams, sea state today and calm). 14 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Kvartiry-Phuket runs a hosted MCP endpoint at https://kvartiry-phuket.com/mcp. Its registry listing covers phuket property guides, asking prices, weather, webcams, sea state today and calm beaches by month. It doesn't require sign-in. On 2 November 2026 our check found 14 live tools and scored it 100 of 100 (grade A). Comparing hosted connectors against self-hosting? Read [run your own MCP stack](/run-your-own-mcp-stack/) or explore our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "io-forthclear-liquidation",
+    "io-usefulapi-farmbrite",
+    "io-usefulapi-hdphotohub"
+   ]
+  },
+  "io-usefulapi-courtreserve": {
+   "title": "CourtReserve MCP server review, 23 tools, grade A",
+   "description": "CourtReserve MCP (Read club members, court availability, reservations, events, attendance and). 23 tools, OAuth sign-in, grade A (99/100) on 2 Nov 2026.",
+   "lead": "CourtReserve runs a hosted MCP endpoint at https://courtreserve.usefulapi.io/mcp. Its registry listing covers read club members, court availability, reservations, events, attendance and revenue reports. You sign in with OAuth. On 2 November 2026 it exposed 23 tools and scored 99 of 100 (grade A). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "com-flexonthejob-mcp",
+    "ai-contentsweep-data-quality-gate",
+    "com-listsignal-listsignal"
+   ]
+  },
+  "io-usefulapi-hirehop": {
+   "title": "HireHop MCP server review, 9 tools, grade A",
+   "description": "HireHop MCP (Read rental jobs, projects, late returns, contacts, inventory catalogs, depots and notes). 9 tools, OAuth sign-in, grade A (99/100) on 2 Nov 2026.",
+   "lead": "HireHop runs a hosted MCP endpoint at https://hirehop.usefulapi.io/mcp. Its registry listing covers read rental jobs, projects, late returns, contacts, inventory catalogs, depots and notes. You sign in with OAuth. On 2 November 2026 it exposed 9 tools and scored 99 of 100 (grade A). Comparing hosted connectors against self-hosting? Read [run your own MCP stack](/run-your-own-mcp-stack/) or explore our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "io-usefulapi-hdphotohub",
+    "io-usefulapi-finale-inventory",
+    "io-czechai-firmy"
+   ]
+  },
+  "io-usefulapi-parsley": {
+   "title": "Parsley MCP server review, 15 tools, grade A",
+   "description": "Parsley MCP (Read Parsley menu items, nutrition, allergens, ingredients and events, record event). 15 tools, OAuth sign-in, grade A (99/100) on 2 Nov 2026.",
+   "lead": "Parsley runs a hosted MCP endpoint at https://parsley.usefulapi.io/mcp. Its registry listing covers read Parsley menu items, nutrition, allergens, ingredients and events, record event sales and waste. You sign in with OAuth. On 2 November 2026 it exposed 15 tools and scored 99 of 100 (grade A). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "com-listsignal-listsignal",
+    "com-addsynapse-woocommerce",
+    "io-linkfetch-linkedin"
+   ]
+  },
+  "io-usefulapi-taleez": {
+   "title": "Taleez MCP server review, 25 tools, grade A",
+   "description": "Taleez MCP (Read Taleez recruiting data, create or update candidates and add them to pools or jobs). 25 tools, OAuth sign-in, grade A (99/100) on 2 Nov 2026.",
+   "lead": "Taleez runs a hosted MCP endpoint at https://taleez.usefulapi.io/mcp. Its registry listing covers read Taleez recruiting data, create or update candidates and add them to pools or jobs. You sign in with OAuth. On 2 November 2026 it exposed 25 tools and scored 99 of 100 (grade A). Comparing hosted connectors against self-hosting? Read [run your own MCP stack](/run-your-own-mcp-stack/) or explore our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "io-czechai-firmy",
+    "com-tvc-mall-customer-mcp",
+    "com-kvartiry-phuket-phuket"
+   ]
+  },
+  "com-evryroom-property-search": {
+   "title": "Every Room MCP server review, 13 tools, grade A",
+   "description": "Every Room MCP (Search homes for sale and to rent across Europe and the UAE, keep shortlists, reveal). 13 tools, OAuth sign-in, grade A (98/100) on 2 Nov 2026.",
+   "lead": "Every Room runs a hosted MCP endpoint at https://evryroom.com/mcp. Its registry listing covers search homes for sale and to rent across Europe and the UAE, keep shortlists, reveal sellers. You sign in with OAuth. On 2 November 2026 it exposed 13 tools and scored 98 of 100 (grade A). Comparing hosted connectors against self-hosting? Read [run your own MCP stack](/run-your-own-mcp-stack/) or explore our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "com-tvc-mall-customer-mcp",
+    "com-kvartiry-phuket-phuket",
+    "io-usefulapi-hirehop"
+   ]
+  },
+  "com-gtmotto-linkedin": {
+   "title": "GTM Otto MCP server review, 21 tools, grade A",
+   "description": "GTM Otto MCP (Self-driving LinkedIn prospecting, it sources, warms and invites daily. You approve). 21 tools, OAuth sign-in, grade A (98/100) on 2 Nov 2026.",
+   "lead": "GTM Otto runs a hosted MCP endpoint at https://agent.gtmotto.com/mcp. Its registry listing covers self-driving LinkedIn prospecting, it sources, warms and invites daily. You approve every message. You sign in with OAuth. On 2 November 2026 it exposed 21 tools and scored 98 of 100 (grade A). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "com-clientposture-mcp",
+    "io-simulis-brain",
+    "com-poolproflorida-pool-pro-florida"
+   ]
+  },
+  "com-screenrove-screenrove": {
+   "title": "Screenrove MCP server review, 24 tools, grade A",
+   "description": "Screenrove MCP (Real SaaS UI screenshots for coding agents, onboarding flows, pricing pages, design). 24 tools, no sign-in, grade A (98/100) on 2 Nov 2026.",
+   "lead": "Screenrove runs a hosted MCP endpoint at https://screenrove.com/mcp. Its registry listing covers real SaaS UI screenshots for coding agents, onboarding flows, pricing pages, design inspiration. It doesn't require sign-in. On 2 November 2026 our check found 24 live tools and scored it 98 of 100 (grade A). Comparing hosted connectors against self-hosting? Read [run your own MCP stack](/run-your-own-mcp-stack/) or explore our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "com-emailkind-emailkind",
+    "com-kingminos-mcp",
+    "com-contractlily-contract-lily"
+   ]
+  },
+  "com-therevenueaireport-the-revenue-ai-report": {
+   "title": "The Revenue AI Report MCP server review, 23 tools, grade A",
+   "description": "The Revenue AI Report MCP (Independent weekly on AI in B2B revenue teams, articles, frameworks, skills). 23 tools, no sign-in, grade A (98/100) on 2 Nov 2026.",
+   "lead": "The Revenue AI Report runs a hosted MCP endpoint at https://www.therevenueaireport.com/mcp. Its registry listing covers independent weekly on AI in B2B revenue teams, articles, frameworks, skills, playbooks, datasets. It doesn't require sign-in. On 2 November 2026 our check found 23 live tools and scored it 98 of 100 (grade A). Want zero-key live data alongside your marketing and sales stack? Browse our [97 free hosted MCP servers](/free-servers/) or check [McpStamp pricing](/pricing/).",
+   "related": [
+    "com-poolproflorida-pool-pro-florida",
+    "io-notify-me-preorder-back-in-stock-wishlist",
+    "ai-xcut-xcutai"
+   ]
+  },
+  "io-forthclear-liquidation": {
+   "title": "ForthClear Liquidation MCP server review, 28 tools, grade A",
+   "description": "ForthClear Liquidation MCP (Search surplus and overstock inventory, request bulk quotes, and check). 28 tools, OAuth sign-in, grade A (98/100) on 2 Nov 2026.",
+   "lead": "ForthClear Liquidation runs a hosted MCP endpoint at https://app.forthclear.io/mcp. Its registry listing covers search surplus and overstock inventory, request bulk quotes, and check out. You sign in with OAuth. On 2 November 2026 it exposed 28 tools and scored 98 of 100 (grade A). Comparing hosted connectors against self-hosting? Read [run your own MCP stack](/run-your-own-mcp-stack/) or explore our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "com-evryroom-property-search",
+    "io-usefulapi-farmbrite",
+    "io-usefulapi-hdphotohub"
+   ]
+  },
+  "io-usefulapi-farmbrite": {
+   "title": "Farmbrite MCP server review, 44 tools, grade A",
+   "description": "Farmbrite MCP (Read Farmbrite livestock, crops, tasks, inventory and orders, log records and tasks). 44 tools, OAuth sign-in, grade A (97/100) on 2 Nov 2026.",
+   "lead": "Farmbrite runs a hosted MCP endpoint at https://farmbrite.usefulapi.io/mcp. Its registry listing covers read Farmbrite livestock, crops, tasks, inventory and orders, log records and tasks. You sign in with OAuth. On 2 November 2026 it exposed 44 tools and scored 97 of 100 (grade A). Comparing hosted connectors against self-hosting? Read [run your own MCP stack](/run-your-own-mcp-stack/) or explore our [97 free hosted MCP servers](/free-servers/).",
+   "related": [
+    "io-forthclear-liquidation",
+    "io-usefulapi-hdphotohub",
+    "io-usefulapi-finale-inventory"
+   ]
   }
  }
 }
