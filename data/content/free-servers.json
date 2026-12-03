@@ -284,22 +284,22 @@
         {
           "name": "calculate_uk_take_home",
           "title": "UK take-home pay",
-          "description": "Calculates UK take-home pay for an employee in tax year 2025/26 or 2026/27 from HMRC's published rates: income tax by band (England, Wales and NI, or the six Scottish bands incl. the 2026/27 Scottish starter and basic bands), employee Class 1 National Insurance (8% / 2%), student loan repayments (Plan 1, 2, 4, 5 and Postgraduate, with 2026/27 thresholds), and pension by salary sacrifice or relief at source. Applies the Personal Allowance taper above £100,000 (£1 per £2, the 60% trap) and reads tax codes such as 1257L, S1257L, K475, BR and D0. Returns net pay a year, a month and a week. Figures copied from gov.uk and HMRC in Oct 2026."
+          "description": "Calculates UK take-home pay for an employee in tax year 2025/26 or 2026/27 from HMRC's published rates: income tax by band (England, Wales and NI, or the six Scottish bands incl. the 2026/27 Scottish starter and basic bands), employee Class 1 National Insurance (8% / 2%), student loan repayments (Plan 1, 2, 4, 5 and Postgraduate, with 2026/27 thresholds), and pension by salary sacrifice or relief at source. Applies the Personal Allowance taper above \u00a3100,000 (\u00a31 per \u00a32, the 60% trap) and reads tax codes such as 1257L, S1257L, K475, BR and D0. Returns net pay a year, a month and a week. Figures copied from gov.uk and HMRC in Oct 2026."
         },
         {
           "name": "get_uk_tax_bands",
           "title": "UK income tax bands and thresholds",
-          "description": "Returns the official UK income tax bands for 2025/26 or 2026/27, for England, Wales and Northern Ireland or for Scotland (starter 19%, basic 20%, intermediate 21%, higher 42%, advanced 45%, top 48%), both as taxable-income bands from HMRC's employer tables and as gross-salary bands with the standard £12,570 allowance. Also returns the £100,000 allowance taper, Class 1 NI thresholds and employee rates by category letter, and student loan thresholds for each plan. A figure that is not published is marked unannounced, never guessed. Copied from gov.uk and HMRC in Oct 2026."
+          "description": "Returns the official UK income tax bands for 2025/26 or 2026/27, for England, Wales and Northern Ireland or for Scotland (starter 19%, basic 20%, intermediate 21%, higher 42%, advanced 45%, top 48%), both as taxable-income bands from HMRC's employer tables and as gross-salary bands with the standard \u00a312,570 allowance. Also returns the \u00a3100,000 allowance taper, Class 1 NI thresholds and employee rates by category letter, and student loan thresholds for each plan. A figure that is not published is marked unannounced, never guessed. Copied from gov.uk and HMRC in Oct 2026."
         },
         {
           "name": "compare_salaries",
           "title": "Compare UK salaries after tax",
-          "description": "Compares 1 to 5 UK gross salaries after income tax, National Insurance, student loan and pension for 2025/26 or 2026/27, with the same region, tax code and options for each. Shows net pay a year, month and week, effective and marginal rates, and how much of each pay rise you keep compared with the first salary. Shows when a rise lands in the £100,000 to £125,140 Personal Allowance taper (60% in England, 69.5% in Scotland in 2026/27 with NI). Uses HMRC 2025/26 and 2026/27 rates fetched in Oct 2026."
+          "description": "Compares 1 to 5 UK gross salaries after income tax, National Insurance, student loan and pension for 2025/26 or 2026/27, with the same region, tax code and options for each. Shows net pay a year, month and week, effective and marginal rates, and how much of each pay rise you keep compared with the first salary. Shows when a rise lands in the \u00a3100,000 to \u00a3125,140 Personal Allowance taper (60% in England, 69.5% in Scotland in 2026/27 with NI). Uses HMRC 2025/26 and 2026/27 rates fetched in Oct 2026."
         },
         {
           "name": "marginal_rate_at_income",
           "title": "UK marginal tax rate at a salary",
-          "description": "Returns the true UK marginal rate on the next pounds of salary in 2025/26 or 2026/27: income tax band rate, employee NI and student loan together, plus the Personal Allowance taper between £100,000 and £125,140 that makes it 60% plus NI in England, Wales and NI and 67.5% plus NI in Scotland's advanced band. Handles salary sacrifice, relief at source, Scottish bands and tax codes. Measured as the change in deductions over the next `step` pounds (default £100). Rates from gov.uk and HMRC, fetched Oct 2026."
+          "description": "Returns the true UK marginal rate on the next pounds of salary in 2025/26 or 2026/27: income tax band rate, employee NI and student loan together, plus the Personal Allowance taper between \u00a3100,000 and \u00a3125,140 that makes it 60% plus NI in England, Wales and NI and 67.5% plus NI in Scotland's advanced band. Handles salary sacrifice, relief at source, Scottish bands and tax codes. Measured as the change in deductions over the next `step` pounds (default \u00a3100). Rates from gov.uk and HMRC, fetched Oct 2026."
         }
       ],
       "tools_checked": "2026-11-02",
@@ -955,9 +955,9 @@
       "name": "UK Statutory Sick Pay and Maternity Pay",
       "tagline": "Calculate UK Statutory Sick Pay under the April 2026 rules, maternity and paternity pay, and statutory wage floors from Claude or Cursor.",
       "knows": [
-        "Statutory Sick Pay from 6 April 2026 is paid from the first day of sickness at the lower of £123.25 or 80% of average weekly earnings. The old waiting days and earnings limit are gone.",
-        "Maternity, paternity, adoption and shared parental pay of £194.32 a week from April 2026, after six weeks at 90% of earnings.",
-        "The National Living Wage of £12.71 from April 2026 and the £13.21 rate already set for April 2027, with the lower age bands."
+        "Statutory Sick Pay from 6 April 2026 is paid from the first day of sickness at the lower of \u00a3123.25 or 80% of average weekly earnings. The old waiting days and earnings limit are gone.",
+        "Maternity, paternity, adoption and shared parental pay of \u00a3194.32 a week from April 2026, after six weeks at 90% of earnings.",
+        "The National Living Wage of \u00a312.71 from April 2026 and the \u00a313.21 rate already set for April 2027, with the lower age bands."
       ],
       "sources": "gov.uk rates pages, Employment Rights Act 2025 ss.10-11 and SI 2026/373 on legislation.gov.uk.",
       "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/uk-statutory-sick-pay-maternity-pay-calculator-mcp/mcp",
@@ -968,30 +968,30 @@
         "url": "https://ukmoneycalc.com"
       },
       "prompts": [
-        "I earn £400 a week and I am off sick for 8 days in May 2026. How much Statutory Sick Pay do I get?",
-        "My average weekly earnings are £650 and my baby is due in September 2026. What is my maternity pay week by week?",
+        "I earn \u00a3400 a week and I am off sick for 8 days in May 2026. How much Statutory Sick Pay do I get?",
+        "My average weekly earnings are \u00a3650 and my baby is due in September 2026. What is my maternity pay week by week?",
         "What is the minimum wage for a 19 year old apprentice in June 2026?"
       ],
       "tools": [
         {
           "name": "calculate_statutory_sick_pay",
           "title": "UK Statutory Sick Pay",
-          "description": "Works out UK Statutory Sick Pay (SSP) for a period of sickness. Knows the Employment Rights Act 2025 changes in force from 6 April 2026: SSP is paid from the first qualifying day (no 3 waiting days), the lower earnings limit is gone, and the weekly rate is the lower of £123.25 or 80% of average weekly earnings. For sickness starting 6 April 2025 to 5 April 2026 it applies the old rules (£118.75 flat, £125 lower earnings limit, 3 waiting days, 4-day period of incapacity) and flags the SI 2026/373 transitional rules. Uses HMRC's unrounded daily rates and 28-week cap. Rates fetched from gov.uk and legislation.gov.uk on 2026-11-02."
+          "description": "Works out UK Statutory Sick Pay (SSP) for a period of sickness. Knows the Employment Rights Act 2025 changes in force from 6 April 2026: SSP is paid from the first qualifying day (no 3 waiting days), the lower earnings limit is gone, and the weekly rate is the lower of \u00a3123.25 or 80% of average weekly earnings. For sickness starting 6 April 2025 to 5 April 2026 it applies the old rules (\u00a3118.75 flat, \u00a3125 lower earnings limit, 3 waiting days, 4-day period of incapacity) and flags the SI 2026/373 transitional rules. Uses HMRC's unrounded daily rates and 28-week cap. Rates fetched from gov.uk and legislation.gov.uk on 2026-11-02."
         },
         {
           "name": "calculate_statutory_maternity_pay",
           "title": "UK Statutory Maternity Pay",
-          "description": "Works out UK Statutory Maternity Pay (SMP) week by week for 39 weeks: 90% of average weekly earnings for 6 weeks, then the lower of the flat rate or 90% for 33 weeks. Flat rate £187.18 from 6 April 2025 and £194.32 from 5 April 2026, switching for pay weeks that start after the April uprating. Finds the expected week of childbirth, the qualifying week (15th week before), the latest employment start date for 26 weeks' service and the lower earnings limit for that week (£125 in 2025/26, £129 in 2026/27). Same structure applies to Statutory Adoption Pay. Figures from gov.uk, fetched 2026-11-02."
+          "description": "Works out UK Statutory Maternity Pay (SMP) week by week for 39 weeks: 90% of average weekly earnings for 6 weeks, then the lower of the flat rate or 90% for 33 weeks. Flat rate \u00a3187.18 from 6 April 2025 and \u00a3194.32 from 5 April 2026, switching for pay weeks that start after the April uprating. Finds the expected week of childbirth, the qualifying week (15th week before), the latest employment start date for 26 weeks' service and the lower earnings limit for that week (\u00a3125 in 2025/26, \u00a3129 in 2026/27). Same structure applies to Statutory Adoption Pay. Figures from gov.uk, fetched 2026-11-02."
         },
         {
           "name": "get_minimum_wage_rates",
           "title": "UK National Minimum Wage and National Living Wage",
-          "description": "Returns the UK National Living Wage and National Minimum Wage hourly rates in force on a date, by age band and apprentice rate, and the rate that applies to a given age. Holds April 2024, April 2025, April 2026 (£12.71 for 21 and over, £10.85 for 18 to 20, £8 under 18 and apprentices) and the published April 2027 rates (£13.21, £11.27, £8.31). Can also give weekly and annual pay at the rate for given hours. Rates fetched from gov.uk on 2026-11-02."
+          "description": "Returns the UK National Living Wage and National Minimum Wage hourly rates in force on a date, by age band and apprentice rate, and the rate that applies to a given age. Holds April 2024, April 2025, April 2026 (\u00a312.71 for 21 and over, \u00a310.85 for 18 to 20, \u00a38 under 18 and apprentices) and the published April 2027 rates (\u00a313.21, \u00a311.27, \u00a38.31). Can also give weekly and annual pay at the rate for given hours. Rates fetched from gov.uk on 2026-11-02."
         },
         {
           "name": "check_eligibility",
           "title": "Check UK statutory pay eligibility",
-          "description": "Checks the qualifying conditions for UK Statutory Sick Pay, Maternity, Paternity, Adoption or Shared Parental Pay and returns each condition as met, not met or not checkable, plus the weekly amounts. Knows that from 6 April 2026 SSP has no earnings threshold and no waiting days, and applies the 26 weeks' continuous employment test into the qualifying week (15th week before the due week, or the matching week for adoption) and the lower earnings limit (£125 in 2025/26, £129 in 2026/27). Data from gov.uk and legislation.gov.uk, fetched 2026-11-02."
+          "description": "Checks the qualifying conditions for UK Statutory Sick Pay, Maternity, Paternity, Adoption or Shared Parental Pay and returns each condition as met, not met or not checkable, plus the weekly amounts. Knows that from 6 April 2026 SSP has no earnings threshold and no waiting days, and applies the 26 weeks' continuous employment test into the qualifying week (15th week before the due week, or the matching week for adoption) and the lower earnings limit (\u00a3125 in 2025/26, \u00a3129 in 2026/27). Data from gov.uk and legislation.gov.uk, fetched 2026-11-02."
         }
       ],
       "added": "2026-11-02",
@@ -5897,6 +5897,1506 @@
           "name": "get_owner_gems",
           "title": "List RubyGems by maintainer handle",
           "description": "Fetch all gems owned by a RubyGems.org maintainer handle ranked by total downloads."
+        }
+      ]
+    },
+    {
+      "repo": "usgs-elevation-national-map-mcp",
+      "topic": "USGS 3DEP point elevation, batch terrain profiles, slope differentials, and National Map GIS product discovery",
+      "name": "USGS Elevation and National Map",
+      "tagline": "Query USGS 3DEP point elevations, compute terrain slope differentials, and search National Map GIS products inside Claude or Cursor.",
+      "knows": [
+        "Single and batch 3DEP elevation lookups across the United States in meters or feet.",
+        "Terrain elevation differentials and grade percentages between coordinate pairs.",
+        "National Map GIS product search and official dataset catalog discovery."
+      ],
+      "sources": "Official USGS EPQS and National Map APIs on epqs.nationalmap.gov and tnmaccess.nationalmap.gov, read live at call time. No key.",
+      "hosted_url": "https://usgs-elevation-national-map-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/usgs-elevation-national-map-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the USGS 3DEP point elevation in meters for Boulder, Colorado at 40.015, -105.2705.",
+        "Compare terrain elevation and grade percentage between Denver and Boulder.",
+        "Search National Map GIS products for 1-meter DEM datasets near Austin, Texas."
+      ],
+      "tools": [
+        {
+          "name": "get_point_elevation",
+          "title": "Get point elevation",
+          "description": "Query USGS 3DEP elevation in Meters or Feet for any WGS84 latitude and longitude."
+        },
+        {
+          "name": "batch_point_elevations",
+          "title": "Batch point elevations",
+          "description": "Fetch elevations for up to 10 coordinates in parallel with min, max, and mean summary stats."
+        },
+        {
+          "name": "search_map_products",
+          "title": "Search map products",
+          "description": "Search downloadable USGS National Map GIS products by keyword, dataset tag, bounding box, or format."
+        },
+        {
+          "name": "list_national_map_datasets",
+          "title": "List national map datasets",
+          "description": "List available USGS National Map dataset collections filtered by category or keyword."
+        },
+        {
+          "name": "check_terrain_elevation_diff",
+          "title": "Check terrain elevation diff",
+          "description": "Compute elevation change, ground distance in km, and average grade percentage between two points."
+        }
+      ]
+    },
+    {
+      "repo": "nasa-eonet-natural-disasters-mcp",
+      "topic": "NASA EONET active wildfires, severe storms, volcanic hazards, event timelines, and bounding-box natural disaster tracking",
+      "name": "NASA EONET Natural Disasters",
+      "tagline": "Track active wildfires, storms, floods, and natural hazard events worldwide from NASA EONET v3 inside Claude or Cursor.",
+      "knows": [
+        "Open natural hazard event feeds with source attribution and coordinate histories.",
+        "Category filters across 13 official NASA EONET hazard classes and bounding-box queries.",
+        "Full event detail timelines for risk, insurance, and supply-chain operations."
+      ],
+      "sources": "Official NASA EONET v3 API on eonet.gsfc.nasa.gov/api/v3, read live at call time. No key.",
+      "hosted_url": "https://nasa-eonet-natural-disasters-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nasa-eonet-natural-disasters-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "List active open wildfire events currently tracked by NASA EONET.",
+        "Search NASA EONET natural disaster events inside the California bounding box.",
+        "Show all 13 official NASA EONET hazard categories and pull details for the newest event."
+      ],
+      "tools": [
+        {
+          "name": "list_open_events",
+          "title": "List open events",
+          "description": "List active natural disaster events from NASA EONET with optional trailing-days and source filters."
+        },
+        {
+          "name": "search_events_by_category",
+          "title": "Search events by category",
+          "description": "Filter NASA EONET events by category such as wildfires, severeStorms, volcanoes, or floods."
+        },
+        {
+          "name": "get_event_details",
+          "title": "Get event details",
+          "description": "Retrieve full metadata, source links, and observation timeline for an EONET event ID."
+        },
+        {
+          "name": "list_event_categories",
+          "title": "List event categories",
+          "description": "List official NASA EONET natural disaster categories and descriptions."
+        },
+        {
+          "name": "search_events_by_bbox",
+          "title": "Search events by bbox",
+          "description": "Search active or closed natural events inside a geographic bounding box."
+        }
+      ]
+    },
+    {
+      "repo": "sunrise-sunset-solar-ephemeris-mcp",
+      "topic": "Solar sunrise and sunset times, civil through astronomical twilight schedules, seasonal daylight comparisons, and site elevation profiles",
+      "name": "Sunrise Sunset Solar Ephemeris",
+      "tagline": "Calculate solar schedules, twilight windows, seasonal daylight shifts, and site elevation profiles for energy and field planning inside Claude or Cursor.",
+      "knows": [
+        "Exact sunrise, sunset, solar noon, and day length for any latitude and longitude.",
+        "Civil, nautical, and astronomical twilight schedules plus solstice daylight comparisons.",
+        "Combined solar daylight and global DEM site elevation profiles."
+      ],
+      "sources": "Sunrise-Sunset API on api.sunrise-sunset.org and Open-Meteo Elevation API on api.open-meteo.com, read live at call time. No key.",
+      "hosted_url": "https://sunrise-sunset-solar-ephemeris-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/sunrise-sunset-solar-ephemeris-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the solar daylight and elevation profile for San Francisco on 2026-06-21.",
+        "Compare daylight duration in London between the winter and summer solstices.",
+        "Pull civil, nautical, and astronomical twilight times for Phoenix today."
+      ],
+      "tools": [
+        {
+          "name": "get_solar_times",
+          "title": "Get solar times",
+          "description": "Fetch sunrise, sunset, solar noon, and day length for any coordinate, date, and timezone."
+        },
+        {
+          "name": "get_twilight_schedule",
+          "title": "Get twilight schedule",
+          "description": "Retrieve civil, nautical, and astronomical twilight begin and end timestamps."
+        },
+        {
+          "name": "compare_daylight_dates",
+          "title": "Compare daylight dates",
+          "description": "Compare total daylight duration between two dates with minute and percentage deltas."
+        },
+        {
+          "name": "get_coordinate_elevation",
+          "title": "Get coordinate elevation",
+          "description": "Query global 90 m Copernicus DEM terrain elevation in meters and feet via Open-Meteo."
+        },
+        {
+          "name": "get_solar_daylight_profile",
+          "title": "Get solar daylight profile",
+          "description": "Combine solar ephemeris, civil twilight, elevation, and horizon dip into a single site profile."
+        }
+      ]
+    },
+    {
+      "repo": "packagist-php-composer-ecosystem-mcp",
+      "topic": "Packagist PHP package search, Composer v2 metadata, security advisories, popularity rankings, and download telemetry",
+      "name": "Packagist PHP Composer Registry",
+      "tagline": "Inspect Packagist PHP packages, Composer release metadata, security advisories, and download adoption inside Claude or Cursor.",
+      "knows": [
+        "Live PHP package search and Composer v2 release metadata with licenses and constraints.",
+        "Security advisory audits by vendor and package name for PHP dependency triage.",
+        "Popularity rankings and daily, monthly, and total download telemetry."
+      ],
+      "sources": "Official Packagist APIs on packagist.org and repo.packagist.org, read live at call time. No key.",
+      "hosted_url": "https://packagist-php-composer-ecosystem-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/packagist-php-composer-ecosystem-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Fetch Packagist metadata, latest release, and license for laravel/framework.",
+        "Check open security advisories for symfony/http-foundation on Packagist.",
+        "List the top popular PHP packages and show download stats for guzzlehttp/guzzle."
+      ],
+      "tools": [
+        {
+          "name": "search_packages",
+          "title": "Search packages",
+          "description": "Search Packagist PHP packages by keyword, tag, or Composer package type."
+        },
+        {
+          "name": "get_package_metadata",
+          "title": "Get package metadata",
+          "description": "Fetch Composer v2 release metadata, license, PHP version constraints, and recent tags."
+        },
+        {
+          "name": "get_security_advisories",
+          "title": "Get security advisories",
+          "description": "Query Packagist security advisories and CVEs for up to 10 PHP packages in one call."
+        },
+        {
+          "name": "get_popular_packages",
+          "title": "Get popular packages",
+          "description": "List the most downloaded PHP packages across Packagist."
+        },
+        {
+          "name": "get_package_downloads",
+          "title": "Get package downloads",
+          "description": "Retrieve total, monthly, and daily downloads, dependents, GitHub stars, and maintainers."
+        }
+      ]
+    },
+    {
+      "repo": "nuget-dotnet-package-ecosystem-mcp",
+      "topic": "NuGet .NET package search, Flat Container version lists, deprecation audits, verified publishers, and tag discovery",
+      "name": "NuGet .NET Package Registry",
+      "tagline": "Search NuGet .NET packages, audit deprecated dependencies, and inspect version histories for C# teams inside Claude or Cursor.",
+      "knows": [
+        "Live NuGet catalog search with download counts, verified publisher flags, and descriptions.",
+        "Full Flat Container version histories and parallel deprecation checks across package lists.",
+        "Tag-filtered discovery for ASP.NET, Entity Framework, and .NET libraries."
+      ],
+      "sources": "Official NuGet v3 Search and Flat Container APIs on azuresearch-usnc.nuget.org and api.nuget.org, read live at call time. No key.",
+      "hosted_url": "https://nuget-dotnet-package-ecosystem-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nuget-dotnet-package-ecosystem-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get package details, total downloads, and version count for Newtonsoft.Json on NuGet.",
+        "Check whether Microsoft.AspNetCore.Mvc and RestSharp have deprecated releases.",
+        "Search NuGet packages tagged with json and list the top matches."
+      ],
+      "tools": [
+        {
+          "name": "search_nuget_packages",
+          "title": "Search NuGet packages",
+          "description": "Search NuGet.org .NET packages by keyword with download totals, verified flags, and version info."
+        },
+        {
+          "name": "get_package_versions",
+          "title": "Get package versions",
+          "description": "List all published versions of a NuGet package from the V3 Flat Container index."
+        },
+        {
+          "name": "get_package_details",
+          "title": "Get package details",
+          "description": "Retrieve full package metadata, authors, owners, verified status, downloads, and recent versions."
+        },
+        {
+          "name": "check_deprecated_packages",
+          "title": "Check deprecated packages",
+          "description": "Audit up to 10 NuGet package IDs in parallel for deprecation flags and alternate packages."
+        },
+        {
+          "name": "search_by_tag",
+          "title": "Search by tag",
+          "description": "Discover .NET packages on NuGet filtered by a tag such as json, logging, grpc, or orm."
+        }
+      ]
+    },
+    {
+      "repo": "maven-central-java-ecosystem-mcp",
+      "topic": "Maven Central Java artifact search, release version lists, group ID audits, class name lookups, and Gradle or Maven coordinates",
+      "name": "Maven Central Java Registry",
+      "tagline": "Search Maven Central JVM artifacts, resolve class names to coordinates, and check latest Java releases inside Claude or Cursor.",
+      "knows": [
+        "Artifact search across Maven Central with group ID audits and full version histories.",
+        "Simple and fully qualified Java class name lookups to trace jar provenance.",
+        "Copy-ready Maven XML, Gradle, and SBT coordinates for the newest releases."
+      ],
+      "sources": "Official Maven Central Search API on search.maven.org/solrsearch/select, read live at call time. No key.",
+      "hosted_url": "https://maven-central-java-ecosystem-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/maven-central-java-ecosystem-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the latest Maven, Gradle, and SBT coordinates for com.google.guava:guava.",
+        "Find which Maven Central artifacts contain the JUnit class.",
+        "List recent versions for org.springframework.boot:spring-boot-starter-web."
+      ],
+      "tools": [
+        {
+          "name": "search_maven_artifacts",
+          "title": "Search Maven artifacts",
+          "description": "Search Maven Central artifacts by keyword with latest version and release timestamps."
+        },
+        {
+          "name": "get_artifact_versions",
+          "title": "Get artifact versions",
+          "description": "List published versions for a Maven groupId and artifactId ordered newest first."
+        },
+        {
+          "name": "search_by_group_id",
+          "title": "Search by group id",
+          "description": "List all artifacts published under a specific Maven groupId."
+        },
+        {
+          "name": "search_by_class_name",
+          "title": "Search by class name",
+          "description": "Find Maven Central JARs containing a simple or fully qualified Java class name."
+        },
+        {
+          "name": "get_latest_artifact_coords",
+          "title": "Get latest artifact coords",
+          "description": "Resolve the latest version and return Maven XML, Gradle Kotlin, Gradle Groovy, and SBT coordinates."
+        }
+      ]
+    },
+    {
+      "repo": "golang-proxy-pkg-ecosystem-mcp",
+      "topic": "Go Module Proxy latest versions, semver release lists, commit origin metadata, go.mod dependency trees, and module checks",
+      "name": "Go Module Proxy Registry",
+      "tagline": "Inspect Go module releases, parse go.mod dependency trees, and verify module existence on proxy.golang.org inside Claude or Cursor.",
+      "knows": [
+        "Latest release lookups and complete semver version histories with uppercase path escaping.",
+        "Parsed go.mod files showing Go toolchain versions plus direct and indirect dependencies.",
+        "Commit origin metadata and module existence checks against the official Go proxy."
+      ],
+      "sources": "Official Go Module Proxy on proxy.golang.org, read live at call time. No key.",
+      "hosted_url": "https://golang-proxy-pkg-ecosystem-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/golang-proxy-pkg-ecosystem-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the latest version of github.com/gin-gonic/gin from proxy.golang.org.",
+        "Parse the go.mod file for github.com/gin-gonic/gin v1.10.0 and count direct dependencies.",
+        "Check whether golang.org/x/sync exists on the Go module proxy and list recent releases."
+      ],
+      "tools": [
+        {
+          "name": "get_latest_module_version",
+          "title": "Get latest module version",
+          "description": "Fetch the latest published semver release, timestamp, and VCS origin metadata."
+        },
+        {
+          "name": "list_module_versions",
+          "title": "List module versions",
+          "description": "List published semver versions sorted newest first with optional prerelease filtering."
+        },
+        {
+          "name": "get_version_info",
+          "title": "Get version info",
+          "description": "Retrieve release timestamp and git commit hash metadata for a specific version."
+        },
+        {
+          "name": "get_go_mod_file",
+          "title": "Get Go go.mod file",
+          "description": "Fetch and parse a module go.mod file into Go version, direct, and indirect dependencies."
+        },
+        {
+          "name": "check_module_exists",
+          "title": "Check module exists",
+          "description": "Verify whether a Go module path is indexed on proxy.golang.org."
+        }
+      ]
+    },
+    {
+      "repo": "docker-hub-container-registry-mcp",
+      "topic": "Docker Hub container repository search, image metadata, tag lists, multi-arch digest details, and official image catalogs",
+      "name": "Docker Hub Container Registry",
+      "tagline": "Search Docker Hub images, inspect tag digests and architectures, and browse official container libraries inside Claude or Cursor.",
+      "knows": [
+        "Container repository search, pull counts, star ratings, and official image catalogs.",
+        "Image tag listings and multi-architecture digest metadata across amd64 and arm64.",
+        "Automatic OCI registry fallback when Docker Hub rate-limits shared egress IPs."
+      ],
+      "sources": "Docker Hub API v2 on hub.docker.com/v2 with OCI fallback on registry-1.docker.io, read live at call time. No key.",
+      "hosted_url": "https://docker-hub-container-registry-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/docker-hub-container-registry-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get repository details and tag counts for library/nginx on Docker Hub.",
+        "List the newest tags and architectures for the official postgres container image.",
+        "Show official Docker Hub images matching python or alpine."
+      ],
+      "tools": [
+        {
+          "name": "search_repositories",
+          "title": "Search repositories",
+          "description": "Search Docker Hub repositories by keyword with star counts, pull counts, and official status."
+        },
+        {
+          "name": "get_repository_info",
+          "title": "Get repository info",
+          "description": "Fetch pull totals, stars, description, and update timestamps for a container image."
+        },
+        {
+          "name": "list_image_tags",
+          "title": "List image tags",
+          "description": "List published tags for a repository with optional substring filter and architectures."
+        },
+        {
+          "name": "get_tag_details",
+          "title": "Get tag details",
+          "description": "Inspect multi-arch OS/architecture manifests, SHA-256 digests, and compressed sizes."
+        },
+        {
+          "name": "list_official_images",
+          "title": "List official images",
+          "description": "Browse Docker Official Images from the library namespace."
+        }
+      ]
+    },
+    {
+      "repo": "github-advisories-ghsa-security-mcp",
+      "topic": "GitHub Security Advisories GHSA lookup, package manager vulnerability feeds, CVE mapping, and critical alert triage",
+      "name": "GitHub Security Advisories GHSA",
+      "tagline": "Query GitHub Security Advisories by GHSA ID, CVE, or package manager for AppSec triage inside Claude or Cursor.",
+      "knows": [
+        "Direct GHSA and CVE advisory lookups with CVSS scores, CWEs, and patched versions.",
+        "Package-manager-filtered security feeds for npm, pip, Maven, Go, Composer, NuGet, and RubyGems.",
+        "Critical severity alert lists for rapid incident response and SBOM review."
+      ],
+      "sources": "Official GitHub Global Security Advisories API on api.github.com/advisories, read live at call time. No key.",
+      "hosted_url": "https://github-advisories-ghsa-security-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/github-advisories-ghsa-security-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Look up GitHub Security Advisories matching CVE-2021-44228.",
+        "List the latest critical npm advisories from GitHub Security Advisories.",
+        "Fetch full patched version ranges for GHSA-jfh8-c2jp-5v3q."
+      ],
+      "tools": [
+        {
+          "name": "list_recent_advisories",
+          "title": "List recent advisories",
+          "description": "List recently published GitHub Security Advisories with type and severity filters."
+        },
+        {
+          "name": "get_advisory_by_ghsa",
+          "title": "Get advisory by GHSA",
+          "description": "Fetch full advisory details, CVSS scores, CWEs, affected ranges, and patched versions by GHSA ID."
+        },
+        {
+          "name": "search_advisories_by_ecosystem",
+          "title": "Search advisories by package manager",
+          "description": "Filter advisories by package manager (npm, pip, maven, go, rust, etc.) and optional package name."
+        },
+        {
+          "name": "search_advisories_by_cve",
+          "title": "Search advisories by CVE",
+          "description": "Find GitHub Security Advisories and patched package versions matching a CVE identifier."
+        },
+        {
+          "name": "list_critical_advisories",
+          "title": "List critical advisories",
+          "description": "List critical-severity advisories globally or filtered by package manager."
+        }
+      ]
+    },
+    {
+      "repo": "first-epss-exploit-prediction-mcp",
+      "topic": "FIRST.org EPSS exploit probability scoring, 100-CVE batch triage, top exploited CVEs, and 30-day probability trends",
+      "name": "FIRST EPSS Exploit Prediction",
+      "tagline": "Score CVE exploitation probability with FIRST.org EPSS, batch-triage vulnerability lists, and track 30-day risk spikes inside Claude or Cursor.",
+      "knows": [
+        "Single-CVE and 100-CVE batch EPSS scores with percentile rankings.",
+        "Top exploited CVE leaderboards plus threshold and year-prefix risk filters.",
+        "30-day historical EPSS time-series trends to catch rising exploit activity."
+      ],
+      "sources": "Official FIRST.org EPSS API on api.first.org/data/v1/epss, read live at call time. No key.",
+      "hosted_url": "https://first-epss-exploit-prediction-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/first-epss-exploit-prediction-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the live EPSS exploit probability score and percentile for CVE-2021-44228.",
+        "Pull the 30-day EPSS history for CVE-2024-3094 to see if risk is rising.",
+        "List the top 10 highest-probability CVEs above 0.90 EPSS today."
+      ],
+      "tools": [
+        {
+          "name": "get_cve_epss_score",
+          "title": "Get CVE EPSS score",
+          "description": "Fetch live 30-day exploitation probability, percentile rank, and risk tier for a CVE."
+        },
+        {
+          "name": "batch_cve_epss_scores",
+          "title": "Batch CVE EPSS scores",
+          "description": "Score and rank up to 100 CVEs in one call for rapid vulnerability triage."
+        },
+        {
+          "name": "get_top_exploited_cves",
+          "title": "Get top exploited CVES",
+          "description": "List CVEs with the highest predicted exploitation probability above a threshold."
+        },
+        {
+          "name": "search_high_risk_cves",
+          "title": "Search high risk CVES",
+          "description": "Filter high-risk CVEs by minimum EPSS score, percentile, and optional CVE year prefix."
+        },
+        {
+          "name": "get_cve_epss_history",
+          "title": "Get CVE EPSS history",
+          "description": "Retrieve 30-day EPSS time-series data, min/max range, and probability delta for a CVE."
+        }
+      ]
+    },
+    {
+      "repo": "arin-rdap-ip-org-lookup-mcp",
+      "topic": "ARIN RDAP IPv4 and IPv6 network ranges, ASN ownership, organization entity handles, and structured abuse contacts",
+      "name": "ARIN RDAP IP and Org Lookup",
+      "tagline": "Look up IPv4/IPv6 allocations, ASN owners, ARIN organization entities, and abuse contacts for SecOps inside Claude or Cursor.",
+      "knows": [
+        "Live IPv4, IPv6, and CIDR block allocation ranges, origin ASNs, and registrant handles.",
+        "ASN ownership lookups and wildcard ARIN entity name search.",
+        "Structured abuse email, phone, and escalation contacts for incident triage."
+      ],
+      "sources": "Official ARIN RDAP API on rdap.arin.net/registry, read live at call time. No key.",
+      "hosted_url": "https://arin-rdap-ip-org-lookup-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/arin-rdap-ip-org-lookup-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Pull the ARIN abuse contact email and escalation handle for IP 8.8.8.8.",
+        "Look up ASN 15169 registration dates and assigned organization in ARIN RDAP.",
+        "Inspect the ARIN organization entity handle GOGL and its jCard contacts."
+      ],
+      "tools": [
+        {
+          "name": "lookup_ip_network",
+          "title": "Lookup IP network",
+          "description": "Inspect an IPv4 or IPv6 address or CIDR block for allocation range, network name, origin ASNs, and registrant."
+        },
+        {
+          "name": "lookup_asn_registration",
+          "title": "Lookup ASN registration",
+          "description": "Look up an ASN (15169 or AS15169) for assigned organization, range, and registration dates."
+        },
+        {
+          "name": "lookup_organization_entity",
+          "title": "Lookup organization entity",
+          "description": "Fetch full ARIN entity details and jCard contacts by handle such as GOGL or ABUSE5250-ARIN."
+        },
+        {
+          "name": "search_entities_by_name",
+          "title": "Search entities by name",
+          "description": "Search ARIN organization and contact records by name with wildcard matching."
+        },
+        {
+          "name": "get_abuse_contact_for_ip",
+          "title": "Get abuse contact for IP",
+          "description": "Pull structured abuse email addresses, phone numbers, and escalation handles for any IP address."
+        }
+      ]
+    },
+    {
+      "repo": "ecb-euro-area-yield-curve-mcp",
+      "topic": "ECB Euro Area AAA sovereign yield curves, maturity spot and forward rates, 10Y-2Y spreads, and historical rate series",
+      "name": "ECB Euro Area Yield Curve",
+      "tagline": "Fetch ECB Euro Area sovereign yield curves, 10Y-2Y spreads, and daily maturity rates for treasury and fixed-income analysis inside Claude or Cursor.",
+      "knows": [
+        "Full Euro Area AAA and all-sovereign yield curves across 3M through 30Y maturities.",
+        "Daily spot, par, and forward rates plus automated 10Y minus 2Y spread status.",
+        "Historical ECB yield time series with min, max, and period change statistics."
+      ],
+      "sources": "Official European Central Bank Data Portal API on data-api.ecb.europa.eu, read live at call time. No key.",
+      "hosted_url": "https://ecb-euro-area-yield-curve-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ecb-euro-area-yield-curve-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the latest Euro Area AAA sovereign yield curve from 3M to 30Y.",
+        "Calculate the current ECB 10Y minus 2Y yield spread in basis points.",
+        "Pull the historical 10Y Euro Area AAA spot rate over the past 30 trading days."
+      ],
+      "tools": [
+        {
+          "name": "get_aaa_yield_curve",
+          "title": "Get AAA yield curve",
+          "description": "Pull the full Euro Area AAA or all-sovereign yield curve across 3M through 30Y maturities."
+        },
+        {
+          "name": "get_yield_by_maturity",
+          "title": "Get yield by maturity",
+          "description": "Fetch recent daily spot, par, or forward rates for a single maturity such as 2Y, 5Y, or 10Y."
+        },
+        {
+          "name": "get_yield_spread_10y_2y",
+          "title": "Get yield spread 10Y 2Y",
+          "description": "Compute the 10Y minus 2Y spread in percentage points and basis points with curve shape status."
+        },
+        {
+          "name": "get_historical_yield_series",
+          "title": "Get historical yield series",
+          "description": "Query historical daily ECB yield rates over a date range or trailing window with min, max, and change stats."
+        },
+        {
+          "name": "list_yield_curve_maturities",
+          "title": "List yield curve maturities",
+          "description": "List all supported maturities, rate types, bond groups, and the latest ECB publication date."
+        }
+      ]
+    },
+    {
+      "repo": "us-bls-public-labor-cpi-mcp",
+      "topic": "US Bureau of Labor Statistics CPI inflation, U-3 and U-6 unemployment rates, nonfarm payrolls, and multi-series comparisons",
+      "name": "US BLS Labor and CPI Inflation",
+      "tagline": "Pull US CPI inflation, unemployment rates, nonfarm payrolls, and custom BLS series comparisons inside Claude or Cursor.",
+      "knows": [
+        "Headline, core, food, energy, and shelter CPI-U readings with MoM and YoY inflation.",
+        "U-3 unemployment, U-6 underutilization, labor participation, and nonfarm payrolls.",
+        "Side-by-side comparisons across up to 4 BLS series with automatic FRED mirror fallback."
+      ],
+      "sources": "US Bureau of Labor Statistics Public API on api.bls.gov with public FRED CSV fallback, read live at call time. No key.",
+      "hosted_url": "https://us-bls-public-labor-cpi-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/us-bls-public-labor-cpi-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the latest US U-3 unemployment rate and month-over-month change.",
+        "Pull US core CPI-U inflation with both monthly and year-over-year percentages.",
+        "Compare total nonfarm payrolls and average hourly earnings over the last 6 months."
+      ],
+      "tools": [
+        {
+          "name": "get_series_data",
+          "title": "Get series data",
+          "description": "Fetch recent observations for any US BLS public series ID such as CUSR0000SA0 or LNS14000000."
+        },
+        {
+          "name": "get_cpi_inflation",
+          "title": "Get CPI inflation",
+          "description": "Pull CPI-U for all items, core, food, energy, or shelter with computed MoM and YoY inflation percentages."
+        },
+        {
+          "name": "get_unemployment_rate",
+          "title": "Get unemployment rate",
+          "description": "Pull US U-3 unemployment, U-6 underutilization, or labor force participation rate with monthly and YoY changes."
+        },
+        {
+          "name": "get_nonfarm_payrolls",
+          "title": "Get nonfarm payrolls",
+          "description": "Pull US total, private, or manufacturing payrolls and average hourly earnings with net monthly job changes."
+        },
+        {
+          "name": "compare_bls_series",
+          "title": "Compare BLS series",
+          "description": "Compare 2 to 4 BLS time series side by side with latest readings, prior period deltas, and YoY growth."
+        }
+      ]
+    },
+    {
+      "repo": "cms-medicare-drug-spending-mcp",
+      "topic": "CMS Medicare Part D prescription drug spending, claims volume, beneficiary counts, manufacturer totals, and 5-year price trends",
+      "name": "CMS Medicare Drug Spending",
+      "tagline": "Analyze CMS Medicare Part D drug spending, beneficiary counts, and 5-year unit-cost trends for healthcare teams inside Claude or Cursor.",
+      "knows": [
+        "Brand and generic Part D drug search across 14,500+ CMS spending records.",
+        "Full 2020 through 2024 spending, claims, beneficiary, and unit-cost CAGR trends.",
+        "Manufacturer rollups and side-by-side spending comparisons across 2 to 4 drugs."
+      ],
+      "sources": "Official CMS Medicare Part D Spending by Drug API on data.cms.gov, read live at call time. No key.",
+      "hosted_url": "https://cms-medicare-drug-spending-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/cms-medicare-drug-spending-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Pull the 2020 to 2024 Medicare Part D spending trend for Ozempic.",
+        "Compare 2024 Medicare Part D spending and beneficiaries for Eliquis and Jardiance.",
+        "List top Medicare Part D drugs attributed to Novo Nordisk."
+      ],
+      "tools": [
+        {
+          "name": "search_drug_spending",
+          "title": "Search drug spending",
+          "description": "Search Medicare Part D drug spending records by brand name, generic name, or keyword."
+        },
+        {
+          "name": "get_drug_spending_trend",
+          "title": "Get drug spending trend",
+          "description": "Retrieve the full 2020 through 2024 spending, claims, beneficiaries, and unit-cost CAGR trend for a drug."
+        },
+        {
+          "name": "search_by_manufacturer",
+          "title": "Search by manufacturer",
+          "description": "List Medicare Part D drug rows attributed to a pharmaceutical manufacturer with combined 2024 spend."
+        },
+        {
+          "name": "compare_drugs_spending",
+          "title": "Compare drugs spending",
+          "description": "Compare 2 to 4 prescription drugs side by side on 2024 spending, beneficiaries, and 4-year unit-cost CAGR."
+        },
+        {
+          "name": "get_dataset_stats",
+          "title": "Get dataset stats",
+          "description": "Inspect live CMS Part D dataset row counts, reporting years, and dataset UUID."
+        }
+      ]
+    },
+    {
+      "repo": "fda-accessgudid-medical-devices-mcp",
+      "topic": "FDA AccessGUDID medical device DI lookups, UDI barcode parsing, implantable device catalogs, GMDN codes, and labeler contacts",
+      "name": "FDA AccessGUDID Medical Devices",
+      "tagline": "Look up FDA medical devices by DI, parse GS1/HIBCC/ICCBBA UDI barcodes, and inspect GMDN codes inside Claude or Cursor.",
+      "knows": [
+        "Device Identifier lookups returning brand, model, MRI safety, and distribution status.",
+        "Raw UDI barcode parsing into DI, expiration date, lot number, and serial number.",
+        "Implantable device catalog browsing, GMDN terms, and labeler DUNS contacts."
+      ],
+      "sources": "Official NIH and FDA AccessGUDID v3 API on accessgudid.nlm.nih.gov/api/v3, read live at call time. No key.",
+      "hosted_url": "https://fda-accessgudid-medical-devices-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/fda-accessgudid-medical-devices-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Look up FDA AccessGUDID device details and MRI safety for DI 08717648200274.",
+        "Parse a GS1 UDI barcode string into device identifier, expiration date, and lot.",
+        "Fetch GMDN nomenclature codes and manufacturer DUNS info for DI 08717648200274."
+      ],
+      "tools": [
+        {
+          "name": "lookup_device_by_di",
+          "title": "Lookup device by DI",
+          "description": "Look up a medical device by Primary Device Identifier (DI) for brand, model, MRI safety, and distribution status."
+        },
+        {
+          "name": "parse_udi_string",
+          "title": "Parse UDI string",
+          "description": "Parse a raw GS1, HIBCC, or ICCBBA UDI barcode string into DI, expiration date, lot, and serial number."
+        },
+        {
+          "name": "search_implantable_devices",
+          "title": "Search implantable devices",
+          "description": "Browse the official FDA AccessGUDID implantable devices catalog with pagination and optional filtering."
+        },
+        {
+          "name": "get_device_snomed_gmdn",
+          "title": "Get device SNOMED GMDN",
+          "description": "Extract GMDN nomenclature codes, preferred terms, definitions, and FDA 3-letter product codes for a DI."
+        },
+        {
+          "name": "get_device_manufacturer_info",
+          "title": "Get device manufacturer info",
+          "description": "Pull labeler company name, DUNS number, customer support contacts, and GUDID version history for a DI."
+        }
+      ]
+    },
+    {
+      "repo": "hexpm-elixir-erlang-ecosystem-mcp",
+      "topic": "Hex.pm Elixir and Erlang package search, release dependencies, retired version compliance audits, and popularity rankings",
+      "name": "Hex.pm Elixir and Erlang Registry",
+      "tagline": "Inspect Hex.pm Elixir and Erlang packages, release dependencies, and retired-version advisories inside Claude or Cursor.",
+      "knows": [
+        "Live Hex.pm catalog search, download counts, licenses, and release metadata.",
+        "Exact release dependency trees and retired-release compliance checks.",
+        "Top Elixir and Erlang package popularity rankings."
+      ],
+      "sources": "Official Hex.pm REST API on hex.pm/api, read live at call time. No key.",
+      "hosted_url": "https://hexpm-elixir-erlang-ecosystem-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/hexpm-elixir-erlang-ecosystem-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get Hex.pm metadata, latest version, and download count for phoenix.",
+        "Check whether any releases of ecto or plug are marked retired on Hex.pm.",
+        "List the most popular Elixir packages on Hex.pm right now."
+      ],
+      "tools": [
+        {
+          "name": "search_hex_packages",
+          "title": "Search Hex.pm packages",
+          "description": "Search the Hex.pm catalog by keyword with download metrics and licenses."
+        },
+        {
+          "name": "get_hex_package",
+          "title": "Get Hex.pm package",
+          "description": "Fetch package metadata, download counts, owners, links, and recent release history."
+        },
+        {
+          "name": "get_release_details",
+          "title": "Get release details",
+          "description": "Inspect a specific release for SHA256 checksum, Elixir constraint, build tools, and dependencies."
+        },
+        {
+          "name": "check_retired_releases",
+          "title": "Check retired releases",
+          "description": "Audit retired releases and security advisories or check a single release version."
+        },
+        {
+          "name": "get_popular_hex_packages",
+          "title": "Get popular Hex.pm packages",
+          "description": "List top Hex.pm packages by total downloads, recent downloads, or recent updates."
+        }
+      ]
+    },
+    {
+      "repo": "pubdev-dart-flutter-ecosystem-mcp",
+      "topic": "Pub.dev Dart and Flutter package search, pubspec metadata, pub points, pana quality scores, and release histories",
+      "name": "Pub.dev Dart and Flutter Registry",
+      "tagline": "Evaluate Pub.dev Dart and Flutter packages with live pub points, pana quality metrics, and version histories inside Claude or Cursor.",
+      "knows": [
+        "Dart and Flutter package search with pubspec metadata and publisher status.",
+        "Live pub points, like counts, 30-day downloads, and pana quality score breakdowns.",
+        "Full release version histories for Flutter dependency upgrades."
+      ],
+      "sources": "Official Pub.dev API on pub.dev/api, read live at call time. No key.",
+      "hosted_url": "https://pubdev-dart-flutter-ecosystem-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/pubdev-dart-flutter-ecosystem-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Check the pub points, likes, and 30-day downloads for dio on Pub.dev.",
+        "Search Pub.dev for riverpod state management packages.",
+        "Pull pana quality metrics and recent versions for flutter_bloc."
+      ],
+      "tools": [
+        {
+          "name": "search_pub_packages",
+          "title": "Search Pub.dev packages",
+          "description": "Search the Pub.dev catalog by keyword with optional sort order."
+        },
+        {
+          "name": "get_pub_package",
+          "title": "Get Pub.dev package",
+          "description": "Fetch latest pubspec metadata, dependencies, SDK constraints, topics, and discontinuation status."
+        },
+        {
+          "name": "get_package_score",
+          "title": "Get package score",
+          "description": "Retrieve pub points, likes, 30-day downloads, publisher, platforms, and Dart 3 or Wasm tags."
+        },
+        {
+          "name": "get_package_metrics",
+          "title": "Get package metrics",
+          "description": "Inspect pana scorecard sections, SPDX licenses, dartdoc status, and resolved dependencies."
+        },
+        {
+          "name": "get_package_versions",
+          "title": "Get package versions",
+          "description": "List release history in newest-first order with retraction flags and SDK constraints."
+        }
+      ]
+    },
+    {
+      "repo": "homebrew-formulae-macos-packages-mcp",
+      "topic": "Homebrew macOS formulae metadata, Cask app details, name search, 30-day install analytics, and dependency audits",
+      "name": "Homebrew Formulae and Casks",
+      "tagline": "Inspect Homebrew formulae, macOS Casks, install analytics, and dependency trees for IT and DevOps teams inside Claude or Cursor.",
+      "knows": [
+        "Formula versions, licenses, deprecation flags, and macOS Cask bundle details.",
+        "Active formula name search and 30-day, 90-day, and 365-day install analytics.",
+        "Direct and build dependency audits for macOS workstation provisioning."
+      ],
+      "sources": "Official Homebrew Formulae JSON API on formulae.brew.sh/api, read live at call time. No key.",
+      "hosted_url": "https://homebrew-formulae-macos-packages-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/homebrew-formulae-macos-packages-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the latest Homebrew version, license, and 30-day installs for jq.",
+        "List the top installed Homebrew formulae over the last 30 days.",
+        "Check runtime and build dependencies for the ffmpeg Homebrew formula."
+      ],
+      "tools": [
+        {
+          "name": "get_formula_details",
+          "title": "Get formula details",
+          "description": "Fetch stable version, license, bottle status, deprecation flags, and 30-day install counts."
+        },
+        {
+          "name": "get_cask_details",
+          "title": "Get cask details",
+          "description": "Retrieve macOS Cask version, download URL, SHA256, auto-update flag, and install volume."
+        },
+        {
+          "name": "search_formulae_by_name",
+          "title": "Search formulae by name",
+          "description": "Search active Homebrew formulae by name substring ranked by 30-day install demand."
+        },
+        {
+          "name": "get_top_installed_formulae",
+          "title": "Get top installed formulae",
+          "description": "List top installed-on-request Homebrew formulae over 30-day, 90-day, or 365-day windows."
+        },
+        {
+          "name": "check_formula_dependencies",
+          "title": "Check formula dependencies",
+          "description": "Audit runtime, build, test, optional, macOS system dependencies, and conflicts for a formula."
+        }
+      ]
+    },
+    {
+      "repo": "hackernews-tech-trends-algolia-mcp",
+      "topic": "Hacker News Algolia relevance search, chronological feeds, front-page rankings, plain-text comments, and Show HN launches",
+      "name": "Hacker News Tech Trends Algolia",
+      "tagline": "Search Hacker News stories, front-page trends, cleaned comment threads, and Show HN launches via Algolia inside Claude or Cursor.",
+      "knows": [
+        "Relevance and reverse-chronological search across the full Hacker News archive.",
+        "Live front-page story rankings and plain-text comment thread extraction.",
+        "Dedicated Show HN launch tracking for developer product research."
+      ],
+      "sources": "Official Hacker News Algolia Search API on hn.algolia.com/api/v1, read live at call time. No key.",
+      "hosted_url": "https://hackernews-tech-trends-algolia-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/hackernews-tech-trends-algolia-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Fetch current Hacker News front-page stories with points and comment counts.",
+        "Search Show HN launches mentioning mcp sorted by date.",
+        "Pull the top comments on a Hacker News story by item ID."
+      ],
+      "tools": [
+        {
+          "name": "search_hn_stories",
+          "title": "Search HN stories",
+          "description": "Search Hacker News stories by relevance with optional minimum points filter."
+        },
+        {
+          "name": "search_hn_by_date",
+          "title": "Search HN by date",
+          "description": "Fetch the newest Hacker News stories in reverse chronological order."
+        },
+        {
+          "name": "get_front_page_stories",
+          "title": "Get front page stories",
+          "description": "Retrieve current Hacker News front-page stories with points and comment totals."
+        },
+        {
+          "name": "get_story_comments",
+          "title": "Get story comments",
+          "description": "Fetch a story and plain-text discussion comments by numeric item ID."
+        },
+        {
+          "name": "search_show_hn_launches",
+          "title": "Search show HN launches",
+          "description": "Discover Show HN launches filtered by keyword and minimum traction."
+        }
+      ]
+    },
+    {
+      "repo": "circl-cve-vulnerability-intel-mcp",
+      "topic": "CIRCL Vulnerability-Lookup CVE JSON 5 records, CVSS scores, latest advisories, vendor-product queries, and feed freshness",
+      "name": "CIRCL CVE Vulnerability Intel",
+      "tagline": "Query CIRCL Vulnerability-Lookup for CVE JSON 5 records, CVSS scores, vendor-product exposures, and feed health inside Claude or Cursor.",
+      "knows": [
+        "Full CVE JSON 5 records with CVSS scores, affected ranges, and references.",
+        "Vendor and product catalog browsing plus latest global vulnerability feeds.",
+        "Live CIRCL database status across 100+ upstream security feeds."
+      ],
+      "sources": "Official CIRCL Vulnerability-Lookup API on cve.circl.lu/api, read live at call time. No key.",
+      "hosted_url": "https://circl-cve-vulnerability-intel-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/circl-cve-vulnerability-intel-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Fetch CIRCL CVE JSON 5 details and CVSS score for CVE-2024-3094.",
+        "List the 10 newest CVEs published in CIRCL Vulnerability-Lookup.",
+        "Check CIRCL vulnerability database feed status and active feed count."
+      ],
+      "tools": [
+        {
+          "name": "get_cve_details",
+          "title": "Get CVE details",
+          "description": "Fetch CVE JSON 5 metadata, CVSS rating, CWEs, affected products, and references."
+        },
+        {
+          "name": "get_latest_cves",
+          "title": "Get latest CVES",
+          "description": "List the newest vulnerabilities and advisories ingested by CIRCL."
+        },
+        {
+          "name": "search_vendor_product_cves",
+          "title": "Search vendor product CVES",
+          "description": "Search CVEs affecting a vendor and product pair across NVD and CIRCL feeds."
+        },
+        {
+          "name": "list_vendor_products",
+          "title": "List vendor products",
+          "description": "Browse tracked products under a vendor name with optional substring filter."
+        },
+        {
+          "name": "get_vulnerability_db_status",
+          "title": "Get vulnerability db status",
+          "description": "Check feed synchronization timestamps across NVD, CISA KEV, CERT-FR, and Alpine."
+        }
+      ]
+    },
+    {
+      "repo": "open-meteo-marine-waves-mcp",
+      "topic": "Open-Meteo marine wave forecasts, primary swell metrics, sea surface temperature, ocean currents, and offshore wave risk",
+      "name": "Open-Meteo Marine Waves",
+      "tagline": "Query hourly marine wave height, swell periods, sea surface temperature, ocean currents, and offshore risk scores inside Claude or Cursor.",
+      "knows": [
+        "Hourly and daily significant wave height, wave direction, and wave period forecasts.",
+        "Primary swell metrics, wind waves, sea surface temperature, and ocean current velocity.",
+        "Automated offshore wave risk scoring with Douglas sea state and safe operating hours."
+      ],
+      "sources": "Official Open-Meteo Marine Weather API on marine-api.open-meteo.com, read live at call time. No key.",
+      "hosted_url": "https://open-meteo-marine-waves-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/open-meteo-marine-waves-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Assess offshore wave risk and safe operating hours at 54.32, 10.13 in the Baltic Sea.",
+        "Get hourly swell height, direction, and period near Rotterdam port.",
+        "Query sea surface temperature and ocean current speed in knots off Lisbon."
+      ],
+      "tools": [
+        {
+          "name": "get_marine_wave_forecast",
+          "title": "Get marine wave forecast",
+          "description": "Fetch hourly and daily significant wave height, direction, and period."
+        },
+        {
+          "name": "get_swell_conditions",
+          "title": "Get swell conditions",
+          "description": "Retrieve hourly primary swell height, direction, period, and wind waves."
+        },
+        {
+          "name": "get_sea_surface_temperature",
+          "title": "Get sea surface temperature",
+          "description": "Query hourly sea surface temperature in degrees Celsius with min, mean, and max."
+        },
+        {
+          "name": "get_ocean_currents",
+          "title": "Get ocean currents",
+          "description": "Inspect hourly ocean current velocity in km/h and knots with flow direction."
+        },
+        {
+          "name": "assess_offshore_wave_risk",
+          "title": "Assess offshore wave risk",
+          "description": "Score offshore operational wave risk, Douglas sea state, and safe operating hours."
+        }
+      ]
+    },
+    {
+      "repo": "open-meteo-flood-discharge-mcp",
+      "topic": "Open-Meteo GloFAS river discharge forecasts, historical river flow, flood percentile risk, and multi-basin comparisons",
+      "name": "Open-Meteo Flood Discharge",
+      "tagline": "Monitor GloFAS river discharge forecasts, historical flow records, and flood risk scores for insurance and hydrology inside Claude or Cursor.",
+      "knows": [
+        "Daily GloFAS river discharge forecasts in cubic meters per second with ensemble spread.",
+        "Historical river discharge lookups and seasonal flow averages up to 210 days.",
+        "Flood percentile risk scoring and side-by-side comparisons across 2 to 5 river basins."
+      ],
+      "sources": "Official Open-Meteo GloFAS Flood API on flood-api.open-meteo.com, read live at call time. No key.",
+      "hosted_url": "https://open-meteo-flood-discharge-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/open-meteo-flood-discharge-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Assess flood percentile risk for the Thames basin at 51.5, -0.12.",
+        "Compare forecast peak river discharge across London, Paris, and Cologne.",
+        "Fetch 90-day seasonal river flow averages for the Mississippi near St. Louis."
+      ],
+      "tools": [
+        {
+          "name": "get_river_discharge_forecast",
+          "title": "Get river discharge forecast",
+          "description": "Fetch daily GloFAS river discharge forecasts in m3/s with ensemble spread."
+        },
+        {
+          "name": "get_historical_river_discharge",
+          "title": "Get historical river discharge",
+          "description": "Retrieve historical daily river discharge records for any date window."
+        },
+        {
+          "name": "assess_flood_percentile_risk",
+          "title": "Assess flood percentile risk",
+          "description": "Score flood risk from peak-to-median discharge ratios and ensemble spread."
+        },
+        {
+          "name": "compare_basin_discharge",
+          "title": "Compare basin discharge",
+          "description": "Compare peak and mean forecast river flow across 2 to 5 river basins."
+        },
+        {
+          "name": "get_seasonal_flow_stats",
+          "title": "Get seasonal flow stats",
+          "description": "Summarize monthly river discharge averages and flow variability up to 210 days."
+        }
+      ]
+    },
+    {
+      "repo": "usgs-volcano-aviation-hazards-mcp",
+      "topic": "USGS HANS volcano alert levels, aviation color codes, monitored volcano status, and flight-route hazard notices",
+      "name": "USGS Volcano Aviation Hazards",
+      "tagline": "Track live USGS volcano alert levels, aviation color codes, and HANS hazard notices for flight dispatch and risk teams inside Claude or Cursor.",
+      "knows": [
+        "Elevated US volcano feeds with alert levels, aviation colors, and CAP metadata.",
+        "Filters by volcano observatory, color code, alert level, or volcano name.",
+        "Summary counts of RED, ORANGE, YELLOW, and GREEN aviation statuses plus recent notices."
+      ],
+      "sources": "Official USGS Volcano Hazards Program HANS API on volcanoes.usgs.gov, read live at call time. No key.",
+      "hosted_url": "https://usgs-volcano-aviation-hazards-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/usgs-volcano-aviation-hazards-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Summarize current RED, ORANGE, YELLOW, and GREEN USGS aviation color codes.",
+        "List all currently elevated US volcanoes with their alert levels and observatories.",
+        "Pull the newest USGS HANS volcano hazard notices."
+      ],
+      "tools": [
+        {
+          "name": "get_elevated_volcanoes",
+          "title": "Get elevated volcanoes",
+          "description": "List currently elevated US volcanoes with alert level, aviation color, and CAP metadata."
+        },
+        {
+          "name": "list_monitored_volcanoes",
+          "title": "List monitored volcanoes",
+          "description": "Filter monitored USGS volcanoes by observatory, color code, alert level, or name."
+        },
+        {
+          "name": "get_volcano_status",
+          "title": "Get volcano status",
+          "description": "Look up live alert level, aviation color, elevation, and latest notice for one volcano."
+        },
+        {
+          "name": "get_recent_volcano_notices",
+          "title": "Get recent volcano notices",
+          "description": "Retrieve the newest USGS HANS volcano notices sorted chronologically."
+        },
+        {
+          "name": "check_aviation_color_codes",
+          "title": "Check aviation color codes",
+          "description": "Summarize RED, ORANGE, YELLOW, and GREEN counts and active flight-route hazards."
+        }
+      ]
+    },
+    {
+      "repo": "celestrak-satellite-orbits-mcp",
+      "topic": "CelesTrak NORAD GP orbital elements, satellite name search, constellation groups, ISS tracking, and GNSS orbits",
+      "name": "CelesTrak Satellite Orbits",
+      "tagline": "Pull live NORAD GP orbital elements, space station positions, and GNSS or Starlink constellation data from CelesTrak inside Claude or Cursor.",
+      "knows": [
+        "NORAD catalog lookups with derived orbit regime, period, apogee, and perigee.",
+        "Satellite name search and group queries for weather, Starlink, GEO, and active fleets.",
+        "Live space station tracking (ISS, Tiangong) and operational GPS, Galileo, and GLONASS orbits."
+      ],
+      "sources": "Official CelesTrak GP Data API on celestrak.org/NORAD/elements/gp.php, read live at call time. No key.",
+      "hosted_url": "https://celestrak-satellite-orbits-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/celestrak-satellite-orbits-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get live orbital elements for tracked space stations including the ISS.",
+        "Look up NORAD catalog number 25544 and compute its orbital period and altitude.",
+        "Inspect operational GPS and Galileo GNSS satellite constellations from CelesTrak."
+      ],
+      "tools": [
+        {
+          "name": "get_satellite_by_catnr",
+          "title": "Get satellite by catnr",
+          "description": "Fetch NORAD GP elements and derived orbit regime, period, and altitudes by ID."
+        },
+        {
+          "name": "search_satellites_by_name",
+          "title": "Search satellites by name",
+          "description": "Search active satellites by name substring with orbital parameters."
+        },
+        {
+          "name": "list_satellite_group",
+          "title": "List satellite group",
+          "description": "List orbital elements for a CelesTrak group like weather, starlink, or geo."
+        },
+        {
+          "name": "get_space_stations",
+          "title": "Get space stations",
+          "description": "Retrieve live orbital elements for ISS, Tiangong CSS, and visiting vehicles."
+        },
+        {
+          "name": "get_gps_gnss_constellation",
+          "title": "Get GPS GNSS constellation",
+          "description": "Inspect operational GPS, Galileo, GLONASS, BeiDou, or combined GNSS orbits."
+        }
+      ]
+    },
+    {
+      "repo": "openholidays-global-calendars-mcp",
+      "topic": "OpenHolidays public holidays, official school breaks, country subdivisions, and single-date regional holiday checks",
+      "name": "OpenHolidays Global Calendars",
+      "tagline": "Verify international public holidays, school breaks, and regional subdivisions for payroll and SLA scheduling inside Claude or Cursor.",
+      "knows": [
+        "Supported country catalogs with ISO codes, languages, and state or canton subdivisions.",
+        "Public and school holiday schedules across custom date ranges and sub-regions.",
+        "Single-date public holiday checks for international settlement and workforce planning."
+      ],
+      "sources": "Official OpenHolidays API on openholidaysapi.org, read live at call time. No key.",
+      "hosted_url": "https://openholidays-global-calendars-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openholidays-global-calendars-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Check whether 2026-01-01 is a public holiday in Germany.",
+        "List all 2026 public holidays for Switzerland filtered by canton Zurich.",
+        "Get official school holiday periods in France for summer 2026."
+      ],
+      "tools": [
+        {
+          "name": "list_supported_countries",
+          "title": "List supported countries",
+          "description": "List all supported OpenHolidays countries with ISO codes and languages."
+        },
+        {
+          "name": "get_public_holidays",
+          "title": "Get public holidays",
+          "description": "Retrieve public holidays for a country, date range, and optional subdivision."
+        },
+        {
+          "name": "get_school_holidays",
+          "title": "Get school holidays",
+          "description": "Fetch official school holiday periods by country, date range, and region."
+        },
+        {
+          "name": "list_country_subdivisions",
+          "title": "List country subdivisions",
+          "description": "List valid state, province, or canton codes for regional holiday queries."
+        },
+        {
+          "name": "check_is_public_holiday",
+          "title": "Check is public holiday",
+          "description": "Check whether a single calendar date is a public holiday in a given region."
+        }
+      ]
+    },
+    {
+      "repo": "defillama-tvl-stablecoins-mcp",
+      "topic": "DeFiLlama protocol TVL breakdowns, top protocol rankings, blockchain TVL share, and stablecoin peg monitoring",
+      "name": "DeFiLlama TVL and Stablecoins",
+      "tagline": "Track DeFi protocol TVL, chain market share, and stablecoin peg health from DeFiLlama inside Claude or Cursor.",
+      "knows": [
+        "Protocol TVL breakdowns across chains and top DeFi protocol rankings.",
+        "Blockchain TVL rankings with exact percentage share of total locked value.",
+        "Stablecoin peg monitoring and chain-level circulating supply breakdowns."
+      ],
+      "sources": "Official DeFiLlama APIs on api.llama.fi and stablecoins.llama.fi, read live at call time. No key.",
+      "hosted_url": "https://defillama-tvl-stablecoins-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/defillama-tvl-stablecoins-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Show the top 10 blockchains ranked by DeFiLlama TVL and market share.",
+        "Check live peg stability and circulating supply for the top 10 stablecoins.",
+        "Get protocol TVL breakdown across chains for Aave."
+      ],
+      "tools": [
+        {
+          "name": "get_protocol_tvl",
+          "title": "Get protocol TVL",
+          "description": "Fetch current TVL, per-chain breakdown, market cap, and 7-day trend for a protocol slug."
+        },
+        {
+          "name": "list_top_protocols",
+          "title": "List top protocols",
+          "description": "Rank top DeFi protocols by TVL with optional category or chain filters."
+        },
+        {
+          "name": "get_chain_tvl_rankings",
+          "title": "Get chain TVL rankings",
+          "description": "Rank blockchain networks by TVL and market share across DeFi."
+        },
+        {
+          "name": "list_stablecoins_peg",
+          "title": "List stablecoins peg",
+          "description": "List top stablecoins by circulating supply with live USD price, peg deviation in bps, and 1d/7d changes."
+        },
+        {
+          "name": "get_stablecoin_details",
+          "title": "Get stablecoin details",
+          "description": "Retrieve stablecoin peg mechanism, live price, circulating supply, and chain distribution."
+        }
+      ]
+    },
+    {
+      "repo": "coinpaprika-crypto-markets-mcp",
+      "topic": "CoinPaprika global crypto market stats, live coin tickers, top rankings, asset search, and fundamental coin details",
+      "name": "CoinPaprika Crypto Markets",
+      "tagline": "Query global crypto market capitalization, live coin prices, top rankings, and asset fundamentals inside Claude or Cursor.",
+      "knows": [
+        "Global crypto market cap, 24h volume, BTC dominance, and active asset counts.",
+        "Live coin tickers, top market-cap rankings, and asset search by name or symbol.",
+        "Automatic keyless CoinLore fallback if shared cloud egress hits upstream HTTP 402."
+      ],
+      "sources": "CoinPaprika API v1 on api.coinpaprika.com with keyless CoinLore fallback on api.coinlore.net, read live at call time. No key.",
+      "hosted_url": "https://coinpaprika-crypto-markets-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/coinpaprika-crypto-markets-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get global crypto market cap, 24h volume, and Bitcoin dominance right now.",
+        "Pull the live ticker price and 24h change for btc-bitcoin.",
+        "List the top 10 cryptocurrencies ranked by market capitalization."
+      ],
+      "tools": [
+        {
+          "name": "get_global_crypto_stats",
+          "title": "Get global crypto stats",
+          "description": "Fetch total crypto market cap, 24h volume, BTC dominance, and ATH benchmarks."
+        },
+        {
+          "name": "get_coin_ticker",
+          "title": "Get coin ticker",
+          "description": "Get live USD price, market cap, 24h volume, and 1h/24h/7d returns for a coin ID."
+        },
+        {
+          "name": "list_top_tickers",
+          "title": "List top tickers",
+          "description": "List top cryptocurrencies ranked by market cap with live pricing and supply metrics."
+        },
+        {
+          "name": "search_crypto_assets",
+          "title": "Search crypto assets",
+          "description": "Search CoinPaprika currencies and exchanges by name or symbol to find canonical IDs."
+        },
+        {
+          "name": "get_coin_details",
+          "title": "Get coin details",
+          "description": "Retrieve consensus mechanism, open-source status, whitepaper, tags, team, and official links."
+        }
+      ]
+    },
+    {
+      "repo": "spdx-oss-licenses-compliance-mcp",
+      "topic": "SPDX open-source license details, OSI and FSF Libre approval audits, license exceptions, and permission comparisons",
+      "name": "SPDX Open-Source License Compliance",
+      "tagline": "Audit open-source license compliance, check OSI and FSF approval, and compare SPDX permissions inside Claude or Cursor.",
+      "knows": [
+        "Official SPDX license details, deprecation flags, and catalog search.",
+        "Batch OSI and FSF Libre compliance audits flagging copyleft review requirements.",
+        "SPDX license exception lists and side-by-side permission comparisons."
+      ],
+      "sources": "Official SPDX License List JSON data on raw.githubusercontent.com/spdx/license-list-data, read live at call time. No key.",
+      "hosted_url": "https://spdx-oss-licenses-compliance-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/spdx-oss-licenses-compliance-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Audit MIT, Apache-2.0, and GPL-3.0-only for OSI and FSF Libre compliance.",
+        "Compare commercial use and copyleft obligations between MIT and Apache-2.0.",
+        "Search the SPDX catalog for BSD-3-Clause and list related license exceptions."
+      ],
+      "tools": [
+        {
+          "name": "get_spdx_license_details",
+          "title": "Get SPDX license details",
+          "description": "Fetch official SPDX metadata, OSI/FSF flags, clause signals, and text excerpt."
+        },
+        {
+          "name": "search_spdx_licenses",
+          "title": "Search SPDX licenses",
+          "description": "Search the official SPDX list by ID or name with OSI, FSF, and deprecation filters."
+        },
+        {
+          "name": "check_osi_fsf_approval",
+          "title": "Check OSI FSF approval",
+          "description": "Batch-audit up to 15 SPDX license IDs for OSI approval, FSF Libre status, and compliance flags."
+        },
+        {
+          "name": "list_license_exceptions",
+          "title": "List license exceptions",
+          "description": "List or search official SPDX license exceptions like LLVM-exception."
+        },
+        {
+          "name": "compare_license_permissions",
+          "title": "Compare license permissions",
+          "description": "Compare two SPDX licenses across category, approval flags, and patent or notice clauses."
+        }
+      ]
+    },
+    {
+      "repo": "iana-tld-root-registry-mcp",
+      "topic": "IANA root zone TLD validation, authoritative RDAP lookups, pattern search, registry statistics, and Punycode IDN TLDs",
+      "name": "IANA TLD Root Registry",
+      "tagline": "Validate top-level domains against the IANA root zone, run authoritative TLD RDAP lookups, and inspect IDN Punycode extensions inside Claude or Cursor.",
+      "knows": [
+        "Live IANA root zone validation across 1,430+ active gTLDs, ccTLDs, and IDNs.",
+        "Authoritative RDAP lookups returning nameservers, registry operators, and creation dates.",
+        "Wildcard pattern search, root zone statistics, and Punycode IDN discovery."
+      ],
+      "sources": "Official IANA Root Zone list and RDAP service on data.iana.org and rdap.iana.org, read live at call time. No key.",
+      "hosted_url": "https://iana-tld-root-registry-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/iana-tld-root-registry-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get current IANA root zone TLD statistics across gTLDs, ccTLDs, and IDNs.",
+        "Run an authoritative IANA RDAP lookup for the .com top-level domain.",
+        "Validate whether .ai, .dev, and .internal exist in the official IANA root zone."
+      ],
+      "tools": [
+        {
+          "name": "validate_tld",
+          "title": "Validate TLD",
+          "description": "Check whether a TLD or domain suffix is delegated in the official IANA Root Zone list."
+        },
+        {
+          "name": "lookup_tld_rdap",
+          "title": "Lookup TLD RDAP",
+          "description": "Query rdap.iana.org for authoritative nameservers, registry operator, and registration dates."
+        },
+        {
+          "name": "search_tlds_by_pattern",
+          "title": "Search TLDS by pattern",
+          "description": "Search official IANA TLDs by substring, prefix, or suffix with category filters."
+        },
+        {
+          "name": "get_tld_registry_stats",
+          "title": "Get TLD registry stats",
+          "description": "Return live IANA root list version, total TLD counts, and gTLD/ccTLD/IDN breakdown."
+        },
+        {
+          "name": "check_punycode_idn_tlds",
+          "title": "Check punycode IDN TLDS",
+          "description": "List or search Internationalized Domain Name (IDN) Punycode TLDs in the root."
+        }
+      ]
+    },
+    {
+      "repo": "nyfed-sofr-effr-markets-mcp",
+      "topic": "Federal Reserve Bank of New York SOFR, EFFR, and OBFR reference rates, Treasury repo operations, and SOMA holdings",
+      "name": "NY Fed SOFR and EFFR Markets",
+      "tagline": "Fetch live NY Fed SOFR, EFFR, and OBFR reference rates, Treasury repo operations, and SOMA holdings inside Claude or Cursor.",
+      "knows": [
+        "Daily SOFR, EFFR, and OBFR reference rates with percentiles and dollar volumes.",
+        "Historical SOFR rate series and Federal Reserve Treasury repo or reverse repo operations.",
+        "Weekly SOMA balance sheet holdings totals and week-over-week changes."
+      ],
+      "sources": "Official Federal Reserve Bank of New York Markets API on markets.newyorkfed.org/api, read live at call time. No key.",
+      "hosted_url": "https://nyfed-sofr-effr-markets-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nyfed-sofr-effr-markets-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the latest NY Fed SOFR reference rate and daily transaction volume.",
+        "Pull the newest EFFR and OBFR overnight funding rates from the New York Fed.",
+        "Summarize weekly SOMA balance sheet holdings and week-over-week change."
+      ],
+      "tools": [
+        {
+          "name": "get_latest_sofr_rate",
+          "title": "Get latest SOFR rate",
+          "description": "Fetch the latest SOFR rate, 1st/25th/75th/99th percentiles, and daily volume in billions."
+        },
+        {
+          "name": "get_latest_effr_obfr_rates",
+          "title": "Get latest EFFR OBFR rates",
+          "description": "Fetch the latest EFFR (with FOMC target band), OBFR, volumes, and EFFR-OBFR spread in bps."
+        },
+        {
+          "name": "get_sofr_history",
+          "title": "Get SOFR history",
+          "description": "Retrieve daily SOFR history over 2 to 60 business days with min, max, average, and net bps move."
+        },
+        {
+          "name": "get_treasury_repo_operations",
+          "title": "Get treasury repo operations",
+          "description": "Fetch recent Federal Reserve Treasury repo and reverse repo (RRP) operation results."
+        },
+        {
+          "name": "get_soma_holdings_summary",
+          "title": "Get SOMA holdings summary",
+          "description": "Fetch latest Federal Reserve SOMA holdings breakdown (Bills, Notes/Bonds, TIPS, MBS) and WoW change."
         }
       ]
     }
