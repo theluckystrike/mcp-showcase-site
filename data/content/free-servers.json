@@ -3106,7 +3106,7 @@
         "Yearly citation trend series, top citing works, and major scientific grant funders including NIH, NSF, ERC, and Wellcome Trust."
       ],
       "sources": "Official OpenAlex REST API on api.openalex.org, read live at call time. No key.",
-      "hosted_url": "https://openalex-scientific-research-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/openalex-scientific-research-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/openalex-scientific-research-mcp",
       "npm": null,
       "tools_checked": "2026-12-02",
@@ -3161,7 +3161,7 @@
         "Git commit SHA vulnerability checks for vendored repositories plus automated fixed-version summaries with the highest recommended upgrade target."
       ],
       "sources": "Official Google OSV.dev REST API v1 on api.osv.dev, read live at call time. No key.",
-      "hosted_url": "https://osv-supply-chain-vulnerabilities-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/osv-supply-chain-vulnerabilities-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp",
       "npm": null,
       "tools_checked": "2026-12-02",
@@ -3211,7 +3211,7 @@
         "Corporate ownership trees showing direct and ultimate consolidating parents, direct subsidiaries, and reverse lookups from 12-character ISINs or 8- and 11-character SWIFT BIC codes."
       ],
       "sources": "Official Global Legal Entity Identifier Foundation (GLEIF) API v1 on api.gleif.org, read live at call time. No key.",
-      "hosted_url": "https://gleif-lei-corporate-entities-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/gleif-lei-corporate-entities-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/gleif-lei-corporate-entities-mcp",
       "npm": null,
       "tools_checked": "2026-12-02",
@@ -3261,7 +3261,7 @@
         "Monthly Treasury Statement summaries of federal gross receipts, outlays, and deficits plus Treasury securities auction results with CUSIP, high yield, and bid-to-cover ratios."
       ],
       "sources": "Official U.S. Department of the Treasury Fiscal Data API v1 and v2 on api.fiscaldata.treasury.gov, read live at call time. No key.",
-      "hosted_url": "https://us-treasury-fiscal-data-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/us-treasury-fiscal-data-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/us-treasury-fiscal-data-mcp",
       "npm": null,
       "tools_checked": "2026-12-02",
@@ -3311,7 +3311,7 @@
         "Open Funder Registry lookups by agency name or acronym plus filtered lists of scholarly works funded by a specific Funder Registry ID."
       ],
       "sources": "Official Crossref REST API v1 on api.crossref.org, read live at call time. No key.",
-      "hosted_url": "https://crossref-doi-scholarly-metadata-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/crossref-doi-scholarly-metadata-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/crossref-doi-scholarly-metadata-mcp",
       "npm": null,
       "tools_checked": "2026-12-02",
@@ -3411,7 +3411,7 @@
         "Multi-day FX time series returning daily rates alongside computed min, max, average, and percent change statistics."
       ],
       "sources": "Official European Central Bank reference rates via Frankfurter API v1 on api.frankfurter.dev, read live at call time. No key.",
-      "hosted_url": "https://ecb-fx-rates-frankfurter-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/ecb-fx-rates-frankfurter-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/ecb-fx-rates-frankfurter-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -3461,7 +3461,7 @@
         "NCBI elink citation graphs covering citing articles, reference lists, and computationally similar biomedical papers."
       ],
       "sources": "Official NCBI PubMed E-utilities API on eutils.ncbi.nlm.nih.gov, read live at call time. No key.",
-      "hosted_url": "https://pubmed-biomedical-literature-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/pubmed-biomedical-literature-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/pubmed-biomedical-literature-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -3511,7 +3511,7 @@
         "OpenSSF Scorecard security checks (0 to 10) for source repositories plus GHSA and OSV advisory details with CVSS v3 scores."
       ],
       "sources": "Official Google Open Source Insights API v3 on api.deps.dev, read live at call time. No key.",
-      "hosted_url": "https://depsdev-oss-supply-chain-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/depsdev-oss-supply-chain-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/depsdev-oss-supply-chain-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -3561,7 +3561,7 @@
         "Formal enforcement actions, informal notices, penalty totals, and aggregate state or ZIP compliance summaries for ESG due diligence."
       ],
       "sources": "Official U.S. EPA ECHO API on echodata.epa.gov, read live at call time. No key.",
-      "hosted_url": "https://epa-echo-environmental-compliance-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/epa-echo-environmental-compliance-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/epa-echo-environmental-compliance-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -3611,7 +3611,7 @@
         "Author bibliography search, subject category filtering (such as cs.AI or q-fin), and recent submission tracking."
       ],
       "sources": "Official arXiv Atom query API on export.arxiv.org, read live at call time. No key.",
-      "hosted_url": "https://arxiv-preprints-research-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/arxiv-preprints-research-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/arxiv-preprints-research-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -3661,7 +3661,7 @@
         "Forward citation graphs, bibliography reference extraction, and biomedical funding grant lookups."
       ],
       "sources": "Official EBI Europe PMC REST API on ebi.ac.uk, read live at call time. No key.",
-      "hosted_url": "https://europepmc-life-sciences-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/europepmc-life-sciences-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/europepmc-life-sciences-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -3711,7 +3711,7 @@
         "Synonym lists, CAS registry aliases, molecular formula search, and curated pharmacology descriptions."
       ],
       "sources": "Official NCBI PubChem PUG REST API on pubchem.ncbi.nlm.nih.gov, read live at call time. No key.",
-      "hosted_url": "https://pubchem-chemical-compounds-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/pubchem-chemical-compounds-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/pubchem-chemical-compounds-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -3761,7 +3761,7 @@
         "Gene-level and organism-level filtering plus curated biological function, disease, and subcellular location annotations."
       ],
       "sources": "Official UniProtKB REST API on rest.uniprot.org, read live at call time. No key.",
-      "hosted_url": "https://uniprot-protein-biology-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/uniprot-protein-biology-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/uniprot-protein-biology-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -3811,7 +3811,7 @@
         "Historical FDIC failed bank records, acquiring institutions, branch office locations, and merger or charter history."
       ],
       "sources": "Official FDIC BankFind Suite API on api.fdic.gov, read live at call time. No key.",
-      "hosted_url": "https://fdic-bank-failures-institutions-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/fdic-bank-failures-institutions-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/fdic-bank-failures-institutions-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -3861,7 +3861,7 @@
         "Time-series trend aggregations, single complaint ID lookups, and state-by-product risk screening."
       ],
       "sources": "Official CFPB Consumer Complaint Database API on consumerfinance.gov, read live at call time. No key.",
-      "hosted_url": "https://cfpb-consumer-complaints-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/cfpb-consumer-complaints-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/cfpb-consumer-complaints-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -3911,7 +3911,7 @@
         "Five-indicator country macro snapshots and side-by-side multi-country comparisons."
       ],
       "sources": "Official IMF DataMapper API v1 on imf.org, read live at call time. No key.",
-      "hosted_url": "https://imf-global-macro-datamapper-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/imf-global-macro-datamapper-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/imf-global-macro-datamapper-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -3961,7 +3961,7 @@
         "Flexible custom Eurostat dataset queries for specialized European macroeconomic and industry series."
       ],
       "sources": "Official Eurostat Dissemination Statistics 1.0 API on ec.europa.eu, read live at call time. No key.",
-      "hosted_url": "https://eurostat-eu-macro-statistics-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/eurostat-eu-macro-statistics-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/eurostat-eu-macro-statistics-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4011,7 +4011,7 @@
         "Active Internet-Draft tracking, IETF working group document rosters, and recently published RFC listings."
       ],
       "sources": "Official IETF Datatracker REST API on datatracker.ietf.org, read live at call time. No key.",
-      "hosted_url": "https://ietf-rfc-internet-standards-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/ietf-rfc-internet-standards-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/ietf-rfc-internet-standards-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4061,7 +4061,7 @@
         "Recent daily, weekly, and monthly download volume from pypistats plus declared runtime and optional dependencies."
       ],
       "sources": "Official PyPI JSON API on pypi.org and pypistats.org, read live at call time. No key.",
-      "hosted_url": "https://pypi-package-metadata-releases-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/pypi-package-metadata-releases-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/pypi-package-metadata-releases-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4111,7 +4111,7 @@
         "Registry keyword search plus automated deprecation checks across package versions."
       ],
       "sources": "Official npm Registry API on registry.npmjs.org and api.npmjs.org, read live at call time. No key.",
-      "hosted_url": "https://npm-registry-package-analytics-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/npm-registry-package-analytics-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/npm-registry-package-analytics-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4161,7 +4161,7 @@
         "Direct dependency manifests and reverse dependent counts to gauge community adoption."
       ],
       "sources": "Official crates.io API v1 on crates.io, read live at call time. No key.",
-      "hosted_url": "https://crates-io-rust-ecosystem-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/crates-io-rust-ecosystem-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/crates-io-rust-ecosystem-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4211,7 +4211,7 @@
         "Real-time USGS NWIS river discharge and gauge height readings plus state-level water site discovery."
       ],
       "sources": "Official USGS Earthquake Hazards and NWIS Water Services APIs on usgs.gov, read live at call time. No key.",
-      "hosted_url": "https://usgs-earthquakes-water-hazards-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/usgs-earthquakes-water-hazards-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/usgs-earthquakes-water-hazards-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4261,7 +4261,7 @@
         "Real-time surface weather station observations and nationwide state-by-state alert rollups."
       ],
       "sources": "Official NOAA National Weather Service API on api.weather.gov, read live at call time. No key.",
-      "hosted_url": "https://nws-noaa-weather-alerts-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/nws-noaa-weather-alerts-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/nws-noaa-weather-alerts-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4311,7 +4311,7 @@
         "US and European Air Quality Index (AQI, PM2.5, PM10, ozone) and multi-decade historical climate archives."
       ],
       "sources": "Official Open-Meteo Forecast, Air Quality, and Archive APIs on open-meteo.com, read live at call time. No key.",
-      "hosted_url": "https://open-meteo-climate-solar-energy-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/open-meteo-climate-solar-energy-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/open-meteo-climate-solar-energy-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4361,7 +4361,7 @@
         "Country-level biodiversity occurrence statistics and published ecological dataset discovery for ESG and TNFD reporting."
       ],
       "sources": "Official Global Biodiversity Information Facility API v1 on api.gbif.org, read live at call time. No key.",
-      "hosted_url": "https://gbif-biodiversity-esg-species-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-4.lipmichal.workers.dev/gbif-biodiversity-esg-species-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/gbif-biodiversity-esg-species-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4411,7 +4411,7 @@
         "Recent Pilot Reports (PIREPs) and active US AIRMET/SIGMET hazard advisories for turbulence, icing, and IFR conditions."
       ],
       "sources": "Official NOAA Aviation Weather Center API on aviationweather.gov, read live at call time. No key.",
-      "hosted_url": "https://noaa-aviation-weather-metar-taf-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/noaa-aviation-weather-metar-taf-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/noaa-aviation-weather-metar-taf-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4461,7 +4461,7 @@
         "Current US Congressional District and state legislative district lookups for compliance and territory mapping."
       ],
       "sources": "Official US Census Bureau Geocoder API on geocoding.geo.census.gov, read live at call time. No key.",
-      "hosted_url": "https://us-census-geocoder-fips-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/us-census-geocoder-fips-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/us-census-geocoder-fips-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4511,7 +4511,7 @@
         "DOT manufacturing plant codes for tire, brake hose, glazing, and retread facilities by report year."
       ],
       "sources": "Official NHTSA vPIC Vehicle API on vpic.nhtsa.dot.gov, read live at call time. No key.",
-      "hosted_url": "https://nhtsa-vpic-vin-decoder-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/nhtsa-vpic-vin-decoder-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/nhtsa-vpic-vin-decoder-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4561,7 +4561,7 @@
         "Per-ASN IXP peering LAN connections, port speeds, route-server status, and telecom organization directories."
       ],
       "sources": "Official PeeringDB API on www.peeringdb.com, read live at call time. No key.",
-      "hosted_url": "https://peeringdb-isp-network-asn-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/peeringdb-isp-network-asn-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/peeringdb-isp-network-asn-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4611,7 +4611,7 @@
         "Typed OSM node, way, and relation lookups plus geographic bounding boxes for cities and regions."
       ],
       "sources": "Official OpenStreetMap Nominatim API on nominatim.openstreetmap.org, read live at call time. No key.",
-      "hosted_url": "https://nominatim-osm-geocoding-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/nominatim-osm-geocoding-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/nominatim-osm-geocoding-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4661,7 +4661,7 @@
         "Recent eCFR editorial corrections and regulatory revision dates."
       ],
       "sources": "Official Electronic Code of Federal Regulations API on ecfr.gov, read live at call time. No key.",
-      "hosted_url": "https://ecfr-federal-regulations-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/ecfr-federal-regulations-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/ecfr-federal-regulations-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4711,7 +4711,7 @@
         "LD-203 political contribution reports tied to federal lobbyists and firms."
       ],
       "sources": "Official US Senate Lobbying Disclosure Act API on lda.senate.gov, read live at call time. No key.",
-      "hosted_url": "https://senate-lda-federal-lobbying-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/senate-lda-federal-lobbying-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/senate-lda-federal-lobbying-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4761,7 +4761,7 @@
         "Real-time electricity generation mix across wind, solar, nuclear, gas, biomass, and imports."
       ],
       "sources": "Official National Energy System Operator Carbon Intensity API on api.carbonintensity.org.uk, read live at call time. No key.",
-      "hosted_url": "https://uk-carbon-intensity-grid-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/uk-carbon-intensity-grid-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/uk-carbon-intensity-grid-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4811,7 +4811,7 @@
         "Multi-year 10-K revenue histories and side-by-side balance sheet comparisons."
       ],
       "sources": "Official SEC EDGAR XBRL API on data.sec.gov, read live at call time. No key.",
-      "hosted_url": "https://sec-xbrl-gaap-financials-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/sec-xbrl-gaap-financials-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/sec-xbrl-gaap-financials-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4861,7 +4861,7 @@
         "Domain security posture checks covering DNSSEC signing, transfer locks, and TLD RDAP servers."
       ],
       "sources": "Authoritative IANA RDAP bootstrap and registry APIs on data.iana.org and rdap.org, read live at call time. No key.",
-      "hosted_url": "https://rdap-domain-whois-security-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/rdap-domain-whois-security-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/rdap-domain-whois-security-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4911,7 +4911,7 @@
         "Verified practice addresses, enumeration dates, and active healthcare organization profiles."
       ],
       "sources": "Official CMS NPPES NPI Registry API v2.1 on npiregistry.cms.hhs.gov, read live at call time. No key.",
-      "hosted_url": "https://cms-npi-provider-registry-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/cms-npi-provider-registry-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/cms-npi-provider-registry-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -4961,7 +4961,7 @@
         "Related brand, generic, ingredient, and NIH RxClass therapeutic class lookups."
       ],
       "sources": "Official NIH National Library of Medicine RxNav API on rxnav.nlm.nih.gov, read live at call time. No key.",
-      "hosted_url": "https://nih-rxnorm-drug-terminology-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/nih-rxnorm-drug-terminology-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/nih-rxnorm-drug-terminology-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -5011,7 +5011,7 @@
         "Dual-resolver DNSSEC validation across Google and Cloudflare plus SaaS TXT verification tagging."
       ],
       "sources": "Google Public DNS (dns.google) and Cloudflare DoH (cloudflare-dns.com), read live at call time. No key.",
-      "hosted_url": "https://doh-dns-security-records-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/doh-dns-security-records-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/doh-dns-security-records-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -5061,7 +5061,7 @@
         "Allergen warnings, E-number additives, NOVA processing groups, Nutri-Score, and Eco-Score grades."
       ],
       "sources": "Open Food Facts API v2 on world.openfoodfacts.org, read live at call time. No key.",
-      "hosted_url": "https://open-food-facts-nutrition-barcodes-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/open-food-facts-nutrition-barcodes-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/open-food-facts-nutrition-barcodes-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -5111,7 +5111,7 @@
         "LOINC laboratory observation codes and RxTerms medication strengths and dosage forms."
       ],
       "sources": "Official NIH National Library of Medicine Clinical Tables API on clinicaltables.nlm.nih.gov, read live at call time. No key.",
-      "hosted_url": "https://nih-icd10-hcpcs-loinc-codes-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/nih-icd10-hcpcs-loinc-codes-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/nih-icd10-hcpcs-loinc-codes-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -5161,7 +5161,7 @@
         "Arbitrary Valet economic time-series observations and dataset group discovery."
       ],
       "sources": "Official Bank of Canada Valet API on bankofcanada.ca/valet, read live at call time. No key.",
-      "hosted_url": "https://bank-of-canada-valet-rates-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/bank-of-canada-valet-rates-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/bank-of-canada-valet-rates-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -5211,7 +5211,7 @@
         "Disclosed research grant funding records linked to an ORCID iD."
       ],
       "sources": "Official ORCID Public API v3.0 on pub.orcid.org, read live at call time. No key.",
-      "hosted_url": "https://orcid-researcher-identity-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/orcid-researcher-identity-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/orcid-researcher-identity-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -5261,7 +5261,7 @@
         "Authoritative abuse contact emails and ASN holder summaries from RIPE NCC."
       ],
       "sources": "Official RIPE NCC RIPEstat Data API on stat.ripe.net, read live at call time. No key.",
-      "hosted_url": "https://ripestat-bgp-routing-security-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/ripestat-bgp-routing-security-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/ripestat-bgp-routing-security-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -5311,7 +5311,7 @@
         "Structured Wikidata property claims and multilingual Wikimedia sitelinks."
       ],
       "sources": "Official Wikidata API on www.wikidata.org, read live at call time. No key.",
-      "hosted_url": "https://wikidata-entity-knowledge-graph-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/wikidata-entity-knowledge-graph-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/wikidata-entity-knowledge-graph-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -5361,7 +5361,7 @@
         "Author biographies, Open Library author keys, and work-level bibliographic records."
       ],
       "sources": "Official Open Library API on openlibrary.org, read live at call time. No key.",
-      "hosted_url": "https://openlibrary-books-isbn-catalog-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/openlibrary-books-isbn-catalog-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/openlibrary-books-isbn-catalog-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -5411,7 +5411,7 @@
         "Institutional grant portfolios and principal investigator funding histories."
       ],
       "sources": "Official NIH RePORTER API v2 on api.reporter.nih.gov, read live at call time. No key.",
-      "hosted_url": "https://nih-reporter-biomedical-grants-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/nih-reporter-biomedical-grants-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/nih-reporter-biomedical-grants-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -5461,7 +5461,7 @@
         "Institutional, US state, and NSF program funding queries."
       ],
       "sources": "Official National Science Foundation Awards API on api.nsf.gov, read live at call time. No key.",
-      "hosted_url": "https://nsf-awards-research-grants-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/nsf-awards-research-grants-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/nsf-awards-research-grants-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -5511,7 +5511,7 @@
         "Active NOAA Space Weather Prediction Center operational alerts and warnings."
       ],
       "sources": "Official NOAA Space Weather Prediction Center feeds on services.swpc.noaa.gov, read live at call time. No key.",
-      "hosted_url": "https://noaa-space-weather-solar-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/noaa-space-weather-solar-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/noaa-space-weather-solar-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -5561,7 +5561,7 @@
         "Barometric air pressure and visibility telemetry across US coastal stations."
       ],
       "sources": "Official NOAA CO-OPS Tides and Currents API on api.tidesandcurrents.noaa.gov, read live at call time. No key.",
-      "hosted_url": "https://noaa-tides-currents-maritime-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/noaa-tides-currents-maritime-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/noaa-tides-currents-maritime-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
@@ -5611,7 +5611,7 @@
         "Official UK police force directory and regional identifiers."
       ],
       "sources": "Postcodes.io (api.postcodes.io) and UK Police Data API (data.police.uk), read live at call time. No key.",
-      "hosted_url": "https://uk-postcodes-crime-risk-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-5.lipmichal.workers.dev/uk-postcodes-crime-risk-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/uk-postcodes-crime-risk-mcp",
       "npm": null,
       "tools_checked": "2026-12-03",
