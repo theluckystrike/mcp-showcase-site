@@ -28,6 +28,7 @@ const cases = servers.flatMap((s) => s.cases.slice(0, 1).map((c) => ({ server: s
         <span class="eyebrow">Category</span>
         <h1 class="display mt-5 max-w-4xl !text-[clamp(2.3rem,6vw,4.4rem)]">{cat.name}</h1>
         <p class="lead mt-5 max-w-2xl">{cat.blurb} {servers.length} servers.</p>
+        <p class="mt-4 text-[.95rem]"><span class="muted">Shipping an MCP server in {cat.short}? </span><a href="/developers/submit/#tiers" class="link font-semibold">Claim the Featured slot ($49/mo)</a> <span class="text-faint">·</span> <a href="/developers/submit/" class="link">Standard listing ($15 once)</a></p>
       </div>
     </section>
     <section class="wrap pb-12">

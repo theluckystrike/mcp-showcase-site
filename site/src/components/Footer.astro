@@ -10,7 +10,7 @@ const audiences = pagesOfType('audience');
 const foot = upsell('all', 'footer', { copy: `All paid servers, one key, $${brand.pricing.bundleUsd} once.`, cta_url: buyUrl(bundleUrl(), 'footer', 'bundle') });
 const year = new Date().getFullYear();
 // No tip links on pages that sell paid services (QA2, 2026-11-02).
-const noTips = ['/services/', '/terms/'].includes(Astro.url.pathname);
+const noTips = ['/services/', '/terms/', '/developers/submit/'].includes(Astro.url.pathname);
 ---
 <footer class="site-foot perf-top relative mt-24">
   <div class="wrap grid gap-10 pb-12 pt-16 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr_1fr]">
@@ -40,6 +40,7 @@ const noTips = ['/services/', '/terms/'].includes(Astro.url.pathname);
         <li><a href="/readiness/">Readiness Index</a></li>
         <li><a href="/state-of-mcp-2026-11/">State of MCP study</a></li>
         <li><a href="/badge/">README badge for publishers</a></li>
+        <li><a href="/developers/submit/">Submit MCP server ($15)</a></li>
         <li><a href="/services/">Services</a></li>
       </ul>
     </div>

@@ -14,6 +14,7 @@ export const CONTENT_REVIEWED = '2026-10-30';
 
 /** Pages reviewed after CONTENT_REVIEWED: path -> date of their last real content change (WebPage dateModified + sitemap lastmod). */
 export const PAGE_MODIFIED: Record<string, string> = {
+  '/developers/submit/': '2026-12-04',
   '/services/': '2026-12-02',
   '/services/sample-audit/': '2026-11-27',
   '/free-servers/': '2026-12-03',
