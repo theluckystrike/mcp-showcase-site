@@ -4649,6 +4649,1256 @@
           "description": "Retrieve south, north, west, and east bounding box coordinates and center points for any global city, state, country, or landmark."
         }
       ]
+    },
+    {
+      "repo": "ecfr-federal-regulations-mcp",
+      "topic": "US Code of Federal Regulations full-text search, CFR title structure, agency chapters, and recent eCFR corrections",
+      "name": "eCFR Federal Regulations",
+      "tagline": "Search the US Code of Federal Regulations, inspect title hierarchies, and track agency rule corrections for compliance teams inside Claude or Cursor.",
+      "knows": [
+        "Full-text search across all 50 titles of the Electronic Code of Federal Regulations with section citations.",
+        "Title structure trees, part breakdowns, and agency-to-CFR chapter mappings.",
+        "Recent eCFR editorial corrections and regulatory revision dates."
+      ],
+      "sources": "Official Electronic Code of Federal Regulations API on ecfr.gov, read live at call time. No key.",
+      "hosted_url": "https://ecfr-federal-regulations-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ecfr-federal-regulations-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Search the eCFR for cybersecurity rules and cite the top CFR sections.",
+        "List the current structure of CFR Title 21 for food and drugs.",
+        "Show recent eCFR corrections published for federal banking agencies."
+      ],
+      "tools": [
+        {
+          "name": "search_cfr",
+          "title": "Search U.S. Code of Federal Regulations (eCFR)",
+          "description": "Full-text search across the U.S. Electronic Code of Federal Regulations with optional CFR title (1 to 50) and agency slug filters."
+        },
+        {
+          "name": "list_cfr_titles",
+          "title": "List all U.S. CFR titles",
+          "description": "List all 50 Titles of the U.S. Code of Federal Regulations with latest amended date, issue date, and up-to-date status."
+        },
+        {
+          "name": "get_title_structure",
+          "title": "Get CFR title table of contents",
+          "description": "Retrieve the hierarchical chapter, subchapter, and part structure for a specific CFR Title (1 to 50) as of a date."
+        },
+        {
+          "name": "get_recent_corrections",
+          "title": "Get recent eCFR corrections",
+          "description": "Retrieve recent regulatory and editorial corrections published to the Electronic Code of Federal Regulations."
+        },
+        {
+          "name": "get_agency_cfr_chapters",
+          "title": "Get federal agency CFR chapters",
+          "description": "Look up U.S. federal agencies, their slugs, and the exact CFR Titles and Chapters they regulate."
+        }
+      ]
+    },
+    {
+      "repo": "senate-lda-federal-lobbying-mcp",
+      "topic": "US Senate Lobbying Disclosure Act filings, registered lobbyists, corporate clients, and political contributions",
+      "name": "Senate LDA Federal Lobbying",
+      "tagline": "Query US Senate Lobbying Disclosure Act filings, registrant rosters, client spend, and contribution reports for policy teams inside Claude or Cursor.",
+      "knows": [
+        "Quarterly LD-1 and LD-2 federal lobbying disclosure filings by issue, registrant, or client.",
+        "Registered lobbying firms, active clients, and historical filing details.",
+        "LD-203 political contribution reports tied to federal lobbyists and firms."
+      ],
+      "sources": "Official US Senate Lobbying Disclosure Act API on lda.senate.gov, read live at call time. No key.",
+      "hosted_url": "https://senate-lda-federal-lobbying-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/senate-lda-federal-lobbying-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Search Senate LDA lobbying filings related to artificial intelligence policy.",
+        "Look up registered federal lobbying clients for healthcare technology firms.",
+        "Find recent Senate LDA contribution disclosures and filing details."
+      ],
+      "tools": [
+        {
+          "name": "search_lobbying_filings",
+          "title": "Search Senate LDA lobbying filings",
+          "description": "Search U.S. Senate Lobbying Disclosure Act (LDA) filings by filing year, period, registrant name, client name, or specific lobbying issue text."
+        },
+        {
+          "name": "search_registrants",
+          "title": "Search Senate LDA registrants",
+          "description": "Search registered U.S. federal lobbying firms and organizations by name or two-letter state code."
+        },
+        {
+          "name": "search_clients",
+          "title": "Search Senate LDA clients",
+          "description": "Search organizations that retain federal lobbyists by client name or two-letter state code."
+        },
+        {
+          "name": "search_contributions",
+          "title": "Search Senate LD-203 political contributions",
+          "description": "Search semi-annual LD-203 political contribution reports disclosed by lobbyists and registrants."
+        },
+        {
+          "name": "get_filing_details",
+          "title": "Get Senate LDA filing details",
+          "description": "Retrieve detailed lobbying activities, issue descriptions, lobbied government entities, and named lobbyists for a specific LDA filing UUID."
+        }
+      ]
+    },
+    {
+      "repo": "uk-carbon-intensity-grid-mcp",
+      "topic": "Great Britain electricity carbon intensity, 48-hour forecasts, regional grids, postcode lookup, and generation fuel mix",
+      "name": "UK Carbon Intensity Grid",
+      "tagline": "Check live Great Britain grid carbon intensity, 48-hour emissions forecasts, and fuel generation mix by postcode for ESG and FinOps teams inside Claude or Cursor.",
+      "knows": [
+        "Live national and 48-hour forecast carbon intensity in gCO2 per kWh across Great Britain.",
+        "Regional grid breakdowns and UK outward postcode carbon intensity lookups.",
+        "Real-time electricity generation mix across wind, solar, nuclear, gas, biomass, and imports."
+      ],
+      "sources": "Official National Energy System Operator Carbon Intensity API on api.carbonintensity.org.uk, read live at call time. No key.",
+      "hosted_url": "https://uk-carbon-intensity-grid-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/uk-carbon-intensity-grid-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "What is the current UK grid carbon intensity and generation fuel mix?",
+        "Pull the 48-hour carbon intensity forecast for Great Britain to schedule compute jobs.",
+        "Check live electricity carbon intensity for UK postcode SW1A."
+      ],
+      "tools": [
+        {
+          "name": "get_current_intensity",
+          "title": "Get current UK grid carbon intensity",
+          "description": "Retrieve the current half-hour Great Britain national electricity grid carbon intensity (forecast, actual gCO2/kWh, and intensity index)."
+        },
+        {
+          "name": "get_intensity_forecast_48h",
+          "title": "Get 48-hour UK carbon intensity forecast",
+          "description": "Retrieve 48-hour forward half-hourly carbon intensity forecasts for Great Britain, including the cleanest window for carbon-aware scheduling."
+        },
+        {
+          "name": "get_regional_intensity",
+          "title": "Get regional UK grid carbon intensity",
+          "description": "Retrieve live carbon intensity and fuel generation mix across Great Britain DNO regions, sorted from cleanest to highest."
+        },
+        {
+          "name": "get_generation_mix",
+          "title": "Get UK electricity generation mix",
+          "description": "Retrieve the current Great Britain electricity generation fuel mix percentages (wind, gas, nuclear, solar, biomass, hydro, imports, coal) and low-carbon share."
+        },
+        {
+          "name": "get_intensity_by_postcode",
+          "title": "Get UK carbon intensity by postcode",
+          "description": "Look up regional grid carbon intensity and fuel generation mix for a UK outward postcode (e.g. \"SW1A\", \"EC2N\", \"M1\", \"EH1\")."
+        }
+      ]
+    },
+    {
+      "repo": "sec-xbrl-gaap-financials-mcp",
+      "topic": "SEC EDGAR XBRL company facts, US GAAP concepts, cross-company frames, revenue history, and balance sheet comparisons",
+      "name": "SEC XBRL GAAP Financials",
+      "tagline": "Pull structured SEC EDGAR XBRL company facts, multi-year US GAAP revenue history, and balance sheet metrics by CIK for finance teams inside Claude or Cursor.",
+      "knows": [
+        "Full SEC EDGAR XBRL company facts and single US GAAP concept time series by CIK.",
+        "Cross-company XBRL frames comparing reported figures across all public filers for a period.",
+        "Multi-year 10-K revenue histories and side-by-side balance sheet comparisons."
+      ],
+      "sources": "Official SEC EDGAR XBRL API on data.sec.gov, read live at call time. No key.",
+      "hosted_url": "https://sec-xbrl-gaap-financials-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/sec-xbrl-gaap-financials-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Pull the 10-K revenue history for Apple using SEC CIK 320193.",
+        "Compare balance sheet assets and liabilities for Microsoft and Alphabet by CIK.",
+        "Query the SEC XBRL frame for US GAAP AccountsPayableCurrent in CY2025Q4."
+      ],
+      "tools": [
+        {
+          "name": "get_company_facts",
+          "title": "Get SEC XBRL company facts",
+          "description": "Retrieve an index of XBRL financial concepts and latest reported values for a public company by SEC CIK (e.g. \"320193\" for Apple, \"789019\" for Microsoft)."
+        },
+        {
+          "name": "get_company_concept",
+          "title": "Get SEC XBRL concept time series",
+          "description": "Retrieve the full historical filing series for a single XBRL concept tag (such as Assets, Revenues, or NetIncomeLoss) for a given CIK."
+        },
+        {
+          "name": "get_xbrl_frame",
+          "title": "Get cross-company SEC XBRL frame",
+          "description": "Retrieve a cross-company SEC XBRL frame aggregating one concept across all filers for a period (e.g. \"CY2024Q4I\" for instant balance-sheet metrics, \"CY2024\" for annual flow metrics)."
+        },
+        {
+          "name": "get_revenue_history",
+          "title": "Get company US-GAAP revenue history",
+          "description": "Extract clean 10-K or 10-Q revenue history with year-over-year percentage change across standard US-GAAP revenue tags for a CIK."
+        },
+        {
+          "name": "compare_balance_sheet_metrics",
+          "title": "Compare US-GAAP balance sheet metrics",
+          "description": "Compare latest versus prior-period assets, liabilities, stockholders equity, cash, current assets/liabilities, long-term debt, current ratio, and liabilities-to-equity for a CIK."
+        }
+      ]
+    },
+    {
+      "repo": "rdap-domain-whois-security-mcp",
+      "topic": "Authoritative RDAP domain, IP, and ASN ownership lookups, DNSSEC posture checks, and IANA TLD registry discovery",
+      "name": "RDAP Domain WHOIS Security",
+      "tagline": "Run authoritative RDAP lookups for domains, IP blocks, and ASNs, and inspect registrar locks and DNSSEC posture inside Claude or Cursor.",
+      "knows": [
+        "Authoritative RDAP domain registration, registrar IANA ID, expiry dates, and EPP status locks.",
+        "IPv4, IPv6, and Autonomous System Number ownership lookups via IANA bootstrap registries.",
+        "Domain security posture checks covering DNSSEC signing, transfer locks, and TLD RDAP servers."
+      ],
+      "sources": "Authoritative IANA RDAP bootstrap and registry APIs on data.iana.org and rdap.org, read live at call time. No key.",
+      "hosted_url": "https://rdap-domain-whois-security-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/rdap-domain-whois-security-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Look up RDAP registration and DNSSEC status for example.com.",
+        "Check the RDAP ownership and CIDR range for IP address 1.1.1.1.",
+        "Audit the domain security posture and registrar lock flags for cloudflare.com."
+      ],
+      "tools": [
+        {
+          "name": "lookup_domain_rdap",
+          "title": "Lookup domain RDAP registration",
+          "description": "Retrieve structured RDAP WHOIS metadata for a domain name including registrar, IANA ID, creation/expiration dates, EPP status codes, nameservers, DNSSEC status, and abuse contacts."
+        },
+        {
+          "name": "lookup_ip_rdap",
+          "title": "Lookup IP address RDAP allocation",
+          "description": "Retrieve live RIR RDAP network ownership, CIDR blocks, country, organization, and abuse contacts for any IPv4 or IPv6 address."
+        },
+        {
+          "name": "lookup_asn_rdap",
+          "title": "Lookup ASN RDAP ownership",
+          "description": "Retrieve live RDAP Autonomous System Number (ASN) ownership, organization, country, events, and abuse contact."
+        },
+        {
+          "name": "check_domain_security_posture",
+          "title": "Check domain RDAP security posture",
+          "description": "Analyze a domain registration for transfer/delete/update locks, registry-level locks, DNSSEC signing, nameserver redundancy, and upcoming expiration risks."
+        },
+        {
+          "name": "get_tld_rdap_server",
+          "title": "Get authoritative TLD RDAP server",
+          "description": "Query the official IANA RDAP DNS bootstrap registry to find the authoritative RDAP server URLs for any top-level domain."
+        }
+      ]
+    },
+    {
+      "repo": "cms-npi-provider-registry-mcp",
+      "topic": "US CMS NPPES National Provider Identifier lookups, clinician name and specialty search, healthcare organizations, and ZIP directories",
+      "name": "CMS NPI Provider Registry",
+      "tagline": "Verify US clinician and hospital NPI numbers, search providers by specialty or ZIP code, and audit NPPES credentialing records inside Claude or Cursor.",
+      "knows": [
+        "10-digit National Provider Identifier lookups for individual (NPI-1) and organizational (NPI-2) records.",
+        "Provider searches filtered by name, taxonomy specialty, state, and ZIP code.",
+        "Verified practice addresses, enumeration dates, and active healthcare organization profiles."
+      ],
+      "sources": "Official CMS NPPES NPI Registry API v2.1 on npiregistry.cms.hhs.gov, read live at call time. No key.",
+      "hosted_url": "https://cms-npi-provider-registry-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/cms-npi-provider-registry-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Look up NPI number 1003000126 and show the provider taxonomy and address.",
+        "Search healthcare organizations matching Mayo Clinic in Minnesota.",
+        "Find active cardiology providers in ZIP code 10016."
+      ],
+      "tools": [
+        {
+          "name": "lookup_npi_number",
+          "title": "Look up CMS NPI number",
+          "description": "Look up an exact 10-digit US National Provider Identifier (NPI) in the live CMS NPPES registry for credentialing, billing verification, and taxonomy lookup."
+        },
+        {
+          "name": "search_providers_by_name",
+          "title": "Search individual healthcare providers by name",
+          "description": "Search CMS NPPES individual providers (NPI-1) by first name and/or last name, with optional state, city, and ZIP code filters."
+        },
+        {
+          "name": "search_providers_by_specialty",
+          "title": "Search healthcare providers by specialty",
+          "description": "Search CMS NPPES providers by clinical specialty or taxonomy description (e.g. \"Cardiology\", \"Internal Medicine\", \"Dentist\")."
+        },
+        {
+          "name": "search_organizations",
+          "title": "Search healthcare organizations (NPI-2)",
+          "description": "Search CMS NPPES healthcare organizations (hospitals, clinics, pharmacies, labs, billing groups) by organization name."
+        },
+        {
+          "name": "search_providers_by_zip",
+          "title": "Search healthcare providers by ZIP code",
+          "description": "List CMS NPPES individual providers and organizations located in a US ZIP code or ZIP prefix, optionally filtered by specialty."
+        }
+      ]
+    },
+    {
+      "repo": "nih-rxnorm-drug-terminology-mcp",
+      "topic": "NIH NLM RxNorm RxCUI resolution, drug properties, FDA NDC codes, related brand and generic concepts, and RxClass categories",
+      "name": "NIH RxNorm Drug Terminology",
+      "tagline": "Resolve RxCUI drug identifiers, pull FDA NDC package codes, and map brand-to-generic RxNorm relationships for health tech teams inside Claude or Cursor.",
+      "knows": [
+        "Medication name to RxCUI normalization and structured RxNorm drug properties.",
+        "Active FDA National Drug Code (NDC) lists mapped to clinical RxCUIs.",
+        "Related brand, generic, ingredient, and NIH RxClass therapeutic class lookups."
+      ],
+      "sources": "Official NIH National Library of Medicine RxNav API on rxnav.nlm.nih.gov, read live at call time. No key.",
+      "hosted_url": "https://nih-rxnorm-drug-terminology-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nih-rxnorm-drug-terminology-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Resolve the RxCUI for atorvastatin and return its core drug properties.",
+        "List FDA NDC codes mapped to RxCUI 617314.",
+        "Search NIH RxClass therapeutic categories for metformin."
+      ],
+      "tools": [
+        {
+          "name": "lookup_rxcui_by_name",
+          "title": "Look up RxNorm RxCUI by drug name",
+          "description": "Resolve a generic or brand drug name (e.g. \"atorvastatin\", \"Lipitor\", \"metformin 500 mg\") to official NIH RxNorm RxCUI identifiers."
+        },
+        {
+          "name": "get_drug_properties",
+          "title": "Get RxNorm drug properties",
+          "description": "Fetch canonical RxNorm metadata (preferred name, synonym, term type TTY, language, suppress flag, and UMLS CUI) for a numeric RxCUI."
+        },
+        {
+          "name": "get_ndc_codes",
+          "title": "Get FDA NDC codes for an RxCUI",
+          "description": "Retrieve active (or historical) FDA National Drug Codes (NDCs) mapped to a clinical drug RxCUI (such as SCD or SBD, e.g. \"617314\")."
+        },
+        {
+          "name": "get_related_drugs",
+          "title": "Get related RxNorm drugs and brand equivalents",
+          "description": "Retrieve related RxNorm concepts (brand names BN, ingredients IN, clinical drugs SCD, branded drugs SBD, dose forms DF) for an RxCUI."
+        },
+        {
+          "name": "search_drug_classes",
+          "title": "Search therapeutic drug classes via NIH RxClass",
+          "description": "Look up therapeutic, pharmacological, and anatomical drug classes (ATC, EPC, MOA, PE, MEDRT) for a medication name."
+        }
+      ]
+    },
+    {
+      "repo": "doh-dns-security-records-mcp",
+      "topic": "DNS-over-HTTPS record resolution, SPF and DMARC email auth checks, dual-resolver DNSSEC validation, MX servers, and TXT verification",
+      "name": "DoH DNS Security Records",
+      "tagline": "Resolve DNS records over HTTPS, audit SPF and DMARC email authentication, and validate DNSSEC across Google and Cloudflare resolvers inside Claude or Cursor.",
+      "knows": [
+        "Standard A, AAAA, CNAME, NS, SOA, MX, and TXT resolution via DNS-over-HTTPS.",
+        "SPF and DMARC email security posture checks with policy enforcement grading.",
+        "Dual-resolver DNSSEC validation across Google and Cloudflare plus SaaS TXT verification tagging."
+      ],
+      "sources": "Google Public DNS (dns.google) and Cloudflare DoH (cloudflare-dns.com), read live at call time. No key.",
+      "hosted_url": "https://doh-dns-security-records-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/doh-dns-security-records-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Audit the SPF and DMARC email authentication posture for cloudflare.com.",
+        "Validate DNSSEC status for stripe.com across both Google and Cloudflare resolvers.",
+        "Inspect MX mail servers and SaaS TXT verification records for github.com."
+      ],
+      "tools": [
+        {
+          "name": "resolve_dns_record",
+          "title": "Resolve DNS record over HTTPS (DoH)",
+          "description": "Query Google Public DNS or Cloudflare DoH for any standard DNS record type (A, AAAA, CNAME, MX, TXT, NS, SOA, CAA, SRV, DS, DNSKEY, HTTPS)."
+        },
+        {
+          "name": "check_spf_dmarc_email_auth",
+          "title": "Check SPF, DMARC, and DKIM email authentication",
+          "description": "Audit a domain for SPF (v=spf1), DMARC (_dmarc TXT policy, pct, rua), and optional DKIM selector records to evaluate spoofing protection."
+        },
+        {
+          "name": "check_dnssec_status",
+          "title": "Check dual-resolver DNSSEC status",
+          "description": "Compare DNSSEC Authenticated Data (AD) validation across both Google Public DNS and Cloudflare DoH alongside DS and DNSKEY counts."
+        },
+        {
+          "name": "lookup_mx_mail_servers",
+          "title": "Look up MX mail servers and email providers",
+          "description": "Retrieve priority-sorted MX records for a domain and identify common email providers (Google Workspace, Microsoft 365, Cloudflare, Proofpoint, Mimecast)."
+        },
+        {
+          "name": "lookup_txt_verification_records",
+          "title": "Inspect TXT records and SaaS domain verifications",
+          "description": "Fetch all TXT records for a domain and classify SaaS ownership verification strings (Google, Microsoft, Apple, Atlassian, Stripe, OpenAI, Zoom, SPF)."
+        }
+      ]
+    },
+    {
+      "repo": "open-food-facts-nutrition-barcodes-mcp",
+      "topic": "Global food product barcode lookups, nutrition facts panels, allergen and additive flags, Nutri-Score, and Eco-Score ratings",
+      "name": "Open Food Facts Barcodes",
+      "tagline": "Look up food barcodes, pull per-100g nutrition facts, and flag allergens, additives, and Nutri-Score grades for CPG and grocery workflows inside Claude or Cursor.",
+      "knows": [
+        "EAN and UPC barcode product lookups across global packaged food catalogs.",
+        "Structured nutrition facts per 100g including calories, sugar, sodium, fiber, and protein.",
+        "Allergen warnings, E-number additives, NOVA processing groups, Nutri-Score, and Eco-Score grades."
+      ],
+      "sources": "Open Food Facts API v2 on world.openfoodfacts.org, read live at call time. No key.",
+      "hosted_url": "https://open-food-facts-nutrition-barcodes-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/open-food-facts-nutrition-barcodes-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Look up barcode 3017620422003 and show its nutrition facts and Nutri-Score.",
+        "Check allergens and food additives for barcode 3017620422003.",
+        "Search Open Food Facts for oat milk products with high Eco-Score ratings."
+      ],
+      "tools": [
+        {
+          "name": "get_product_by_barcode",
+          "title": "Look up food product by barcode",
+          "description": "Look up an Open Food Facts packaged food product by EAN-13, UPC-A, or EAN-8 barcode, returning product name, brands, categories, ingredients, and grades."
+        },
+        {
+          "name": "search_products",
+          "title": "Search Open Food Facts catalog",
+          "description": "Search packaged food and beverage products using Open Food Facts v2 facets (brand, category, country, Nutri-Score grade, or NOVA processing group)."
+        },
+        {
+          "name": "get_nutrition_facts",
+          "title": "Get product nutrition facts by barcode",
+          "description": "Retrieve per-100g and per-serving nutrition facts (kcal, fat, saturated fat, carbohydrates, sugars, fiber, protein, salt, sodium) for a product barcode."
+        },
+        {
+          "name": "check_allergens_and_additives",
+          "title": "Check food allergens, traces, and additives",
+          "description": "Screen a packaged food barcode for declared allergens, cross-contamination traces, E-number food additives, and vegan/vegetarian/palm-oil dietary tags."
+        },
+        {
+          "name": "get_ecoscore_nutriscore",
+          "title": "Get Nutri-Score, Eco-Score, and NOVA ratings",
+          "description": "Fetch Nutri-Score grade and numeric score, Eco-Score environmental rating, NOVA processing group, and packaging information for a barcode."
+        }
+      ]
+    },
+    {
+      "repo": "nih-icd10-hcpcs-loinc-codes-mcp",
+      "topic": "NIH Clinical Tables search for ICD-10-CM diagnosis codes, HCPCS Level II procedures, LOINC lab codes, RxTerms drugs, and conditions",
+      "name": "NIH ICD-10 HCPCS LOINC Codes",
+      "tagline": "Search official ICD-10-CM diagnosis codes, HCPCS billing procedures, and LOINC lab codes from NIH Clinical Tables inside Claude or Cursor.",
+      "knows": [
+        "Official ICD-10-CM diagnosis codes and clinical condition mappings from NIH NLM.",
+        "HCPCS Level II medical procedure, DME, and supply billing codes.",
+        "LOINC laboratory observation codes and RxTerms medication strengths and dosage forms."
+      ],
+      "sources": "Official NIH National Library of Medicine Clinical Tables API on clinicaltables.nlm.nih.gov, read live at call time. No key.",
+      "hosted_url": "https://nih-icd10-hcpcs-loinc-codes-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nih-icd10-hcpcs-loinc-codes-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Search ICD-10-CM diagnosis codes for type 2 diabetes.",
+        "Find HCPCS Level II billing codes for wheelchairs.",
+        "Look up LOINC laboratory codes for hemoglobin A1c."
+      ],
+      "tools": [
+        {
+          "name": "search_icd10_diagnoses",
+          "title": "Search ICD-10-CM diagnosis codes",
+          "description": "Search official NIH Clinical Tables ICD-10-CM diagnosis codes and descriptions by condition keyword or code prefix."
+        },
+        {
+          "name": "search_hcpcs_procedures",
+          "title": "Search HCPCS Level II procedure and billing codes",
+          "description": "Search official HCPCS Level II procedure, durable medical equipment, and medical supply billing codes."
+        },
+        {
+          "name": "search_loinc_lab_codes",
+          "title": "Search LOINC laboratory and observation codes",
+          "description": "Search LOINC lab test and clinical measurement codes with component, property, specimen system, method, and class metadata."
+        },
+        {
+          "name": "search_rxterms_drugs",
+          "title": "Search NIH RxTerms drugs, strengths, and forms",
+          "description": "Search NIH RxTerms medication names to retrieve structured dosage strengths, administration forms, and mapped RxCUIs."
+        },
+        {
+          "name": "search_medical_conditions",
+          "title": "Search NIH medical conditions with ICD-10 mappings",
+          "description": "Search NIH Medical Conditions for primary clinical names, consumer names, synonyms, and mapped ICD-10-CM diagnosis codes."
+        }
+      ]
+    },
+    {
+      "repo": "bank-of-canada-valet-rates-mcp",
+      "topic": "Bank of Canada daily CAD FX rates, Valet economic time series, benchmark bond yields, overnight policy rates, and dataset groups",
+      "name": "Bank of Canada Valet Rates",
+      "tagline": "Pull Bank of Canada daily CAD exchange rates, benchmark government bond yields, and overnight policy rates for treasury teams inside Claude or Cursor.",
+      "knows": [
+        "Daily Bank of Canada CAD foreign exchange rates including FXUSDCAD and major pairs.",
+        "Canadian benchmark government bond yields and overnight policy interest rate series V39079.",
+        "Arbitrary Valet economic time-series observations and dataset group discovery."
+      ],
+      "sources": "Official Bank of Canada Valet API on bankofcanada.ca/valet, read live at call time. No key.",
+      "hosted_url": "https://bank-of-canada-valet-rates-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/bank-of-canada-valet-rates-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the latest Bank of Canada USD to CAD daily exchange rate.",
+        "Show the current Bank of Canada overnight policy interest rate from series V39079.",
+        "Pull recent Canadian 2-year and 10-year benchmark bond yields."
+      ],
+      "tools": [
+        {
+          "name": "get_fx_rates_cad",
+          "title": "Get Bank of Canada CAD FX rates",
+          "description": "Fetch daily average foreign exchange rates against the Canadian dollar (CAD) from Bank of Canada Valet for one or more ISO currency codes (e.g. \"USD,EUR,GBP\") or Valet FX series codes (e.g. \"FXUSDCAD\")."
+        },
+        {
+          "name": "get_series_observations",
+          "title": "Get Bank of Canada Valet series observations",
+          "description": "Fetch time-series observations and series metadata for any Bank of Canada Valet series code (such as FXUSDCAD, V39079, BD.CDN.10YR.DQ.YLD, or CPI_TRIM)."
+        },
+        {
+          "name": "get_bond_yields",
+          "title": "Get Canadian benchmark government bond yields",
+          "description": "Retrieve daily Canadian benchmark government bond yields across 2-year, 3-year, 5-year, 7-year, 10-year, and long-term maturities from Bank of Canada Valet."
+        },
+        {
+          "name": "get_policy_interest_rate",
+          "title": "Get Bank of Canada policy interest rate",
+          "description": "Fetch the official Bank of Canada target for the overnight interest rate (series V39079) with recent business-day history or a custom date range."
+        },
+        {
+          "name": "list_valet_groups",
+          "title": "List Bank of Canada Valet series groups",
+          "description": "List and filter official Bank of Canada Valet dataset groups (FX, bond yields, CPI, money supply, chartered bank statistics) by keyword."
+        }
+      ]
+    },
+    {
+      "repo": "orcid-researcher-identity-mcp",
+      "topic": "ORCID researcher registry search, public scholar profiles, scholarly works and DOIs, institutional employments, and grant funding",
+      "name": "ORCID Researcher Identity",
+      "tagline": "Search verified ORCID researcher profiles, pull publication DOIs, and audit institutional affiliations and grant funding inside Claude or Cursor.",
+      "knows": [
+        "ORCID public registry search by researcher name, affiliation, or identifier.",
+        "Verified scholar profiles, publication lists with DOIs, and employment histories.",
+        "Disclosed research grant funding records linked to an ORCID iD."
+      ],
+      "sources": "Official ORCID Public API v3.0 on pub.orcid.org, read live at call time. No key.",
+      "hosted_url": "https://orcid-researcher-identity-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/orcid-researcher-identity-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Look up ORCID profile 0000-0002-1825-0097 and summarize its works.",
+        "Search ORCID for researcher Geoffrey Hinton and return matching IDs.",
+        "List institutional employments and grant funding for ORCID 0000-0002-1825-0097."
+      ],
+      "tools": [
+        {
+          "name": "search_researchers",
+          "title": "Search ORCID public researchers",
+          "description": "Search the ORCID v3.0 public registry by Lucene query, family name, given name, or institutional affiliation to discover verified researcher ORCID iDs."
+        },
+        {
+          "name": "get_researcher_profile",
+          "title": "Get ORCID researcher profile",
+          "description": "Retrieve a researcher public profile from ORCID v3.0 including display name, biography, research keywords, public URLs, countries, and external identifiers."
+        },
+        {
+          "name": "get_researcher_works",
+          "title": "Get ORCID researcher scholarly works",
+          "description": "Fetch public scholarly works and publications (titles, journals, DOIs, work types, and publication dates) for a given ORCID iD."
+        },
+        {
+          "name": "get_researcher_employments",
+          "title": "Get ORCID researcher employments",
+          "description": "Retrieve public employment history (institutions, departments, role titles, countries, start and end dates) for a given ORCID iD."
+        },
+        {
+          "name": "get_researcher_funding",
+          "title": "Get ORCID researcher funding records",
+          "description": "Retrieve public research funding and grant records (titles, funding agencies, grant types, external grant numbers, and dates) for a given ORCID iD."
+        }
+      ]
+    },
+    {
+      "repo": "ripestat-bgp-routing-security-mcp",
+      "topic": "RIPEstat BGP network info, announced IPv4 and IPv6 prefixes, RPKI ROA validation, abuse contacts, and ASN holder overviews",
+      "name": "RIPEstat BGP Routing Security",
+      "tagline": "Inspect BGP prefix announcements, validate RPKI ROAs, and look up authoritative network abuse contacts via RIPEstat inside Claude or Cursor.",
+      "knows": [
+        "BGP network info and complete announced IPv4 and IPv6 prefix tables for any ASN.",
+        "Live RPKI Route Origin Authorization (ROA) validation for ASN and prefix pairs.",
+        "Authoritative abuse contact emails and ASN holder summaries from RIPE NCC."
+      ],
+      "sources": "Official RIPE NCC RIPEstat Data API on stat.ripe.net, read live at call time. No key.",
+      "hosted_url": "https://ripestat-bgp-routing-security-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ripestat-bgp-routing-security-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Check RPKI ROA validation for AS13335 and prefix 1.1.1.0/24.",
+        "Get the RIPEstat ASN holder overview and announced prefixes for AS13335.",
+        "Find the authoritative abuse contact email for IP address 8.8.8.8."
+      ],
+      "tools": [
+        {
+          "name": "get_network_info",
+          "title": "Get BGP network info for IP or prefix",
+          "description": "Look up the containing BGP prefix and announcing Autonomous System Number(s) for an IPv4/IPv6 address or CIDR prefix via RIPEstat."
+        },
+        {
+          "name": "get_announced_prefixes",
+          "title": "Get BGP prefixes announced by an ASN",
+          "description": "List IPv4 and IPv6 BGP prefixes currently announced by a given Autonomous System Number (ASN) as seen by RIPE RIS."
+        },
+        {
+          "name": "check_rpki_validation",
+          "title": "Check RPKI ROA validation status",
+          "description": "Validate whether an ASN is authorized to announce a CIDR prefix according to RPKI Route Origin Authorizations (valid, invalid, or unknown)."
+        },
+        {
+          "name": "get_abuse_contact",
+          "title": "Get authoritative network abuse contact",
+          "description": "Discover authoritative abuse contact email addresses, RIR registry, and holder information for an IP address, CIDR prefix, or ASN."
+        },
+        {
+          "name": "get_asn_overview",
+          "title": "Get ASN holder and announcement overview",
+          "description": "Retrieve the registered holder name, RIR assignment block, and live BGP announcement status for an Autonomous System Number."
+        }
+      ]
+    },
+    {
+      "repo": "wikidata-entity-knowledge-graph-mcp",
+      "topic": "Wikidata entity search, structured property claims, Wikimedia sitelinks, corporate LEI/CIK/ISIN/EIN identifiers, and entity summaries",
+      "name": "Wikidata Entity Knowledge Graph",
+      "tagline": "Resolve Wikidata Q-IDs, extract corporate LEI, CIK, ISIN, and EIN identifiers, and pull structured entity claims inside Claude or Cursor.",
+      "knows": [
+        "Wikidata entity search and structured summary retrieval by Q-ID.",
+        "B2B corporate identifier extraction including LEI, SEC CIK, ISIN, EIN, and DUNS.",
+        "Structured Wikidata property claims and multilingual Wikimedia sitelinks."
+      ],
+      "sources": "Official Wikidata API on www.wikidata.org, read live at call time. No key.",
+      "hosted_url": "https://wikidata-entity-knowledge-graph-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/wikidata-entity-knowledge-graph-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Search Wikidata for Apple Inc and pull its LEI, CIK, ISIN, and EIN identifiers.",
+        "Get the structured Wikidata summary and sitelinks for Q312.",
+        "Inspect Wikidata property claims for entity Q95."
+      ],
+      "tools": [
+        {
+          "name": "search_entities",
+          "title": "Search Wikidata entities",
+          "description": "Search the Wikidata knowledge graph for items or properties by text query and language code to resolve canonical Q-IDs."
+        },
+        {
+          "name": "get_entity_claims",
+          "title": "Get Wikidata entity claims",
+          "description": "Retrieve structured claims (statements) for a Wikidata Q-ID, optionally filtered to specific comma-separated P-property codes."
+        },
+        {
+          "name": "get_entity_sitelinks",
+          "title": "Get Wikidata entity sitelinks",
+          "description": "Retrieve Wikipedia and Wikimedia project sitelinks and canonical article URLs for a Wikidata entity."
+        },
+        {
+          "name": "lookup_company_identifiers",
+          "title": "Lookup B2B company identifiers on Wikidata",
+          "description": "Extract structured B2B corporate identifiers (LEI, SEC CIK, ISIN, ticker symbol, IRS EIN, DUNS, OpenCorporates ID, official website, headquarters) for a company Q-ID."
+        },
+        {
+          "name": "get_entity_summary",
+          "title": "Get compact Wikidata entity summary",
+          "description": "Fetch a concise knowledge-graph summary for a Wikidata Q-ID with label, description, aliases, Wikipedia URL, instance-of classes, website, and claim/sitelink counts."
+        }
+      ]
+    },
+    {
+      "repo": "openlibrary-books-isbn-catalog-mcp",
+      "topic": "Open Library catalog search, ISBN-10 and ISBN-13 edition resolution, author biographies, work metadata, and subject browsing",
+      "name": "Open Library Books & ISBN",
+      "tagline": "Resolve ISBN-10 and ISBN-13 editions, search bibliographic records, and pull author and subject metadata from Open Library inside Claude or Cursor.",
+      "knows": [
+        "ISBN-10 and ISBN-13 edition lookups returning publisher, page count, and publish dates.",
+        "Full catalog search by title, author, or keyword plus subject browsing.",
+        "Author biographies, Open Library author keys, and work-level bibliographic records."
+      ],
+      "sources": "Official Open Library API on openlibrary.org, read live at call time. No key.",
+      "hosted_url": "https://openlibrary-books-isbn-catalog-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openlibrary-books-isbn-catalog-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Look up ISBN 9780132350884 and return the publisher and page count.",
+        "Search Open Library for books titled Clean Code by Robert C. Martin.",
+        "Browse top Open Library titles under the subject distributed systems."
+      ],
+      "tools": [
+        {
+          "name": "search_books",
+          "title": "Search Open Library books",
+          "description": "Search the Open Library book catalog by keyword query, title, or author name to retrieve works, authors, publish years, edition counts, and cover URLs."
+        },
+        {
+          "name": "lookup_isbn",
+          "title": "Lookup book metadata by ISBN",
+          "description": "Resolve an ISBN-10 or ISBN-13 to full Open Library edition metadata including title, subtitle, publishers, publish date, page count, and linked work keys."
+        },
+        {
+          "name": "get_author_profile",
+          "title": "Get Open Library author profile",
+          "description": "Retrieve an author profile from Open Library including full name, biography, birth and death dates, alternate names, and reference links."
+        },
+        {
+          "name": "get_work_details",
+          "title": "Get Open Library work details",
+          "description": "Fetch work-level bibliographic metadata including title, description, subjects, first publish date, and author keys for an Open Library work ID."
+        },
+        {
+          "name": "search_by_subject",
+          "title": "Search Open Library books by subject",
+          "description": "Browse works cataloged under an Open Library subject slug (e.g. \"computer_science\", \"economics\", \"machine_learning\") with total work counts."
+        }
+      ]
+    },
+    {
+      "repo": "nih-reporter-biomedical-grants-mcp",
+      "topic": "NIH RePORTER biomedical grant search, project number lookups, university awards, principal investigators, and fiscal year funding",
+      "name": "NIH RePORTER Biomedical Grants",
+      "tagline": "Search NIH RePORTER biomedical grants, inspect award funding by project number or PI, and track university R&D pipelines inside Claude or Cursor.",
+      "knows": [
+        "Full-text NIH RePORTER grant searches across biomedical research keywords and fiscal years.",
+        "Direct NIH project number lookups returning award totals, dates, and abstracts.",
+        "Institutional grant portfolios and principal investigator funding histories."
+      ],
+      "sources": "Official NIH RePORTER API v2 on api.reporter.nih.gov, read live at call time. No key.",
+      "hosted_url": "https://nih-reporter-biomedical-grants-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nih-reporter-biomedical-grants-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Search NIH RePORTER for active CRISPR biomedical grants and top awards.",
+        "Look up NIH grant project number 5R01AI187493-03.",
+        "Find recent fiscal year NIH grants awarded to Stanford University."
+      ],
+      "tools": [
+        {
+          "name": "search_nih_grants",
+          "title": "Search NIH biomedical grants",
+          "description": "Search live NIH RePORTER v2 biomedical research grants by text query with optional fiscal year, activity code (e.g. R01, R21), and active-only filters."
+        },
+        {
+          "name": "get_grant_by_project_num",
+          "title": "Get NIH grant by project number",
+          "description": "Retrieve full NIH RePORTER project details, award amount, institute, PIs, and abstract by full or core project number."
+        },
+        {
+          "name": "search_grants_by_organization",
+          "title": "Search NIH grants by organization",
+          "description": "Find NIH biomedical grants awarded to a specific university, medical center, or biotech organization."
+        },
+        {
+          "name": "search_grants_by_pi",
+          "title": "Search NIH grants by principal investigator",
+          "description": "Look up NIH grants by Principal Investigator full name or last name, sorted by award amount."
+        },
+        {
+          "name": "get_recent_fiscal_year_grants",
+          "title": "Get recent fiscal year NIH grants",
+          "description": "Retrieve top-funded NIH grants for a given fiscal year with optional US state, NIH institute/center, and minimum award filters."
+        }
+      ]
+    },
+    {
+      "repo": "nsf-awards-research-grants-mcp",
+      "topic": "National Science Foundation grant search, award ID details, university funding, US state totals, and NSF program lookups",
+      "name": "NSF Awards Research Grants",
+      "tagline": "Search National Science Foundation research grants, inspect award amounts by institution or US state, and track STEM funding inside Claude or Cursor.",
+      "knows": [
+        "Keyword searches across National Science Foundation public grant awards.",
+        "Direct numeric NSF award detail lookups with principal investigators and abstracts.",
+        "Institutional, US state, and NSF program funding queries."
+      ],
+      "sources": "Official National Science Foundation Awards API on api.nsf.gov, read live at call time. No key.",
+      "hosted_url": "https://nsf-awards-research-grants-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nsf-awards-research-grants-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Search NSF awards for robotics grants funded in Massachusetts.",
+        "Look up NSF award ID 2535115 and summarize its funding amount and institution.",
+        "Find recent NSF grants awarded to Carnegie Mellon University."
+      ],
+      "tools": [
+        {
+          "name": "search_nsf_awards",
+          "title": "Search NSF research awards",
+          "description": "Search live National Science Foundation (NSF) awards by keyword with optional award date window (MM/DD/YYYY) and pagination."
+        },
+        {
+          "name": "get_nsf_award_details",
+          "title": "Get NSF award details by ID",
+          "description": "Retrieve full NSF award details including title, principal investigator, awardee institution, obligated funds, dates, program, and full abstract."
+        },
+        {
+          "name": "search_awards_by_institution",
+          "title": "Search NSF awards by institution",
+          "description": "Find NSF grants awarded to a specific university or research institution, optionally narrowed by US state or keyword."
+        },
+        {
+          "name": "search_awards_by_state",
+          "title": "Search NSF awards by US state",
+          "description": "Retrieve NSF research awards granted to institutions in a specific US state, optionally filtered by keyword."
+        },
+        {
+          "name": "search_awards_by_program",
+          "title": "Search NSF awards by funding program",
+          "description": "Search NSF research grants funded under a specific NSF program name (e.g. \"EPSCoR\", \"SBIR\", \"CAREER\")."
+        }
+      ]
+    },
+    {
+      "repo": "noaa-space-weather-solar-mcp",
+      "topic": "NOAA SWPC Planetary Kp geomagnetic index, solar wind plasma, GOES X-ray solar flares, R/S/G storm scales, and space weather alerts",
+      "name": "NOAA Space Weather Solar",
+      "tagline": "Monitor NOAA Planetary Kp geomagnetic storms, GOES X-ray flares, and R/S/G storm scales for satellite and telecom ops inside Claude or Cursor.",
+      "knows": [
+        "Live Planetary Kp geomagnetic index readings and NOAA R/S/G storm scale ratings.",
+        "Real-time solar wind plasma speed, density, and GOES X-ray solar flare telemetry.",
+        "Active NOAA Space Weather Prediction Center operational alerts and warnings."
+      ],
+      "sources": "Official NOAA Space Weather Prediction Center feeds on services.swpc.noaa.gov, read live at call time. No key.",
+      "hosted_url": "https://noaa-space-weather-solar-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/noaa-space-weather-solar-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Check current NOAA R, S, and G space weather storm scales.",
+        "Get the latest Planetary Kp geomagnetic index readings from NOAA SWPC.",
+        "List active NOAA space weather alerts and recent GOES X-ray flares."
+      ],
+      "tools": [
+        {
+          "name": "get_geomagnetic_kp_index",
+          "title": "Get geomagnetic Kp index",
+          "description": "Fetch live NOAA SWPC 3-hour Planetary Kp geomagnetic index observations with G0-G5 geomagnetic storm classifications."
+        },
+        {
+          "name": "get_solar_wind_plasma",
+          "title": "Get real-time solar wind plasma",
+          "description": "Fetch live NOAA RTSW solar wind proton speed (km/s), density (p/cm3), and temperature readings from DSCOVR and ACE."
+        },
+        {
+          "name": "get_xray_solar_flares",
+          "title": "Get GOES X-ray solar flares",
+          "description": "Fetch latest or 7-day GOES primary X-ray solar flare events including begin/peak/end times, flare class (B/C/M/X), and peak flux."
+        },
+        {
+          "name": "get_noaa_scales",
+          "title": "Get NOAA R/S/G space weather scales",
+          "description": "Retrieve current, past 24-hour, and 3-day forecast NOAA Radio Blackout (R), Solar Radiation Storm (S), and Geomagnetic Storm (G) scales."
+        },
+        {
+          "name": "get_space_weather_alerts",
+          "title": "Get NOAA SWPC space weather alerts",
+          "description": "Fetch recent official NOAA Space Weather Prediction Center alerts, watches, and warnings with optional keyword filter."
+        }
+      ]
+    },
+    {
+      "repo": "noaa-tides-currents-maritime-mcp",
+      "topic": "NOAA CO-OPS tide predictions, observed port water levels, wind observations, sea surface temperatures, and barometric pressure",
+      "name": "NOAA Tides & Maritime Telemetry",
+      "tagline": "Pull NOAA CO-OPS tide predictions, live port water levels, and coastal wind telemetry for maritime and logistics teams inside Claude or Cursor.",
+      "knows": [
+        "High and low tide predictions plus real-time observed MLLW water levels by NOAA station ID.",
+        "Coastal port wind speed, gusts, direction, and sea surface water temperatures.",
+        "Barometric air pressure and visibility telemetry across US coastal stations."
+      ],
+      "sources": "Official NOAA CO-OPS Tides and Currents API on api.tidesandcurrents.noaa.gov, read live at call time. No key.",
+      "hosted_url": "https://noaa-tides-currents-maritime-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/noaa-tides-currents-maritime-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get today's high and low tide predictions for San Francisco station 9414290.",
+        "Check the latest observed water level at NOAA station 9414290.",
+        "Pull live port wind observations and water temperature for station 8518750."
+      ],
+      "tools": [
+        {
+          "name": "get_tide_predictions",
+          "title": "Get NOAA tide predictions",
+          "description": "Fetch official NOAA CO-OPS high/low or interval tide predictions for a coastal or port station ID (e.g. \"9414290\" San Francisco, \"8518750\" New York)."
+        },
+        {
+          "name": "get_water_level",
+          "title": "Get NOAA real-time water level",
+          "description": "Retrieve live NOAA CO-OPS water level observations for a tide gauge station."
+        },
+        {
+          "name": "get_wind_observations",
+          "title": "Get NOAA maritime wind observations",
+          "description": "Fetch live NOAA CO-OPS wind speed, direction, and gusts at a coastal or harbor meteorological station."
+        },
+        {
+          "name": "get_water_temperature",
+          "title": "Get NOAA water temperature",
+          "description": "Fetch live NOAA CO-OPS water temperature readings at a coastal or harbor station (e.g. \"8518750\" New York, \"8724580\" Key West)."
+        },
+        {
+          "name": "get_air_pressure_visibility",
+          "title": "Get NOAA air pressure or visibility",
+          "description": "Fetch live NOAA CO-OPS barometric air pressure (millibars) or harbor visibility observations at a maritime station."
+        }
+      ]
+    },
+    {
+      "repo": "uk-postcodes-crime-risk-mcp",
+      "topic": "UK postcode geocoding, reverse coordinate lookups, postcode validation, street-level police crime counts, and UK police force rosters",
+      "name": "UK Postcodes & Crime Risk",
+      "tagline": "Geocode UK postcodes, validate addresses, and pull street-level police crime risk breakdowns for UK property and insurance teams inside Claude or Cursor.",
+      "knows": [
+        "UK postcode forward lookup, validation, LSOA census districts, and coordinate reverse geocoding.",
+        "Street-level crime counts and category breakdowns by latitude and longitude from Police UK.",
+        "Official UK police force directory and regional identifiers."
+      ],
+      "sources": "Postcodes.io (api.postcodes.io) and UK Police Data API (data.police.uk), read live at call time. No key.",
+      "hosted_url": "https://uk-postcodes-crime-risk-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/uk-postcodes-crime-risk-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Look up UK postcode SW1A 1AA and return its coordinates and LSOA district.",
+        "Pull street-level crime categories near latitude 51.50101, longitude -0.141563.",
+        "List official UK police forces and validate postcode EC2N 1AR."
+      ],
+      "tools": [
+        {
+          "name": "lookup_uk_postcode",
+          "title": "Lookup UK postcode metadata",
+          "description": "Look up a UK postcode via Postcodes.io to retrieve latitude, longitude, country, region, admin district, parliamentary constituency, LSOA, and MSOA."
+        },
+        {
+          "name": "reverse_geocode_uk_postcode",
+          "title": "Reverse geocode UK coordinates to postcodes",
+          "description": "Find the nearest UK postcodes and administrative metadata for a given UK latitude and longitude."
+        },
+        {
+          "name": "validate_uk_postcode",
+          "title": "Validate UK postcode",
+          "description": "Check whether a UK postcode string is valid against the live Postcodes.io registry."
+        },
+        {
+          "name": "get_street_crime_by_coords",
+          "title": "Get UK street-level crime by coordinates",
+          "description": "Query UK Police street-level crime incidents, category breakdown, and outcomes within a 1-mile radius of UK coordinates."
+        },
+        {
+          "name": "list_uk_police_forces",
+          "title": "List UK police forces",
+          "description": "List all official UK territorial police forces and constabularies from data.police.uk with an optional name filter."
+        }
+      ]
+    },
+    {
+      "repo": "endoflife-tech-lifecycle-compliance-mcp",
+      "topic": "endoflife.date tracked software products, release cycles, version EOL status checks, LTS tracks, and batch stack EOL audits",
+      "name": "EndOfLife Tech Compliance",
+      "tagline": "Audit Node.js, Python, PostgreSQL, and OS end-of-life dates, check LTS tracks, and run batch stack compliance checks inside Claude or Cursor.",
+      "knows": [
+        "Release cycles, security support windows, and exact EOL dates for hundreds of tracked products.",
+        "Single-version EOL compliance checks and Long-Term Support (LTS) track filtering.",
+        "Batch technology stack EOL audits returning pass or fail compliance summaries."
+      ],
+      "sources": "Official endoflife.date API on endoflife.date/api, read live at call time. No key.",
+      "hosted_url": "https://endoflife-tech-lifecycle-compliance-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/endoflife-tech-lifecycle-compliance-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Check the EOL compliance status and latest release for Node.js 24.",
+        "Audit a stack running Python 3.12, PostgreSQL 16, and Ubuntu 24.04 for EOL risk.",
+        "List active LTS release tracks for Kubernetes."
+      ],
+      "tools": [
+        {
+          "name": "list_tracked_products",
+          "title": "List tracked endoflife.date products",
+          "description": "List or search software, OS, framework, and cloud runtime slugs tracked by endoflife.date."
+        },
+        {
+          "name": "get_product_cycles",
+          "title": "Get product release and EOL cycles",
+          "description": "Retrieve release dates, EOL dates, LTS markers, and latest patches for all cycles of a product."
+        },
+        {
+          "name": "check_version_eol_status",
+          "title": "Check software version EOL compliance",
+          "description": "Evaluate whether a specific software version is supported, approaching EOL within 90 days, or expired."
+        },
+        {
+          "name": "get_lts_versions",
+          "title": "Get LTS release tracks for a product",
+          "description": "List Long-Term Support (LTS) cycles for a product with support end dates and active status."
+        },
+        {
+          "name": "audit_stack_eol_compliance",
+          "title": "Audit tech stack EOL compliance",
+          "description": "Batch-check up to 10 software components against endoflife.date and return an overall pass/warning/fail posture with upgrade targets."
+        }
+      ]
+    },
+    {
+      "repo": "restcountries-global-trade-codes-mcp",
+      "topic": "ISO alpha-2 and alpha-3 country codes, currency groups, regional blocks, and World Bank income and trade profiles",
+      "name": "Global Trade & Country Codes",
+      "tagline": "Look up ISO country codes, group markets by currency or region, and pull World Bank income and trade profiles inside Claude or Cursor.",
+      "knows": [
+        "ISO 3166 alpha-2, alpha-3, and numeric country lookups plus fuzzy country name search.",
+        "Country groupings by currency code (EUR, USD, GBP) and geographic region.",
+        "Trade profiles enriched with World Bank income levels, capitals, and land border lists."
+      ],
+      "sources": "Open-source mledoze/countries dataset and World Bank Country API on api.worldbank.org, read live at call time. No key.",
+      "hosted_url": "https://restcountries-global-trade-codes-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/restcountries-global-trade-codes-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the full country trade profile and World Bank income group for Germany (DE).",
+        "List all countries and territories using the EUR currency.",
+        "Look up ISO codes and borders for country code JP."
+      ],
+      "tools": [
+        {
+          "name": "get_country_by_iso_code",
+          "title": "Look up country by ISO-3166 code",
+          "description": "Resolve an ISO-3166 alpha-2 (US), alpha-3 (USA), or numeric (840) code to standardized country metadata."
+        },
+        {
+          "name": "search_countries_by_name",
+          "title": "Search countries by name",
+          "description": "Search countries and territories by common, official, or native name substring."
+        },
+        {
+          "name": "get_countries_by_currency",
+          "title": "Find countries by ISO-4217 currency",
+          "description": "List all countries and territories that use a given ISO-4217 currency code or currency name."
+        },
+        {
+          "name": "get_countries_by_region",
+          "title": "List countries by geographic region",
+          "description": "List countries by region (Europe, Asia, Americas, Africa, Oceania) or subregion (Western Europe, Southeast Asia)."
+        },
+        {
+          "name": "get_country_trade_profile",
+          "title": "Get country trade and KYC profile",
+          "description": "Build a trade, logistics, and KYC profile with ISO codes, currencies, calling codes, border states, and World Bank income classification."
+        }
+      ]
+    },
+    {
+      "repo": "wikimedia-pageviews-brand-trends-mcp",
+      "topic": "Wikipedia article pageviews, top viewed articles, head-to-head brand attention share, project totals, and top countries by views",
+      "name": "Wikimedia Brand Pageviews",
+      "tagline": "Track Wikipedia article pageviews, compare brand mindshare head to head, and inspect monthly traffic by country inside Claude or Cursor.",
+      "knows": [
+        "Daily and monthly Wikipedia article pageview time series across any language project.",
+        "Head-to-head brand attention share comparisons across multiple Wikipedia entities.",
+        "Top viewed Wikipedia articles, project-wide totals, and country traffic rankings."
+      ],
+      "sources": "Official Wikimedia REST Pageviews API on wikimedia.org, read live at call time. No key.",
+      "hosted_url": "https://wikimedia-pageviews-brand-trends-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/wikimedia-pageviews-brand-trends-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Compare Wikipedia brand attention share between OpenAI and Anthropic over the last 30 days.",
+        "List the top countries by English Wikipedia pageviews for 2026-10.",
+        "Get daily Wikipedia pageviews for the article Cloudflare."
+      ],
+      "tools": [
+        {
+          "name": "get_article_pageviews",
+          "title": "Get Wikipedia article pageviews",
+          "description": "Fetch daily or monthly pageviews, average traffic, peak date, and half-over-half trend for a Wikipedia article."
+        },
+        {
+          "name": "get_top_viewed_articles",
+          "title": "Get top viewed Wikipedia articles",
+          "description": "Return the highest-traffic Wikipedia articles for a given day, excluding Main_Page and Special pages by default."
+        },
+        {
+          "name": "compare_brand_attention",
+          "title": "Compare Wikipedia brand attention share",
+          "description": "Compare 2 to 6 brands, products, or entities by total Wikipedia user pageviews, attention share percentage, and trend."
+        },
+        {
+          "name": "get_project_total_views",
+          "title": "Get Wikimedia project aggregate views",
+          "description": "Retrieve total pageviews across an entire Wikimedia project (such as en.wikipedia) for a date range."
+        },
+        {
+          "name": "get_top_countries_by_views",
+          "title": "Get top countries by Wikipedia views",
+          "description": "Rank countries by monthly Wikipedia readership volume for a given year and month."
+        }
+      ]
+    },
+    {
+      "repo": "datacite-research-datasets-doi-mcp",
+      "topic": "DataCite DOI dataset discovery, metadata resolution, publisher and resource-type queries, and dataset citation counts",
+      "name": "DataCite Research Datasets DOI",
+      "tagline": "Search DataCite research datasets, resolve DOI metadata, and inspect dataset citation counts for R&D and AI data teams inside Claude or Cursor.",
+      "knows": [
+        "Full-text search across millions of DataCite research datasets and open repositories.",
+        "Direct DOI metadata resolution returning creators, publishers, licenses, and publication years.",
+        "Publisher filters, resource-type queries, and dataset citation impact metrics."
+      ],
+      "sources": "Official DataCite REST API on api.datacite.org, read live at call time. No key.",
+      "hosted_url": "https://datacite-research-datasets-doi-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/datacite-research-datasets-doi-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Resolve DataCite DOI metadata for 10.5281/zenodo.3247631.",
+        "Search DataCite for open climate datasets with citation counts.",
+        "Find datasets published by Zenodo filtered by resource type Dataset."
+      ],
+      "tools": [
+        {
+          "name": "search_datasets",
+          "title": "Search DataCite research datasets",
+          "description": "Search DataCite-registered datasets by keyword, optional publication year, and sort order."
+        },
+        {
+          "name": "get_doi_metadata",
+          "title": "Resolve DataCite DOI metadata",
+          "description": "Fetch full bibliographic and repository metadata for a DataCite DOI including authors, license, abstract, and usage counts."
+        },
+        {
+          "name": "search_by_publisher",
+          "title": "Search DataCite records by publisher",
+          "description": "Query datasets and research artifacts deposited under a specific publisher or repository name."
+        },
+        {
+          "name": "search_by_resource_type",
+          "title": "Search DataCite by resource type",
+          "description": "Discover DataCite DOIs filtered by resource type such as dataset, software, model, workflow, collection, or datapaper."
+        },
+        {
+          "name": "get_dataset_citations",
+          "title": "Get DataCite dataset citation metrics",
+          "description": "Retrieve citation counts, reference counts, views, downloads, time-series breakdowns, and linked citing DOIs."
+        }
+      ]
+    },
+    {
+      "repo": "rubygems-ruby-ecosystem-mcp",
+      "topic": "RubyGems package metadata, catalog search, version release history, reverse dependency graphs, and maintainer gem portfolios",
+      "name": "RubyGems Package Registry",
+      "tagline": "Inspect RubyGems download counts, release histories, reverse dependencies, and maintainer portfolios for Ruby engineering teams inside Claude or Cursor.",
+      "knows": [
+        "Gem metadata including latest version, total downloads, license, and runtime dependencies.",
+        "Catalog search, full version release history, and reverse dependency lookups.",
+        "Maintainer gem portfolios by RubyGems owner handle."
+      ],
+      "sources": "Official RubyGems API v1 on rubygems.org/api/v1, read live at call time. No key.",
+      "hosted_url": "https://rubygems-ruby-ecosystem-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/rubygems-ruby-ecosystem-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get gem details, download count, and runtime dependencies for rails.",
+        "List reverse dependencies for the Ruby gem sidekiq.",
+        "Search RubyGems for Stripe billing packages and show their latest versions."
+      ],
+      "tools": [
+        {
+          "name": "get_gem_details",
+          "title": "Get RubyGem metadata and dependencies",
+          "description": "Retrieve latest version, total downloads, licenses, repository URLs, and runtime/development dependencies for a RubyGem."
+        },
+        {
+          "name": "search_gems",
+          "title": "Search RubyGems.org catalog",
+          "description": "Search RubyGems.org packages by keyword and return matching gems with versions and download totals."
+        },
+        {
+          "name": "get_gem_versions",
+          "title": "Get RubyGem version release history",
+          "description": "List published versions of a RubyGem with release timestamps, download counts, and minimum Ruby version constraints."
+        },
+        {
+          "name": "get_gem_reverse_dependencies",
+          "title": "Get RubyGem reverse dependencies",
+          "description": "Count and list gems that depend on a target RubyGem to evaluate package network adoption and supply-chain impact."
+        },
+        {
+          "name": "get_owner_gems",
+          "title": "List RubyGems by maintainer handle",
+          "description": "Fetch all gems owned by a RubyGems.org maintainer handle ranked by total downloads."
+        }
+      ]
     }
   ]
 }
