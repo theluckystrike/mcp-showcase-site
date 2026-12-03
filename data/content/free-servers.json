@@ -11,7 +11,7 @@
       "repo": "lake-level-mcp",
       "topic": "Lake level",
       "name": "Lake Level",
-      "tagline": "Live US lake and reservoir levels, read from the government gauge at call time.",
+      "tagline": "Check live US lake and reservoir elevation, storage, and historical normals from government gauges inside Claude or Cursor. Free remote MCP, no API key.",
       "knows": [
         "The water level of 44 US lakes and reservoirs in 12 states, read now. A model only knows old levels.",
         "The change over 24 hours, 7 days and 30 days, and the distance below full pool.",
@@ -415,7 +415,7 @@
       "repo": "cups-to-grams-mcp",
       "topic": "Cups to grams",
       "name": "Cups to Grams",
-      "tagline": "Cups to grams by ingredient, from measured weights, not guessed densities.",
+      "tagline": "Convert cups to grams by ingredient using measured USDA weights rather than guessed densities right inside Claude or Cursor.",
       "knows": [
         "Measured grams per cup for 271 ingredients, from USDA FoodData Central and the King Arthur chart.",
         "Which cup a recipe uses: US, metric, imperial, US legal or Japanese.",
@@ -660,7 +660,7 @@
       "repo": "recipe-nutrition-calculator-mcp",
       "topic": "Recipe nutrition calculator",
       "name": "Recipe Nutrition Calculator",
-      "tagline": "Recipe calories and nutrients from USDA data, per serving, rounded the way a Nutrition Facts label requires.",
+      "tagline": "Calculate recipe calories and USDA nutrient panels per serving with FDA Nutrition Facts rounding directly in Claude or Cursor.",
       "knows": [
         "USDA FoodData Central values for 406 common ingredients, with the FDC id, instead of a rough guess that changes between runs.",
         "Food-specific cup weights. A cup of flour is 125 g and a cup of packed brown sugar is 220 g.",
@@ -708,7 +708,7 @@
       "repo": "ap-score-distributions-mcp",
       "topic": "AP score distributions",
       "name": "AP Score Distributions",
-      "tagline": "Official College Board AP score distributions for 2026, 2025 and 2024, with percentiles and pass rate rankings.",
+      "tagline": "Look up official 2024 to 2026 College Board AP score distributions, percentiles, and pass rates from Claude or Cursor with no API key.",
       "knows": [
         "The May 2026 results, posted after most models were trained. 46% of AP Calculus BC students scored a 5 in 2026.",
         "Exact 2024 and 2025 counts for every exam, checked so each row adds up to its printed total.",
@@ -1107,7 +1107,7 @@
       "repo": "silver-price-per-gram-mcp",
       "topic": "Silver price per gram",
       "name": "Silver Price per Gram",
-      "tagline": "Live silver price per gram by fineness, junk silver coin melt values and the gold to silver ratio.",
+      "tagline": "Track live silver prices per gram by fineness, junk silver coin melt values, and the gold to silver ratio directly inside Claude or Cursor.",
       "knows": [
         "The silver spot price right now, read from a live feed with a timestamp. A model cannot know it.",
         "Price per gram for .999, Britannia, sterling 925, coin 900 and 800 silver, in about 160 currencies.",
@@ -1155,7 +1155,7 @@
       "repo": "river-level-mcp",
       "topic": "River level",
       "name": "River Level",
-      "tagline": "Live US river stage and streamflow from USGS gauges, with NWS flood stages and forecasts.",
+      "tagline": "Monitor live US river stage, USGS streamflow gauges, and NWS flood forecasts from Claude or Cursor without setting up an API key.",
       "knows": [
         "The current river stage and discharge at any active USGS stream gauge, read at call time.",
         "How far the river is from the National Weather Service flood stage, and the forecast crest.",
@@ -1203,7 +1203,7 @@
       "repo": "sat-score-percentiles-mcp",
       "topic": "SAT score percentiles",
       "name": "SAT Score Percentiles",
-      "tagline": "SAT percentiles and state averages from the College Board class of 2026 report.",
+      "tagline": "Verify SAT score percentiles and state averages from the official College Board Class of 2026 report directly inside Claude or Cursor.",
       "knows": [
         "Total, Math and Reading and Writing percentiles from the College Board, both user group and nationally representative.",
         "The class of 2026 mean, test-taker counts and score bands, published in fall 2026, after most models were trained.",
@@ -1352,7 +1352,7 @@
       "repo": "uv-index-today-mcp",
       "topic": "UV index today",
       "name": "UV Index Today",
-      "tagline": "Today's EPA UV Index forecast for a US ZIP code or city, with the hourly peak and the hours to cover up.",
+      "tagline": "Pull today's EPA UV Index forecast and hourly sun exposure peaks for any US ZIP code or city straight from Claude or Cursor.",
       "knows": [
         "Today's UV Index for a US ZIP code or city and state, with the EPA category and sun protection advice.",
         "The hourly forecast in local time, the peak hour and the hours when UV is 3 or higher.",
@@ -1392,7 +1392,7 @@
       "repo": "drug-shortage-list-mcp",
       "topic": "Drug shortage list",
       "name": "Drug Shortage List",
-      "tagline": "The FDA drug shortage list, read live through openFDA, by generic name, brand name or NDC.",
+      "tagline": "Check the live FDA drug shortage list via openFDA by generic name, brand name, or NDC directly inside Claude or Cursor. Zero API keys.",
       "knows": [
         "Whether FDA lists a drug as in shortage now, with status, availability, reason and the date FDA last updated it.",
         "Package level listings by NDC, company and presentation.",
@@ -1437,7 +1437,7 @@
       "repo": "address-to-census-tract-mcp",
       "topic": "Address to census tract",
       "name": "Address to Census Tract",
-      "tagline": "The census tract, block group and GEOID for a US address or point, from the US Census Bureau Geocoder.",
+      "tagline": "Geocode any US street address or coordinate to its official Census tract, block group, and GEOID inside Claude or Cursor. Free hosted MCP.",
       "knows": [
         "The census tract number and 11-digit GEOID for a US street address or a latitude and longitude.",
         "Block group, block, county FIPS, place, and congressional and state legislative districts.",
@@ -1477,7 +1477,7 @@
       "repo": "social-security-cola-2027-mcp",
       "topic": "Social Security COLA 2027",
       "name": "Social Security COLA 2027",
-      "tagline": "The 2027 Social Security COLA, wage base and earnings test from the Federal Register, plus full retirement age and claiming math for your birth date.",
+      "tagline": "Calculate 2027 Social Security COLA adjustments, wage bases, earnings tests, and claiming math from Federal Register figures right in Claude or Cursor.",
       "knows": [
         "The COLA for 2027 (3.6 percent, paid from January 2027) and every year back to 1996, with the Federal Register notice and date.",
         "Your full retirement age from your birth date, the earliest month you can claim, the cut at 62 and the credits to 70, by the CFR rules.",
@@ -1532,7 +1532,7 @@
       "repo": "i-bond-rate-mcp",
       "topic": "I bond rate",
       "name": "I Bond Rate",
-      "tagline": "The current Series I savings bond rate from TreasuryDirect, and the rate your own I bond earns by its issue month.",
+      "tagline": "Check current Series I savings bond composite rates from TreasuryDirect and compute exact yields by issue month inside Claude or Cursor.",
       "knows": [
         "The composite, fixed and inflation rate for I bonds bought November 2026 to April 2027 (5.51 percent with a 1.40 percent fixed rate).",
         "The rate an I bond you already own earns now, from its issue month, and every rate period since you bought it.",
@@ -1582,7 +1582,7 @@
       "repo": "mortgage-rates-today-mcp",
       "topic": "Mortgage rates today",
       "name": "Mortgage Rates Today",
-      "tagline": "This week's Freddie Mac average 30-year and 15-year fixed mortgage rates, past weeks back to 1971 and the payment at today's average.",
+      "tagline": "Pull this week's Freddie Mac 30-year and 15-year fixed mortgage averages, historical series back to 1971, and payment math inside Claude or Cursor.",
       "knows": [
         "The latest Freddie Mac PMMS weekly average 30-year and 15-year fixed rates, with the week date, the change from last week and the rate a year ago.",
         "The average in force on any date since 1971, and weekly, monthly or annual history between two dates.",
@@ -1627,7 +1627,7 @@
       "repo": "usps-holiday-shipping-deadlines-mcp",
       "topic": "USPS holiday shipping deadlines",
       "name": "USPS Holiday Shipping Deadlines",
-      "tagline": "The USPS send-by dates for Christmas delivery this year by mail class and destination, with the days left from today.",
+      "tagline": "Check official USPS holiday shipping cutoff dates by mail class and destination with countdown math straight from Claude or Cursor.",
       "knows": [
         "The 2026 USPS recommended send-by dates for delivery by December 25 for Ground Advantage, First-Class Mail, Priority Mail and Priority Mail Express to the lower 48, Alaska, Hawaii, Puerto Rico and territories.",
         "International send-by dates by USPS world region and APO/FPO/DPO military dates by ZIP group.",
@@ -1667,7 +1667,7 @@
       "repo": "heating-oil-propane-prices-mcp",
       "topic": "Heating oil and propane prices",
       "name": "Heating Oil and Propane Prices",
-      "tagline": "This week's EIA average residential heating oil and propane price per gallon for the US or your state, and what a delivery costs.",
+      "tagline": "Track weekly EIA residential heating oil and propane prices per gallon by state and estimate delivery costs directly in Claude or Cursor.",
       "knows": [
         "The latest EIA weekly residential heating oil and propane price per gallon for the US, an EIA region or a surveyed state, with the week date, the change from last week and the price a year ago.",
         "Weekly price history between two dates, with the high, low and average.",
@@ -1707,7 +1707,7 @@
       "repo": "postage-stamp-price-mcp",
       "topic": "Postage stamp price",
       "name": "Postage Stamp Price",
-      "tagline": "The current USPS Forever stamp price and letter, postcard and flat rate postage from the official USPS price list.",
+      "tagline": "Look up current USPS Forever stamp prices, letter postage, and flat-rate shipping fees from the official USPS tariff inside Claude or Cursor.",
       "knows": [
         "The Forever stamp price from USPS Notice 123 with its effective date ($0.82 from October 4, 2026), plus the extra ounce, postcard, large envelope and Global Forever prices.",
         "Postage for a letter, postcard or large envelope by weight to the US or another country, with the surcharge for square cards and the total for a quantity.",
@@ -1747,7 +1747,7 @@
       "repo": "tax-brackets-standard-deduction-2027-mcp",
       "topic": "2027 tax brackets",
       "name": "2027 Tax Brackets and Standard Deduction",
-      "tagline": "The 2027 federal income tax brackets, standard deduction and inflation-adjusted amounts from IRS Revenue Procedure 2026-35, with the 2026 figures beside them.",
+      "tagline": "Verify 2027 federal income tax brackets, standard deductions, and inflation adjustments from IRS Revenue Procedure 2026-35 right in Claude or Cursor.",
       "knows": [
         "The 2027 brackets for single, married filing jointly, married filing separately and head of household, with the 37 percent bracket starting at $661,375 for single filers and $793,650 for joint filers.",
         "The 2027 standard deduction ($16,600 single, $33,200 joint, $24,925 head of household) with the extra amount for age 65 or older or blindness and the dependent rule.",
@@ -1792,7 +1792,7 @@
       "repo": "gas-prices-today-mcp",
       "topic": "Gas prices today",
       "name": "Gas Prices Today",
-      "tagline": "This week's average price of regular, midgrade, premium and diesel for the US, regions, states and cities from the EIA weekly survey.",
+      "tagline": "Check weekly EIA retail prices for regular, midgrade, premium, and diesel fuel across US regions, states, and cities inside Claude or Cursor.",
       "knows": [
         "This week's average price per gallon with the change from last week, four weeks ago and a year ago, read from the EIA weekly retail price survey.",
         "Which places EIA prices itself. That is the US, five regions, nine states and ten cities, and any other state gets its region with a plain note saying so.",
@@ -1881,7 +1881,7 @@
       "repo": "tide-times-tide-tables-mcp",
       "topic": "Tide times and tide tables",
       "name": "Tide Times",
-      "tagline": "High and low tide times for US coastal stations from NOAA, today or for any date range up to a month.",
+      "tagline": "Fetch high and low tide schedules for US coastal NOAA stations for today or any 30-day window straight from Claude or Cursor.",
       "knows": [
         "High and low tide times and heights for a NOAA station or a place name, for today or any range up to 31 days, and whether the tide is rising or falling right now.",
         "Low tides at or below a height you choose over the next 90 days, each marked daylight or dark, for tide pooling, clamming or launching a boat."
@@ -1925,7 +1925,7 @@
       "repo": "treasury-yields-rates-today-mcp",
       "topic": "Treasury yields today",
       "name": "Treasury Yields",
-      "tagline": "Today's US Treasury yield curve, bill rates and real yields from the Treasury's daily feed, with history back to 1990.",
+      "tagline": "Query today's US Treasury yield curve, T-bill rates, and real TIPS yields with history back to 1990 directly inside Claude or Cursor. No key required.",
       "knows": [
         "Today's par yield curve from 1 month to 30 years, with the 10-year minus 2-year spread, and the daily bill rates and real (TIPS) yields.",
         "Any maturity's history over a date range, up to 731 days per call and back to 1990."
@@ -2014,7 +2014,7 @@
       "repo": "prime-rate-sofr-fed-funds-rate-today-mcp",
       "topic": "Prime rate, SOFR and fed funds rate today",
       "name": "Prime Rate, SOFR and Fed Funds",
-      "tagline": "The prime rate, SOFR and the fed funds rate today from the New York Fed, with every Fed rate change and a loan rate calculator.",
+      "tagline": "Check live Prime Rate, SOFR, and Fed Funds benchmarks from the New York Fed plus loan rate math inside Claude or Cursor. Free remote MCP.",
       "knows": [
         "Today's numbers. The New York Fed publishes SOFR and EFFR at about 8 am ET for the previous business day.",
         "The latest FOMC decision, read from the target range carried on every EFFR row, so a cut or hike shows up the day it takes effect.",
@@ -2064,7 +2064,7 @@
       "repo": "border-wait-times-canada-mexico-mcp",
       "topic": "Border wait times",
       "name": "Border Wait Times",
-      "tagline": "Live US-Mexico and US-Canada border crossing waits from CBP for cars, SENTRI, NEXUS, Ready Lane, pedestrians and trucks.",
+      "tagline": "Monitor live CBP border crossing wait times across US-Mexico and US-Canada ports for freight trucks, cars, and NEXUS lanes inside Claude or Cursor.",
       "knows": [
         "The line right now. CBP officers post the wait at each port about once an hour.",
         "Which lanes are open: SENTRI and NEXUS, Ready Lane, pedestrian and FAST truck lanes, and the number of booths staffed.",
@@ -2104,7 +2104,7 @@
       "repo": "airport-delays-faa-status-mcp",
       "topic": "Airport delays today",
       "name": "Airport Delays",
-      "tagline": "FAA ground stops, ground delay programs, closures and deicing at US airports right now, for one airport or a whole trip.",
+      "tagline": "Check live FAA airport ground stops, delay programs, closures, and deicing advisories for single hubs or full itineraries inside Claude or Cursor.",
       "knows": [
         "Whether a ground stop or ground delay program is running right now, why (weather, low ceilings, volume, equipment) and until when.",
         "Average and maximum delay of a ground delay program, and the minimum to maximum range and trend of general arrival and departure delays.",
@@ -2144,7 +2144,7 @@
       "repo": "last-frost-date-hardiness-zone-mcp",
       "topic": "Last frost date and hardiness zone",
       "name": "Last Frost Date and Hardiness Zone",
-      "tagline": "Your USDA hardiness zone by ZIP, average last spring and first fall frost dates, the next frost in the forecast and when to plant each vegetable.",
+      "tagline": "Look up USDA plant hardiness zones by ZIP code, average frost dates, and upcoming freeze risks directly inside Claude or Cursor.",
       "knows": [
         "The 2023 USDA hardiness zone for any US ZIP code, which moved about half of the country half a zone warmer than the 2012 map.",
         "Local last spring and first fall frost dates with 1-in-10 year odds, computed from 30 seasons of daily minimum temperatures for any place on Earth, Southern Hemisphere included.",
@@ -2189,7 +2189,7 @@
       "repo": "covid-flu-rsv-wastewater-levels-mcp",
       "topic": "COVID, flu and RSV levels",
       "name": "COVID, Flu and RSV Levels",
-      "tagline": "COVID, flu and RSV levels in your state and county from CDC wastewater data, with emergency department activity and national test positivity.",
+      "tagline": "Track state and county COVID, flu, and RSV activity from CDC wastewater surveillance and emergency visit data inside Claude or Cursor.",
       "knows": [
         "This week's levels. CDC publishes new wastewater, emergency department and test positivity data every week, usually on Fridays, for the week that ended the Saturday before.",
         "The level of each of about 900 sewershed sites, by county, for SARS-CoV-2, influenza A and RSV, with the population each site serves.",
@@ -2234,7 +2234,7 @@
       "repo": "fuel-economy-gas-mileage-mpg-mcp",
       "topic": "Fuel economy and gas mileage (MPG)",
       "name": "Fuel Economy and MPG",
-      "tagline": "EPA city, highway and combined MPG, EV range and annual fuel cost for any car by year, make and model, plus side-by-side comparisons.",
+      "tagline": "Compare official EPA city, highway, and combined MPG ratings, EV range, and annual fuel costs by vehicle make and model inside Claude or Cursor.",
       "knows": [
         "The EPA label numbers for each version, not a rounded model average: a 2026 RAV4 runs from 38 to 43 combined MPG depending on the version.",
         "Current national average fuel and electricity prices from fueleconomy.gov, so fuel cost answers use today's prices rather than a training-time guess.",
@@ -2279,7 +2279,7 @@
       "repo": "flood-zone-lookup-fema-flood-map-mcp",
       "topic": "Flood zone lookup",
       "name": "Flood Zone Lookup",
-      "tagline": "The FEMA flood zone for any US address, with base flood elevation, FIRM panel and date, nearby high-risk zones and what it means for flood insurance.",
+      "tagline": "Verify FEMA flood zones, base flood elevations, and FIRM panel numbers for any US address to support underwriting inside Claude or Cursor. No API key.",
       "knows": [
         "The flood zone of a specific lot, which changes from one side of a street to the other and which no model has memorized: FEMA's current effective map, including Letters of Map Revision issued this year.",
         "The base flood elevation and its datum (NAVD88 or NGVD29), or the flood depth in AO zones, and the FIRM panel that applies. Where panels of neighbouring counties overlap, it picks the panel of the flood study that covers the point.",
@@ -2319,7 +2319,7 @@
       "repo": "nursing-home-ratings-medicare-care-compare-mcp",
       "topic": "Nursing home ratings",
       "name": "Nursing Home Ratings",
-      "tagline": "Medicare Care Compare star ratings for any US nursing home, with nurse staffing hours, staff turnover, inspection deficiencies, fines and abuse flags, searchable by ZIP and comparable side by side.",
+      "tagline": "Audit Medicare Care Compare nursing home star ratings, staffing hours, turnover, fines, and inspection citations by ZIP inside Claude or Cursor.",
       "knows": [
         "The current CMS star ratings of all 14,686 certified nursing homes, refreshed monthly by CMS, not a training-time snapshot.",
         "Each facility's inspection record: cited deficiencies with scope and severity (actual harm, immediate jeopardy), fines and payment denials of the last 3 years, the abuse icon and Special Focus Facility status.",
@@ -2359,7 +2359,7 @@
       "repo": "measles-cases-by-state-outbreak-mcp",
       "topic": "Measles cases by state",
       "name": "Measles Cases and Outbreaks",
-      "tagline": "How many measles cases the US and each state have this year, the outbreak count, hospitalizations and deaths, the weekly trend and kindergarten MMR vaccination rates by state.",
+      "tagline": "Track US and state measles case totals, active outbreaks, hospitalizations, and MMR vaccination rates directly inside Claude or Cursor.",
       "knows": [
         "This week's CDC count: 5,412 confirmed US measles cases in 2026 as of November 12, 2026, 43 outbreaks and 8 deaths, numbers that change every week.",
         "Cases for each state for this year and the two before, with New York City and the rest of New York State kept apart the way CDC reports them.",
@@ -2404,7 +2404,7 @@
       "repo": "hospital-ratings-cms-star-ratings-mcp",
       "topic": "Hospital ratings",
       "name": "Hospital Ratings and CMS Star Ratings",
-      "tagline": "The CMS overall star rating, patient survey stars, ER wait times and quality measures for any US hospital, with best-rated search by city, state or ZIP and side-by-side comparison.",
+      "tagline": "Compare CMS hospital overall star ratings, patient survey scores, ER wait times, and clinical quality metrics by ZIP or city inside Claude or Cursor.",
       "knows": [
         "The current CMS overall hospital star rating for each of the 5,435 hospitals in the October 2026 Care Compare data and the reason when a hospital is not rated, from the latest Care Compare refresh rather than a training-time snapshot.",
         "Patient survey (HCAHPS) star ratings by topic and the share of patients who rated the hospital 9 or 10, compared with the national average.",
@@ -2444,7 +2444,7 @@
       "repo": "avalanche-forecast-danger-rating-mcp",
       "topic": "Avalanche forecast",
       "name": "Avalanche Forecast and Danger Rating",
-      "tagline": "Today's avalanche danger rating for any US backcountry zone or mountain place, with danger by elevation, avalanche problems, the bottom line and the full forecast link.",
+      "tagline": "Pull daily US backcountry avalanche danger ratings, elevation hazards, and official forecast summaries right inside Claude or Cursor.",
       "knows": [
         "Today's danger rating for each of the roughly 90 US avalanche forecast zones, which changes every morning and which no model can know.",
         "Which zone a ski town, pass or peak falls in (Alta is in the Utah Avalanche Center's Salt Lake zone), worked out from the zone boundaries.",
@@ -2484,7 +2484,7 @@
       "repo": "egg-prices-grocery-prices-mcp",
       "topic": "Egg and grocery prices",
       "name": "Egg Prices and Grocery Prices",
-      "tagline": "US monthly average retail prices for eggs, ground beef, coffee, milk, bread, chicken, butter, gasoline and electricity from the Bureau of Labor Statistics, with yearly changes, record highs and history back to 1980.",
+      "tagline": "Track monthly BLS retail prices for eggs, beef, coffee, milk, fuel, and electricity with yearly trends back to 1980 inside Claude or Cursor.",
       "knows": [
         "Last month's US average price of a dozen grade A large eggs (October 2026: $2.32, down 33.5% from September 2025 and far below the $6.23 record of March 2025), a figure that changes every month.",
         "The same monthly BLS averages for 30 more items: ground beef, steak, chicken, bacon, pork chops, milk, butter, cheese, bread, flour, rice, coffee, orange juice, sugar, fruit and vegetables, gasoline, diesel, electricity and natural gas.",
@@ -2529,7 +2529,7 @@
       "repo": "restaurant-health-inspection-scores-mcp",
       "topic": "Restaurant health inspections",
       "name": "Restaurant Health Inspection Scores",
-      "tagline": "The latest health inspection grade, score, result and violations for any restaurant in New York City, Chicago, Austin or Boston, with its inspection history and the places that recently failed or were closed nearby.",
+      "tagline": "Look up live restaurant health inspection grades, scores, and violation histories in NYC, Chicago, Austin, and Boston inside Claude or Cursor.",
       "knows": [
         "Each covered restaurant's latest health inspection as published by the city this week: New York City letter grades and scores, Chicago pass/fail results, Austin scores and Boston results, not a training-time snapshot.",
         "The violations cited at an inspection: NYC critical violations, Chicago inspector comments, Boston violations by level (1 to 3 stars) and whether they were corrected on re-inspection.",
@@ -2574,7 +2574,7 @@
       "repo": "snow-depth-snowpack-snotel-mcp",
       "topic": "Snow depth and snowpack",
       "name": "Snow Depth and Snowpack (SNOTEL)",
-      "tagline": "Today's snow depth, snow water equivalent and percent of the 30-year median at the SNOTEL mountain stations nearest any western US place, plus statewide snowpack and how this season compares with last season.",
+      "tagline": "Query daily western US SNOTEL snow depth, snow water equivalent, and 30-year median comparisons directly inside Claude or Cursor.",
       "knows": [
         "Today's snow depth and snow water equivalent at about 920 SNOTEL mountain stations, updated daily, which no model can know.",
         "How this snowpack compares with normal: snow water equivalent as a percent of the NRCS 30-year median for the same date, per station and summed for a whole state.",
@@ -2619,7 +2619,7 @@
       "repo": "home-health-hospice-ratings-care-compare-mcp",
       "topic": "Home health and hospice ratings",
       "name": "Home Health and Hospice Ratings",
-      "tagline": "Medicare Care Compare star ratings, patient and family caregiver survey results and quality measures for every Medicare-certified home health agency and hospice, found by the ZIP code they serve.",
+      "tagline": "Review Medicare Care Compare quality star ratings and caregiver survey scores for certified home health agencies and hospices inside Claude or Cursor.",
       "knows": [
         "The current Medicare Care Compare star ratings of every certified home health agency and hospice (home health quality and patient survey stars refreshed September 2026, hospice family caregiver stars August 2026), with the CMS footnote that explains a missing rating.",
         "Which agencies actually serve a given ZIP code, from the ZIP code lists that agencies report to Medicare, not just the agencies with an office nearby.",
@@ -2664,7 +2664,7 @@
       "repo": "nhtsa-vehicle-recalls-vin-mcp",
       "topic": "NHTSA vehicle recalls and VIN decoder",
       "name": "NHTSA Vehicle Recalls and VIN Decoder",
-      "tagline": "Live 17-character VIN decoding via NHTSA vPIC, open vehicle safety recalls (with Park-It and Park-Outside flags), aggregated consumer safety complaints, and 5-Star NCAP crash-test ratings.",
+      "tagline": "Decode 17-character VINs via NHTSA vPIC, check open safety recalls with Park-It flags, and pull 5-Star crash ratings inside Claude or Cursor. No key.",
       "knows": [
         "Full NHTSA vPIC VIN decoding for any 17-character US VIN, including make, model, year, trim, engine, manufacturing plant, and standard safety equipment.",
         "Current NHTSA safety recall campaigns by VIN or make/model/year, including urgent Do-Not-Drive (Park-It), Park-Outside, and Over-The-Air update flags.",
@@ -2709,7 +2709,7 @@
       "repo": "fdic-bank-health-financials-mcp",
       "topic": "FDIC bank health and financials",
       "name": "FDIC Bank Health & Financials",
-      "tagline": "Verify FDIC deposit insurance for any US bank, inspect quarterly Call Report financials (assets, insured vs uninsured deposits, CET1 and Tier 1 capital ratios, ROA/ROE, noncurrent loans), search the Failed Bank List, and find branch locations.",
+      "tagline": "Verify FDIC deposit insurance, inspect Call Report capital ratios and uninsured deposits, and screen failed banks right inside Claude or Cursor.",
       "knows": [
         "Live FDIC insurance status and CERT numbers for every active and historical FDIC-insured US bank, updated daily from the FDIC BankFind Suite API.",
         "Quarterly FFIEC Call Report balance sheets and capital ratios through Q3 2026, including exact insured vs uninsured deposit shares, CET1, Tier 1 risk-based capital, efficiency ratio, and noncurrent loans percentage.",
@@ -2754,7 +2754,7 @@
       "repo": "fema-disaster-declarations-aid-mcp",
       "topic": "FEMA disaster declarations and aid",
       "name": "FEMA Disaster Declarations & Aid",
-      "tagline": "Look up US federal disaster declarations, verify county-level FEMA disaster eligibility (insurance, mortgage underwriting, IRS disaster relief), and inspect official Individual Assistance, Public Assistance, and Hazard Mitigation grant totals.",
+      "tagline": "Verify county-level FEMA disaster declarations for mortgage underwriting, insurance claims, and IRS tax relief inside Claude or Cursor. Free remote MCP.",
       "knows": [
         "The newest US federal disaster declarations (Major Disasters, Emergencies, and Fire Management Assistance) as published by OpenFEMA, including 2026 declarations.",
         "County, parish, and borough-level designated disaster areas by county name or 5-digit FIPS code, with declared aid programs and Individual Assistance filing deadlines.",
@@ -2799,7 +2799,7 @@
       "repo": "sec-edgar-filings-10k-8k-mcp",
       "topic": "SEC EDGAR company filings, Form 4 insider trades, and XBRL financials",
       "name": "SEC EDGAR Filings, Form 4 & XBRL",
-      "tagline": "Search U.S. public companies on SEC EDGAR, fetch recent 10-K, 10-Q, and 8-K filings with decoded event items, parse Form 4 insider trade XML, and compare audited US-GAAP XBRL financials across up to five companies.",
+      "tagline": "Search SEC EDGAR 10-K, 10-Q, and 8-K filings, parse Form 4 insider trades, and compare audited XBRL financials inside Claude or Cursor. No API key.",
       "knows": [
         "Every SEC-registered U.S. public company ticker, 10-digit CIK, SIC code, industry, exchange, and fiscal year end from official SEC EDGAR submissions.",
         "Recent 10-K, 10-Q, 8-K, and DEF 14A filings with accession numbers, decoded 8-K item descriptions, direct EDGAR document links, and parsed Form 4 insider buy/sell/grant XML transactions.",
@@ -2849,7 +2849,7 @@
       "repo": "federal-register-regulations-mcp",
       "topic": "U.S. Federal Register rules, proposed rules, executive orders, and public inspection filings",
       "name": "Federal Register Rules & Executive Orders",
-      "tagline": "Search U.S. Federal Register final rules, proposed rules, executive orders, agency notices, and unpublished Public Inspection filings with CFR references, comment deadlines, and Regulations.gov links.",
+      "tagline": "Track US Federal Register final rules, proposed rules, executive orders, and public comment deadlines with CFR citations directly inside Claude or Cursor.",
       "knows": [
         "Official U.S. Federal Register final rules, proposed rules, notices, and presidential documents searchable by keyword, agency code (SEC, FDA, EPA, FTC, IRS, CFPB, OSHA), CFR title or part, significance, and date range.",
         "Presidential Executive Orders, proclamations, and memoranda with EO numbers, signing dates, Federal Register citations, and full document metadata including effective dates, docket IDs, RINs, and public comment deadlines.",
@@ -2899,7 +2899,7 @@
       "repo": "fda-drug-device-recalls-openfda-mcp",
       "topic": "U.S. FDA drug recalls, medical device 510(k) clearances, FAERS adverse events, and prescribing labels",
       "name": "FDA Drug, Device Recalls & FAERS",
-      "tagline": "Search live U.S. FDA drug, food, and medical device recalls, 510(k) device clearances, FAERS post-market adverse event reports, and official SPL drug prescribing labels with boxed warnings.",
+      "tagline": "Audit live FDA drug, food, and device recalls, 510(k) clearances, FAERS adverse events, and boxed warning labels inside Claude or Cursor. Zero API keys.",
       "knows": [
         "Live U.S. FDA Drug, Food, and Medical Device Enforcement Reports filterable by keyword, recalling firm, Class I to III hazard level, recall status, state, and report date range.",
         "Official FDA 510(k) premarket medical device clearances by K-number, device name, applicant, product code, advisory committee, clearance type, and decision date.",
@@ -2949,7 +2949,7 @@
       "repo": "clinicaltrials-gov-biotech-studies-mcp",
       "topic": "ClinicalTrials.gov biotech studies, pharma sponsor pipelines, and recruiting trials",
       "name": "ClinicalTrials.gov Biotech Studies",
-      "tagline": "Search official ClinicalTrials.gov studies, inspect full NCT trial protocols, track pharma and biotech sponsor pipelines, find actively recruiting trials by condition, and pull live registry statistics.",
+      "tagline": "Search ClinicalTrials.gov NCT protocols, monitor pharma sponsor pipelines, and find recruiting biotech studies directly inside Claude or Cursor.",
       "knows": [
         "Official ClinicalTrials.gov v2 study records searchable by medical condition, drug or intervention, sponsor, location, recruiting status, trial phase, study type, and sponsor class.",
         "Complete NCT study protocols including titles, sponsor, phase, design, enrollment, interventions, primary and secondary outcomes, site countries, and eligibility criteria.",
@@ -2999,7 +2999,7 @@
       "repo": "cisa-kev-nvd-cve-vulnerability-mcp",
       "topic": "CISA KEV Known Exploited Vulnerabilities and NIST NVD CVE 2.0 intelligence",
       "name": "CISA KEV & NIST NVD CVE",
-      "tagline": "Search the live CISA Known Exploited Vulnerabilities Catalog and NIST NVD CVE 2.0 database for CVSS scores, ransomware flags, vendor exposure, and federal patch deadlines.",
+      "tagline": "Query the live CISA KEV catalog and NIST NVD CVE 2.0 database for CVSS scores, ransomware flags, and federal patch deadlines inside Claude or Cursor.",
       "knows": [
         "Live CISA Known Exploited Vulnerabilities (KEV) Catalog filterable by keyword, vendor, product, CWE ID, ransomware campaign status, date added, and federal remediation due date.",
         "Vendor KEV exposure breakdowns showing total exploited flaws, ransomware-linked counts, top affected products, common CWEs, and a cross-catalog vendor leaderboard.",
@@ -3049,7 +3049,7 @@
       "repo": "world-bank-macro-indicators-mcp",
       "topic": "World Bank macroeconomic, fiscal, and ESG indicators across 200+ economies",
       "name": "World Bank Macro & ESG Indicators",
-      "tagline": "Query live World Bank GDP, CPI inflation, unemployment, government debt, CO2 per capita, and trade indicators across more than 200 economies and regional aggregates.",
+      "tagline": "Pull live World Bank GDP, inflation, unemployment, government debt, and CO2 metrics across 200+ economies directly inside Claude or Cursor. No key.",
       "knows": [
         "Country macroeconomic, fiscal, and ESG snapshots covering GDP, GDP growth, GDP per capita, CPI inflation, unemployment, central government debt, CO2 emissions per capita, current account balance, trade share, and population.",
         "Historical World Bank indicator time series and side-by-side comparisons for 2 to 15 countries or regional aggregates with ranked leaderboards.",
@@ -3099,7 +3099,7 @@
       "repo": "openalex-scientific-research-mcp",
       "topic": "OpenAlex scientific research, citations, authors, institutions, and grant funders across 250M+ papers",
       "name": "OpenAlex Scientific Research",
-      "tagline": "Search 250M+ scholarly papers, reconstructed abstracts, citation trajectories, researchers, R&D institutions, and grant funders in OpenAlex with no API key.",
+      "tagline": "Search 250M+ OpenAlex scholarly papers, citation trajectories, researchers, and grant funders directly inside Claude or Cursor without an API key.",
       "knows": [
         "Full-text and filtered searches across 250M+ scholarly works with publication year ranges, open-access flags, minimum citation thresholds, and DOI or PMID lookups with reconstructed abstracts.",
         "Researcher profiles and institutional rankings covering h-index, works counts, universities, hospitals, and biotech or pharma R&D labs by country and type.",
@@ -3154,7 +3154,7 @@
       "repo": "osv-supply-chain-vulnerabilities-mcp",
       "topic": "Google OSV.dev open-source supply chain vulnerabilities, SBOM batch triage, and fixed versions",
       "name": "OSV.dev Supply Chain Security",
-      "tagline": "Query live Google OSV.dev advisories across npm, PyPI, Go, crates.io, Maven, and NuGet for package CVEs, batch SBOM triage, git commit checks, and upgrade targets.",
+      "tagline": "Screen npm, PyPI, Go, Cargo, Maven, and NuGet packages against Google OSV.dev advisories for SBOM triage inside Claude or Cursor. Free remote MCP.",
       "knows": [
         "Single-package and batch SBOM vulnerability lookups (up to 25 dependencies per call) across npm, PyPI, Go, crates.io, Maven, NuGet, Packagist, and RubyGems.",
         "Full GHSA, CVE, PYSEC, GO, RUSTSEC, and OSV advisory records including CVSS severity scores, CWE identifiers, affected version ranges, and patch releases.",
@@ -3204,7 +3204,7 @@
       "repo": "gleif-lei-corporate-entities-mcp",
       "topic": "GLEIF Legal Entity Identifier (LEI) corporate registry, KYB verification, and ownership hierarchy",
       "name": "GLEIF LEI Corporate Registry",
-      "tagline": "Search the global GLEIF Legal Entity Identifier (LEI) registry for KYB verification, direct and ultimate parent ownership, subsidiaries, and ISIN or SWIFT BIC mappings.",
+      "tagline": "Run live GLEIF Legal Entity Identifier (LEI) lookups for KYB verification, corporate parent trees, and SWIFT BIC mappings inside Claude or Cursor.",
       "knows": [
         "Global corporate entity search by legal name or fulltext query with ISO2 country and ACTIVE or INACTIVE status filters returning 20-character ISO 17442 LEI records.",
         "Full KYB registration profiles covering managing LOU, renewal dates, legal and headquarters addresses, legal form codes, and mapped BIC or MIC identifiers.",
@@ -3254,7 +3254,7 @@
       "repo": "us-treasury-fiscal-data-mcp",
       "topic": "U.S. national debt, Treasury interest rates, official exchange rates, federal revenue and outlays, and securities auctions",
       "name": "U.S. Treasury Fiscal Data",
-      "tagline": "Query live U.S. Treasury Fiscal Data for daily national debt to the penny, monthly Treasury interest rates, official IRS reporting exchange rates, federal revenue and outlays, and Treasury auction results.",
+      "tagline": "Query live US Treasury Fiscal Data for daily national debt, IRS reporting exchange rates, federal outlays, and auction results inside Claude or Cursor.",
       "knows": [
         "Daily U.S. national debt records from Debt to the Penny alongside monthly average interest rates on Treasury Bills, Notes, Bonds, and TIPS.",
         "Official U.S. Treasury Reporting Rates of Exchange (foreign currency units per USD) for federal financial reporting, IRS tax compliance, and cross-border accounting.",
@@ -3304,7 +3304,7 @@
       "repo": "crossref-doi-scholarly-metadata-mcp",
       "topic": "Crossref DOI resolution, scholarly bibliographic metadata, academic journals, and Open Funder Registry grant search",
       "name": "Crossref DOI & Scholarly Metadata",
-      "tagline": "Resolve any DOI to full Crossref bibliographic metadata, search scholarly works and academic journals, and trace grant-funded papers through the Open Funder Registry.",
+      "tagline": "Resolve DOIs to Crossref bibliographic records, verify journal metadata, and trace Open Funder Registry grants directly inside Claude or Cursor.",
       "knows": [
         "Full DOI resolution returning title, authors, ORCIDs, publisher, journal, publication date, citation count, license links, funding awards, and abstracts.",
         "Scholarly work and academic journal search across Crossref records with publication type, date filters, ISSNs, subject areas, and DOI volume counts.",
@@ -3354,7 +3354,7 @@
       "repo": "usaspending-federal-contracts-grants-mcp",
       "topic": "U.S. federal contracts, grants, agency budgets, prime contractor rankings, and NAICS GovCon procurement spending",
       "name": "USAspending Federal Contracts & Grants",
-      "tagline": "Search live U.S. federal contracts, grants, IDVs, agency budgets, prime contractor rankings, and 6-digit NAICS procurement totals from USAspending.gov.",
+      "tagline": "Audit live US federal contracts, grants, agency budgets, and NAICS procurement totals from USAspending.gov right inside Claude or Cursor. No API key.",
       "knows": [
         "Live search across U.S. federal contracts, grants, IDVs, loans, and direct payments filtered by keyword, recipient, agency, NAICS code, state, dollar range, and dates.",
         "Full structured award records covering total obligations, outlays, contract ceiling, period of performance, recipient UEI, awarding offices, and set-aside competition metadata.",
@@ -3597,6 +3597,806 @@
           "name": "search_state_compliance_summary",
           "title": "Get regional EPA compliance summary",
           "description": "Retrieve aggregate EPA ECHO compliance statistics for a U.S. state, ZIP code, city, or NAICS sector including total facilities, significant violators, current violators, inspections, enforcement actions, and total penalties."
+        }
+      ]
+    },
+    {
+      "repo": "arxiv-preprints-research-mcp",
+      "topic": "arXiv scientific preprints, paper metadata by ID, author bibliographies, subject category filters, and recent submissions",
+      "name": "arXiv Preprints Research",
+      "tagline": "Search arXiv scientific preprints, fetch papers by arXiv ID, filter by author or category, and track recent submissions inside Claude or Cursor. Free, no API key.",
+      "knows": [
+        "Full-text and metadata search across arXiv physics, mathematics, computer science, quantitative biology, and finance preprints.",
+        "Direct arXiv ID lookup returning titles, authors, abstracts, categories, publication dates, and PDF links.",
+        "Author bibliography search, subject category filtering (such as cs.AI or q-fin), and recent submission tracking."
+      ],
+      "sources": "Official arXiv Atom query API on export.arxiv.org, read live at call time. No key.",
+      "hosted_url": "https://arxiv-preprints-research-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/arxiv-preprints-research-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Fetch the arXiv metadata, authors, and abstract for paper 1706.03762.",
+        "Search recent arXiv preprints in category cs.AI about retrieval-augmented generation.",
+        "List the latest arXiv submissions by Geoffrey Hinton."
+      ],
+      "tools": [
+        {
+          "name": "search_preprints",
+          "title": "Search arXiv preprints",
+          "description": "Search arXiv scientific preprints by keyword, title, abstract, or field-prefixed query syntax, with optional subject category and sort controls."
+        },
+        {
+          "name": "get_paper_by_id",
+          "title": "Get arXiv paper by ID",
+          "description": "Retrieve full arXiv metadata including title, abstract, authors, categories, publication dates, DOI, and PDF URL for one or more arXiv IDs."
+        },
+        {
+          "name": "search_by_author",
+          "title": "Search arXiv preprints by author",
+          "description": "Search arXiv preprints written by a specific author, sorted by submission date descending by default."
+        },
+        {
+          "name": "search_by_category",
+          "title": "Search arXiv preprints by category",
+          "description": "Browse or keyword-search arXiv preprints within a specific subject category such as cs.AI, q-bio.BM, physics.bio-ph, or quant-ph."
+        },
+        {
+          "name": "get_recent_papers",
+          "title": "Get recent arXiv preprints",
+          "description": "Fetch the most recently submitted or updated arXiv preprints in a subject category (defaults to cs.AI)."
+        }
+      ]
+    },
+    {
+      "repo": "europepmc-life-sciences-mcp",
+      "topic": "Europe PMC biomedical literature, full article details, forward citations, reference lists, and research grant lookups",
+      "name": "Europe PMC Life Sciences",
+      "tagline": "Search Europe PMC biomedical literature, pull article details, trace citations and references, and audit research grants inside Claude or Cursor. No key needed.",
+      "knows": [
+        "Biomedical and life sciences literature search across PubMed, PMC full text, and preprints via EBI Europe PMC.",
+        "Detailed article metadata including PMID, PMCID, DOI, open-access status, abstracts, and citation counts.",
+        "Forward citation graphs, bibliography reference extraction, and biomedical funding grant lookups."
+      ],
+      "sources": "Official EBI Europe PMC REST API on ebi.ac.uk, read live at call time. No key.",
+      "hosted_url": "https://europepmc-life-sciences-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/europepmc-life-sciences-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get Europe PMC article details and citation count for PMID 22745249.",
+        "Search Europe PMC for open-access clinical papers on GLP-1 receptor agonists.",
+        "Find biomedical research grants linked to CRISPR gene editing in Europe PMC."
+      ],
+      "tools": [
+        {
+          "name": "search_literature",
+          "title": "Search Europe PMC literature",
+          "description": "Search over 40 million biomedical and life sciences publications in Europe PMC with optional open-access filtering and sorting."
+        },
+        {
+          "name": "get_article_details",
+          "title": "Get Europe PMC article details",
+          "description": "Retrieve full metadata, abstract, authors, journal details, citation count, and funding grants for a single PMID, PMCID, or DOI."
+        },
+        {
+          "name": "get_citations",
+          "title": "Get citing articles in Europe PMC",
+          "description": "Retrieve publications in Europe PMC that cite a target article identified by PMID or PMCID."
+        },
+        {
+          "name": "get_references",
+          "title": "Get article references in Europe PMC",
+          "description": "Retrieve the bibliography references cited by a target Europe PMC article."
+        },
+        {
+          "name": "search_grants",
+          "title": "Search Europe PMC research grants",
+          "description": "Search grant-funded biomedical publications and extract linked grant IDs and funding agencies from Europe PMC."
+        }
+      ]
+    },
+    {
+      "repo": "pubchem-chemical-compounds-mcp",
+      "topic": "NCBI PubChem chemical compounds, molecular properties, synonyms, molecular formula search, and compound descriptions",
+      "name": "PubChem Chemical Compounds",
+      "tagline": "Look up NCBI PubChem chemical compounds, physicochemical properties, synonyms, and molecular formulas directly inside Claude or Cursor. Free remote MCP, no key.",
+      "knows": [
+        "Compound lookup by common name, IUPAC name, or CID returning molecular formula, weight, SMILES, and InChIKey.",
+        "Physicochemical property tables including XLogP, TPSA, hydrogen bond counts, rotatable bonds, and exact mass.",
+        "Synonym lists, CAS registry aliases, molecular formula search, and curated pharmacology descriptions."
+      ],
+      "sources": "Official NCBI PubChem PUG REST API on pubchem.ncbi.nlm.nih.gov, read live at call time. No key.",
+      "hosted_url": "https://pubchem-chemical-compounds-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/pubchem-chemical-compounds-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Look up aspirin in PubChem and return its CID, molecular formula, weight, and SMILES.",
+        "Pull physicochemical properties and synonyms for caffeine from PubChem.",
+        "Search PubChem compounds matching molecular formula C9H8O4."
+      ],
+      "tools": [
+        {
+          "name": "get_compound_by_name",
+          "title": "Get PubChem compound by name",
+          "description": "Look up a chemical compound in NCBI PubChem by common name, drug name, or IUPAC name and return CID, formula, weight, SMILES, InChIKey, XLogP, and TPSA."
+        },
+        {
+          "name": "get_compound_properties",
+          "title": "Get PubChem compound properties",
+          "description": "Fetch molecular descriptors and physicochemical properties for one or more PubChem Compound IDs (CIDs)."
+        },
+        {
+          "name": "get_compound_synonyms",
+          "title": "Get PubChem compound synonyms",
+          "description": "Retrieve chemical synonyms, CAS registry numbers, UNII codes, and trade names for a PubChem compound by CID or name."
+        },
+        {
+          "name": "search_by_formula",
+          "title": "Search PubChem compounds by formula",
+          "description": "Search PubChem compounds matching a molecular formula (e.g. \"C9H8O4\", \"C8H10N4O2\") and return CIDs with IUPAC names and SMILES."
+        },
+        {
+          "name": "get_compound_description",
+          "title": "Get PubChem compound description",
+          "description": "Retrieve curated scientific descriptions, pharmacology notes, and safety summaries for a PubChem compound by CID or name."
+        }
+      ]
+    },
+    {
+      "repo": "uniprot-protein-biology-mcp",
+      "topic": "UniProtKB protein entries, accession lookups, gene and organism queries, sequence lengths, and biological function annotations",
+      "name": "UniProt Protein Biology",
+      "tagline": "Query UniProtKB protein records, accession entries, gene and organism matches, and curated biological functions inside Claude or Cursor. Free, zero API keys.",
+      "knows": [
+        "Protein search across reviewed Swiss-Prot and unreviewed TrEMBL entries in UniProtKB.",
+        "Accession entry lookup returning protein names, gene symbols, organism taxonomy, sequence length, and mass.",
+        "Gene-level and organism-level filtering plus curated biological function, disease, and subcellular location annotations."
+      ],
+      "sources": "Official UniProtKB REST API on rest.uniprot.org, read live at call time. No key.",
+      "hosted_url": "https://uniprot-protein-biology-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/uniprot-protein-biology-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Fetch the UniProtKB entry and sequence length for human insulin accession P01308.",
+        "Search UniProt for reviewed human proteins associated with gene BRCA1.",
+        "Summarize the curated biological functions for UniProt accession P04637."
+      ],
+      "tools": [
+        {
+          "name": "search_proteins",
+          "title": "Search UniProtKB proteins",
+          "description": "Search UniProtKB protein entries by keyword or UniProt query syntax, with optional NCBI taxonomy ID and reviewed Swiss-Prot filtering."
+        },
+        {
+          "name": "get_protein_entry",
+          "title": "Get UniProtKB protein entry",
+          "description": "Fetch full protein metadata for a UniProtKB accession including protein name, gene symbols, organism, sequence length, mass, diseases, PDB IDs, and optional amino acid sequence."
+        },
+        {
+          "name": "search_by_gene",
+          "title": "Search UniProtKB by gene symbol",
+          "description": "Find UniProtKB protein entries matching an exact gene symbol, defaulting to manually reviewed Swiss-Prot entries."
+        },
+        {
+          "name": "search_by_organism",
+          "title": "Search UniProtKB by organism",
+          "description": "Search UniProtKB proteins for a specific organism identified by scientific name or NCBI taxonomy ID."
+        },
+        {
+          "name": "get_protein_functions",
+          "title": "Get UniProtKB protein functions",
+          "description": "Extract curated biological functions, catalytic activity, pathways, subunit interactions, tissue specificity, subcellular locations, disease associations, and GO terms for a UniProt accession."
+        }
+      ]
+    },
+    {
+      "repo": "fdic-bank-failures-institutions-mcp",
+      "topic": "FDIC BankFind insured institutions, quarterly Call Report financials, failed bank records, branch locations, and charter history",
+      "name": "FDIC Bank Failures & Institutions",
+      "tagline": "Audit FDIC-insured banks, pull Call Report financials, screen historical bank failures, and inspect branch networks inside Claude or Cursor. No API key needed.",
+      "knows": [
+        "US FDIC-insured institution search by name, CERT number, state, city, or active status.",
+        "Quarterly Call Report financial snapshots covering total assets, deposits, equity capital, net income, ROA, and ROE.",
+        "Historical FDIC failed bank records, acquiring institutions, branch office locations, and merger or charter history."
+      ],
+      "sources": "Official FDIC BankFind Suite API on api.fdic.gov, read live at call time. No key.",
+      "hosted_url": "https://fdic-bank-failures-institutions-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/fdic-bank-failures-institutions-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Search FDIC institutions for JPMorgan Chase Bank and return its CERT number and total assets.",
+        "List the most recent US bank failures recorded in the FDIC BankFind database.",
+        "Pull quarterly Call Report financials and charter history for FDIC CERT 628."
+      ],
+      "tools": [
+        {
+          "name": "search_institutions",
+          "title": "Search FDIC-insured U.S. banks",
+          "description": "Search FDIC-insured U.S. banks and thrifts sorted by total assets descending. Filter by institution name, FDIC CERT number, state, city, active status, or minimum asset size (in thousands of USD)."
+        },
+        {
+          "name": "get_bank_financials",
+          "title": "Get FDIC quarterly bank financials",
+          "description": "Retrieve quarterly Call Report / Statistics on Depository Institutions (SDI) financial metrics for a U.S. bank by FDIC CERT number, sorted newest quarter first."
+        },
+        {
+          "name": "search_bank_failures",
+          "title": "Search FDIC failed banks list",
+          "description": "Search historical and recent U.S. bank failures tracked by the FDIC, sorted by failure date descending. Returns total assets, deposits, estimated DIF cost, and resolution type."
+        },
+        {
+          "name": "get_branch_locations",
+          "title": "Get FDIC bank branch locations",
+          "description": "Look up physical branch offices and main offices of FDIC-insured institutions by CERT number, institution name, state, city, or 5-digit ZIP code."
+        },
+        {
+          "name": "get_institution_history",
+          "title": "Get FDIC bank structural history",
+          "description": "Fetch structural change events (mergers, acquisitions, charter changes, name changes, and reorganizations) for an FDIC-insured bank by CERT number or name."
+        }
+      ]
+    },
+    {
+      "repo": "cfpb-consumer-complaints-mcp",
+      "topic": "CFPB consumer financial complaints, company compliance breakdowns, trend aggregations, single-ID lookups, and product-state filters",
+      "name": "CFPB Consumer Complaints",
+      "tagline": "Search the CFPB Consumer Complaint Database, benchmark company compliance, and analyze complaint trends by product and state inside Claude or Cursor. No key.",
+      "knows": [
+        "Full-text and structured search across millions of CFPB consumer financial complaints.",
+        "Company-level complaint breakdowns covering product categories, issue types, timely response rates, and resolutions.",
+        "Time-series trend aggregations, single complaint ID lookups, and state-by-product risk screening."
+      ],
+      "sources": "Official CFPB Consumer Complaint Database API on consumerfinance.gov, read live at call time. No key.",
+      "hosted_url": "https://cfpb-consumer-complaints-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/cfpb-consumer-complaints-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Search CFPB complaints for mortgage servicing issues filed in 2026.",
+        "Get complaint trends for credit cards in California from the CFPB database.",
+        "Pull a company compliance breakdown for Wells Fargo complaints on CFPB."
+      ],
+      "tools": [
+        {
+          "name": "search_complaints",
+          "title": "Search CFPB consumer complaints",
+          "description": "Full-text search over the official CFPB Consumer Complaint Database. Filter by search term, company, product, state, date range, or whether a consumer narrative is present."
+        },
+        {
+          "name": "get_company_complaints",
+          "title": "Get CFPB complaints for a company",
+          "description": "Retrieve recent CFPB complaints and top product, issue, and timely-response aggregations for a specific financial institution or lender."
+        },
+        {
+          "name": "get_complaint_trends",
+          "title": "Get CFPB complaint trend aggregations",
+          "description": "Compute aggregate CFPB complaint counts grouped by product, issue, company, company response, timely response, and submission channel for any filter combination."
+        },
+        {
+          "name": "get_complaint_by_id",
+          "title": "Get CFPB complaint record by ID",
+          "description": "Look up a single public CFPB consumer complaint by its numeric complaint ID, returning full metadata and untruncated consumer narrative if published."
+        },
+        {
+          "name": "search_by_product_state",
+          "title": "Search CFPB complaints by product and state",
+          "description": "Filter CFPB consumer complaints by financial product category and 2-letter U.S. state code, returning matching complaints plus top companies and issues."
+        }
+      ]
+    },
+    {
+      "repo": "imf-global-macro-datamapper-mcp",
+      "topic": "IMF DataMapper macroeconomic indicators, World Economic Outlook forecasts, country macro snapshots, and cross-country comparisons",
+      "name": "IMF Global Macro DataMapper",
+      "tagline": "Query IMF DataMapper indicators, World Economic Outlook GDP and inflation forecasts, and cross-country macro snapshots inside Claude or Cursor. Free, no API key.",
+      "knows": [
+        "Discovery of official IMF DataMapper indicator codes and ISO country or regional group codes.",
+        "Annual World Economic Outlook historical series and multi-year forecasts for real GDP growth, inflation, debt, and current account balances.",
+        "Five-indicator country macro snapshots and side-by-side multi-country comparisons."
+      ],
+      "sources": "Official IMF DataMapper API v1 on imf.org, read live at call time. No key.",
+      "hosted_url": "https://imf-global-macro-datamapper-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/imf-global-macro-datamapper-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get IMF real GDP growth forecasts (NGDP_RPCH) for USA from 2024 to 2027.",
+        "Compare 2025 IMF GDP growth across USA, DEU, IND, and JPN.",
+        "Pull a five-indicator IMF macroeconomic snapshot for Germany."
+      ],
+      "tools": [
+        {
+          "name": "list_indicators",
+          "title": "List IMF DataMapper indicators",
+          "description": "List or search official IMF DataMapper macroeconomic indicator codes (such as NGDP_RPCH, PCPIPCH, LUR, GGXWDG_NGDP, BCA_NGDPD) with labels and units."
+        },
+        {
+          "name": "get_indicator_data",
+          "title": "Get IMF indicator time series",
+          "description": "Fetch annual historical observations and IMF World Economic Outlook projections for a single indicator and ISO-3 country or region code."
+        },
+        {
+          "name": "get_country_macro_snapshot",
+          "title": "Get IMF country macro snapshot",
+          "description": "Fetch a five-indicator IMF World Economic Outlook macro dashboard (Real GDP growth, CPI inflation, unemployment rate, government gross debt % GDP, and current account balance % GDP) for one economy."
+        },
+        {
+          "name": "compare_countries",
+          "title": "Compare countries on an IMF indicator",
+          "description": "Compare 2 to 15 economies side-by-side on any IMF DataMapper macroeconomic indicator across a single year or year range, ranked descending by latest value."
+        },
+        {
+          "name": "list_countries",
+          "title": "List IMF DataMapper country codes",
+          "description": "List or search official ISO-3 country codes and IMF economic group identifiers supported by the IMF DataMapper API."
+        }
+      ]
+    },
+    {
+      "repo": "eurostat-eu-macro-statistics-mcp",
+      "topic": "Eurostat EU HICP inflation, quarterly GDP growth, monthly unemployment, government debt ratios, and custom JSON-stat dataset queries",
+      "name": "Eurostat EU Macro Statistics",
+      "tagline": "Pull official Eurostat HICP inflation, quarterly EU GDP growth, unemployment, and sovereign debt ratios directly inside Claude or Cursor. Zero API keys.",
+      "knows": [
+        "Euro area and EU member state HICP inflation rates decoded live from Eurostat JSON-stat 2.0 cubes.",
+        "Quarterly GDP growth rates, monthly harmonized unemployment rates, and general government debt-to-GDP ratios.",
+        "Flexible custom Eurostat dataset queries for specialized European macroeconomic and industry series."
+      ],
+      "sources": "Official Eurostat Dissemination Statistics 1.0 API on ec.europa.eu, read live at call time. No key.",
+      "hosted_url": "https://eurostat-eu-macro-statistics-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/eurostat-eu-macro-statistics-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Check the latest Euro area (EA20) HICP inflation rate from Eurostat.",
+        "Pull monthly EU27 unemployment trends for the last 6 months from Eurostat.",
+        "Compare general government debt-to-GDP ratios for France, Germany, and Italy in Eurostat."
+      ],
+      "tools": [
+        {
+          "name": "get_eu_inflation_hicp",
+          "title": "Get Eurostat HICP inflation rate",
+          "description": "Fetch monthly Harmonised Index of Consumer Prices (HICP) annual rate of change from Eurostat dataset prc_hicp_manr for Euro Area (EA20), EU-27 (EU27_2020), or individual countries (DE, FR, ES, IT, NL, PL)."
+        },
+        {
+          "name": "get_eu_gdp_growth",
+          "title": "Get Eurostat quarterly real GDP growth",
+          "description": "Retrieve quarterly seasonally and calendar adjusted real GDP percentage change from Eurostat dataset namq_10_gdp."
+        },
+        {
+          "name": "get_eu_unemployment",
+          "title": "Get Eurostat monthly unemployment rate",
+          "description": "Query monthly seasonally adjusted unemployment rate (% of active population) from Eurostat dataset une_rt_m by geography, sex, and age bracket."
+        },
+        {
+          "name": "get_eu_government_debt",
+          "title": "Get Eurostat general government debt (% GDP)",
+          "description": "Retrieve annual consolidated general government gross debt as a percentage of GDP from Eurostat dataset gov_10dd_edpt1."
+        },
+        {
+          "name": "query_eurostat_dataset",
+          "title": "Query any Eurostat Statistics 1.0 dataset",
+          "description": "Run a custom read-only query against any public Eurostat Dissemination Statistics 1.0 dataset code with dimension filters, returning decoded JSON-stat 2.0 observations."
+        }
+      ]
+    },
+    {
+      "repo": "ietf-rfc-internet-standards-mcp",
+      "topic": "IETF RFC internet standards, Datatracker document metadata, active Internet-Drafts, working group documents, and recent RFC releases",
+      "name": "IETF RFC Internet Standards",
+      "tagline": "Search IETF RFC standards, inspect Datatracker metadata, track active Internet-Drafts, and audit working group specs inside Claude or Cursor. Free, no API key.",
+      "knows": [
+        "Full search across published IETF RFCs by keyword, protocol name, or standards track level.",
+        "Exact RFC metadata lookup returning title, abstract, standards status, page count, publication date, and Datatracker URL.",
+        "Active Internet-Draft tracking, IETF working group document rosters, and recently published RFC listings."
+      ],
+      "sources": "Official IETF Datatracker REST API on datatracker.ietf.org, read live at call time. No key.",
+      "hosted_url": "https://ietf-rfc-internet-standards-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ietf-rfc-internet-standards-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the IETF Datatracker details and standards status for RFC 9110.",
+        "Search active IETF Internet-Drafts related to OAuth 2.1 or TLS.",
+        "List the 10 most recently published IETF RFCs."
+      ],
+      "tools": [
+        {
+          "name": "search_rfcs",
+          "title": "Search published IETF RFCs",
+          "description": "Search published IETF RFCs by title keyword with optional standards level (std, ps, bcp, inf, exp, hist, ds) and stream (ietf, irtf, ise, iab, editorial) filters."
+        },
+        {
+          "name": "get_rfc_details",
+          "title": "Get RFC metadata and abstract",
+          "description": "Fetch full IETF Datatracker metadata for a specific RFC by number (such as \"9110\", \"RFC 9110\", or \"rfc9110\"), including title, abstract, standards level, pages, keywords, and RFC Editor URL."
+        },
+        {
+          "name": "search_internet_drafts",
+          "title": "Search IETF Internet-Drafts",
+          "description": "Search IETF Internet-Drafts by title keyword and optional draft name fragment, sorted newest first with revision numbers, expiration timestamps, and abstracts."
+        },
+        {
+          "name": "get_working_group_docs",
+          "title": "List IETF Working Group documents",
+          "description": "Retrieve RFCs, Internet-Drafts, or all documents published by an IETF Working Group identified by its acronym (e.g. \"httpbis\", \"tls\", \"oauth\", \"quic\")."
+        },
+        {
+          "name": "list_recent_rfcs",
+          "title": "List recently published RFCs",
+          "description": "List the most recently published IETF RFCs ordered newest first, with optional filters for publication stream or standards track level."
+        }
+      ]
+    },
+    {
+      "repo": "pypi-package-metadata-releases-mcp",
+      "topic": "PyPI Python package metadata, release history, download statistics, Python version requirements, and dependency trees",
+      "name": "PyPI Package Metadata & Releases",
+      "tagline": "Inspect PyPI package metadata, release timelines, pypistats download counts, Python version constraints, and dependencies inside Claude or Cursor. No key.",
+      "knows": [
+        "Live PyPI package metadata including latest version, license, classifiers, maintainers, and project URLs.",
+        "Complete release version timelines, yanked release flags, and `requires_python` compatibility checks.",
+        "Recent daily, weekly, and monthly download volume from pypistats plus declared runtime and optional dependencies."
+      ],
+      "sources": "Official PyPI JSON API on pypi.org and pypistats.org, read live at call time. No key.",
+      "hosted_url": "https://pypi-package-metadata-releases-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/pypi-package-metadata-releases-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get PyPI metadata, latest version, and Python version requirement for requests.",
+        "Check last-week and last-month download statistics for fastapi on PyPI.",
+        "List the declared dependencies for pydantic on PyPI."
+      ],
+      "tools": [
+        {
+          "name": "get_package_metadata",
+          "title": "Get PyPI package metadata",
+          "description": "Look up a Python package on PyPI (pypi.org) to inspect its latest version, summary, author, license, requires_python constraint, total releases, project URLs, and classifiers."
+        },
+        {
+          "name": "get_release_history",
+          "title": "Get PyPI release history",
+          "description": "Retrieve chronological release versions for a PyPI package ordered newest first, including upload timestamps, file counts, wheel and sdist flags, yanked status, and requires_python."
+        },
+        {
+          "name": "get_download_stats",
+          "title": "Get PyPI download statistics",
+          "description": "Fetch recent last-day, last-week, and last-month download counts for a Python package from pypistats.org."
+        },
+        {
+          "name": "check_python_requires",
+          "title": "Check Python version compatibility",
+          "description": "Inspect a PyPI package requires_python specifier and declared Python classifiers, and optionally test whether a target Python version (such as \"3.11\" or \"3.12\") satisfies the constraint."
+        },
+        {
+          "name": "get_package_dependencies",
+          "title": "Get PyPI package dependencies",
+          "description": "Parse requires_dist metadata for the latest or a specific version of a PyPI package, separating core runtime dependencies from optional extra groups."
+        }
+      ]
+    },
+    {
+      "repo": "npm-registry-package-analytics-mcp",
+      "topic": "npm registry package metadata, weekly download counts, custom download ranges, package search, and deprecation audits",
+      "name": "npm Registry Package Analytics",
+      "tagline": "Audit npm package metadata, weekly downloads, multi-month trends, and deprecation notices for scoped or unscoped packages inside Claude or Cursor. No API key.",
+      "knows": [
+        "Live npm registry metadata for scoped and unscoped packages including dist-tags, licenses, maintainers, and version counts.",
+        "Weekly download counts and custom date-range download analytics directly from api.npmjs.org.",
+        "Registry keyword search plus automated deprecation checks across package versions."
+      ],
+      "sources": "Official npm Registry API on registry.npmjs.org and api.npmjs.org, read live at call time. No key.",
+      "hosted_url": "https://npm-registry-package-analytics-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/npm-registry-package-analytics-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get npm package metadata and weekly download counts for express.",
+        "Check deprecation status across recent versions of request on npm.",
+        "Pull the 30-day download range for @modelcontextprotocol/sdk on npm."
+      ],
+      "tools": [
+        {
+          "name": "get_npm_package",
+          "title": "Get npm package metadata",
+          "description": "Look up an npm package (scoped or unscoped) on registry.npmjs.org for its latest version, dist-tags, license, maintainers, Node engine requirements, direct dependencies, and unpacked size."
+        },
+        {
+          "name": "get_weekly_downloads",
+          "title": "Get npm download count",
+          "description": "Fetch total npm downloads for a package from api.npmjs.org over \"last-week\" (default), \"last-day\", or \"last-month\"."
+        },
+        {
+          "name": "get_download_range",
+          "title": "Get daily npm download range",
+          "description": "Retrieve a day-by-day npm download series for a package with total downloads, daily average, and peak day."
+        },
+        {
+          "name": "search_npm_packages",
+          "title": "Search npm registry packages",
+          "description": "Search registry.npmjs.org by keyword and return matching packages with latest versions, descriptions, publishers, weekly downloads, and dependent counts."
+        },
+        {
+          "name": "check_package_deprecations",
+          "title": "Check npm package deprecations",
+          "description": "Audit an npm package across its dist-tags and version history to see whether the latest release or older versions carry deprecation warnings."
+        }
+      ]
+    },
+    {
+      "repo": "crates-io-rust-ecosystem-mcp",
+      "topic": "crates.io Rust crate search, crate details, version history, dependency manifests, and reverse dependent counts",
+      "name": "crates.io Rust Packages",
+      "tagline": "Search crates.io Rust packages, inspect versions and MSRV metadata, audit dependencies, and trace reverse dependents inside Claude or Cursor. Free, no API key.",
+      "knows": [
+        "Rust crate search by keyword or category sorted by downloads, relevance, or recent updates.",
+        "Full crate details, release version histories, yank flags, SPDX licenses, and download totals.",
+        "Direct dependency manifests and reverse dependent counts to gauge community adoption."
+      ],
+      "sources": "Official crates.io API v1 on crates.io, read live at call time. No key.",
+      "hosted_url": "https://crates-io-rust-ecosystem-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/crates-io-rust-ecosystem-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get crates.io details, total downloads, and latest version for serde.",
+        "List the top reverse dependents for tokio on crates.io.",
+        "Check dependencies for reqwest version 0.12 on crates.io."
+      ],
+      "tools": [
+        {
+          "name": "search_crates",
+          "title": "Search Rust crates on crates.io",
+          "description": "Search crates.io by keyword with optional sort order (\"relevance\", \"downloads\", \"recent-downloads\", \"recent-updates\", or \"new\")."
+        },
+        {
+          "name": "get_crate_details",
+          "title": "Get Rust crate metadata",
+          "description": "Look up a Rust crate on crates.io for its description, total and recent downloads, max stable version, license, MSRV (rust_version), homepage, docs.rs link, and repository."
+        },
+        {
+          "name": "get_crate_versions",
+          "title": "Get Rust crate version history",
+          "description": "List release versions for a Rust crate with semver numbers, publish timestamps, download counts, license, MSRV, crate size, and yanked status."
+        },
+        {
+          "name": "get_crate_dependencies",
+          "title": "Get Rust crate dependencies",
+          "description": "Retrieve Cargo dependencies (normal, dev, and build) for a specific crate version or the latest stable release if version is omitted."
+        },
+        {
+          "name": "get_reverse_dependencies",
+          "title": "Get Rust crate reverse dependencies",
+          "description": "Retrieve total reverse dependency count and top crates on crates.io that depend on the specified Rust crate."
+        }
+      ]
+    },
+    {
+      "repo": "usgs-earthquakes-water-hazards-mcp",
+      "topic": "USGS earthquake event search, significant seismic feeds, event details, live NWIS streamflow gauges, and state water monitoring sites",
+      "name": "USGS Earthquakes & Water Hazards",
+      "tagline": "Monitor live USGS earthquake feeds, seismic event details, and real-time NWIS streamflow gauges across US states inside Claude or Cursor. Free, no API key.",
+      "knows": [
+        "Global and regional earthquake event search filtered by magnitude, date window, and bounding radius.",
+        "Significant seismic feed tracking and detailed USGS event metadata including depth, tsunami alerts, and felt reports.",
+        "Real-time USGS NWIS river discharge and gauge height readings plus state-level water site discovery."
+      ],
+      "sources": "Official USGS Earthquake Hazards and NWIS Water Services APIs on usgs.gov, read live at call time. No key.",
+      "hosted_url": "https://usgs-earthquakes-water-hazards-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/usgs-earthquakes-water-hazards-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Search USGS earthquakes of magnitude 5.0 or higher over the past 7 days.",
+        "Get the live streamflow discharge for Potomac River USGS gauge 01646500.",
+        "List active USGS water monitoring sites in Colorado."
+      ],
+      "tools": [
+        {
+          "name": "search_earthquakes",
+          "title": "Search USGS earthquake catalog",
+          "description": "Query the USGS FDSN earthquake catalog by magnitude range, date window, geographic radius, PAGER alert level, and sort order."
+        },
+        {
+          "name": "get_significant_earthquakes",
+          "title": "Get significant USGS earthquakes",
+          "description": "Retrieve the USGS significant earthquake summary feed (combining magnitude, PAGER alert, and felt reports) for the past hour, day, week, or month."
+        },
+        {
+          "name": "get_earthquake_details",
+          "title": "Get USGS earthquake event details",
+          "description": "Fetch detailed GeoJSON metadata, shaking intensity (MMI/CDI), RMS, azimuthal gap, and USGS product list for a single earthquake event ID."
+        },
+        {
+          "name": "get_streamflow_gauge",
+          "title": "Get USGS NWIS streamflow gauge readings",
+          "description": "Fetch live instantaneous streamflow discharge (00060, ft3/s), gage height (00065, ft), or water temperature (00010, C) from USGS NWIS for one or more site numbers."
+        },
+        {
+          "name": "search_state_water_sites",
+          "title": "Search active USGS stream gauge sites by state",
+          "description": "List active USGS real-time stream gauge stations in a US state or territory, with optional substring filter on river or station name."
+        }
+      ]
+    },
+    {
+      "repo": "nws-noaa-weather-alerts-mcp",
+      "topic": "NOAA National Weather Service active alerts, point forecasts, hourly forecasts, station observations, and state alert summaries",
+      "name": "NWS NOAA Weather Alerts",
+      "tagline": "Query live NOAA National Weather Service severe alerts, point and hourly forecasts, and airport station observations inside Claude or Cursor. Free, zero API keys.",
+      "knows": [
+        "Live US severe weather warnings, watches, and advisories filtered by state, severity, or event type.",
+        "Official NWS 7-day point forecasts and hour-by-hour weather grids for any US latitude and longitude.",
+        "Real-time surface weather station observations and nationwide state-by-state alert rollups."
+      ],
+      "sources": "Official NOAA National Weather Service API on api.weather.gov, read live at call time. No key.",
+      "hosted_url": "https://nws-noaa-weather-alerts-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nws-noaa-weather-alerts-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the current NWS active weather alert summary across all US states.",
+        "Fetch the official NOAA point forecast for Washington DC (38.9072, -77.0369).",
+        "Check the latest NWS station observation at KDCA."
+      ],
+      "tools": [
+        {
+          "name": "get_active_alerts",
+          "title": "Get active NWS weather alerts",
+          "description": "Retrieve currently active National Weather Service alerts (warnings, watches, advisories) filtered by US state/area, point coordinate, severity, urgency, or event name."
+        },
+        {
+          "name": "get_point_forecast",
+          "title": "Get NWS 7-day point forecast",
+          "description": "Resolve a US latitude/longitude via api.weather.gov/points and fetch the official 7-day NWS period forecast."
+        },
+        {
+          "name": "get_hourly_forecast",
+          "title": "Get NWS hourly weather forecast",
+          "description": "Resolve a US latitude/longitude via api.weather.gov/points and fetch the official NWS hourly temperature, precipitation probability, humidity, and wind forecast."
+        },
+        {
+          "name": "get_station_observations",
+          "title": "Get latest NWS station observations",
+          "description": "Fetch the latest METAR/surface weather observation (temperature, dewpoint, humidity, wind, pressure, visibility) for an ICAO station ID or nearest station to a coordinate."
+        },
+        {
+          "name": "get_alert_summary_by_state",
+          "title": "Get NWS active alert summary by state",
+          "description": "Retrieve nationwide active NWS weather alert counts across land, marine, regions, and states, or query the exact count for a specific state."
+        }
+      ]
+    },
+    {
+      "repo": "open-meteo-climate-solar-energy-mcp",
+      "topic": "Open-Meteo solar irradiance forecasts, wind energy forecasts, air quality indices, weather forecasts, and historical climate archives",
+      "name": "Open-Meteo Climate & Solar Energy",
+      "tagline": "Pull Open-Meteo solar irradiance (GHI/DNI), hub-height wind forecasts, air quality indices, and historical weather archives inside Claude or Cursor. No API key.",
+      "knows": [
+        "Hourly and daily solar irradiance forecasts (GHI, DNI, diffuse radiation) for photovoltaic yield modeling.",
+        "Hub-height wind speed and energy forecasts plus global 7-day weather forecasts at any coordinate.",
+        "US and European Air Quality Index (AQI, PM2.5, PM10, ozone) and multi-decade historical climate archives."
+      ],
+      "sources": "Official Open-Meteo Forecast, Air Quality, and Archive APIs on open-meteo.com, read live at call time. No key.",
+      "hosted_url": "https://open-meteo-climate-solar-energy-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/open-meteo-climate-solar-energy-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Get the 3-day solar irradiance forecast for Phoenix (33.4484, -112.0740).",
+        "Check the current US Air Quality Index and PM2.5 level in Berlin (52.52, 13.405).",
+        "Pull hub-height wind energy forecasts for offshore North Sea coordinates."
+      ],
+      "tools": [
+        {
+          "name": "get_solar_irradiance_forecast",
+          "title": "Get solar irradiance forecast (GHI/DNI)",
+          "description": "Fetch hourly global horizontal irradiance (GHI), direct radiation, diffuse radiation, direct normal irradiance (DNI), and daily sunshine duration for solar PV forecasting."
+        },
+        {
+          "name": "get_weather_forecast",
+          "title": "Get global weather forecast",
+          "description": "Retrieve current weather conditions and daily temperature, precipitation, and wind forecasts for any global coordinate."
+        },
+        {
+          "name": "get_air_quality_index",
+          "title": "Get air quality index and pollutants",
+          "description": "Fetch current and 24-hour forecast US AQI, European AQI, PM2.5, PM10, ozone, NO2, SO2, CO, and UV index from Open-Meteo Air Quality API."
+        },
+        {
+          "name": "get_historical_weather",
+          "title": "Get ERA5 historical weather archive",
+          "description": "Retrieve historical daily weather (temperature max/min/mean, precipitation, solar radiation, wind max) from the Open-Meteo ERA5 archive."
+        },
+        {
+          "name": "get_wind_energy_forecast",
+          "title": "Get hub-height wind energy forecast",
+          "description": "Fetch hourly wind speeds at 10m, 80m, 120m, and 180m turbine hub heights in m/s, wind directions, gusts, and computed 80m wind power density (W/m2)."
+        }
+      ]
+    },
+    {
+      "repo": "gbif-biodiversity-esg-species-mcp",
+      "topic": "GBIF global species taxonomy, IUCN Red List conservation status, georeferenced occurrences, country biodiversity stats, and ESG datasets",
+      "name": "GBIF Biodiversity & ESG Species",
+      "tagline": "Screen GBIF species taxonomy, IUCN Red List status, georeferenced occurrences, and country biodiversity stats for TNFD and ESG audits inside Claude or Cursor.",
+      "knows": [
+        "Global species taxonomy search and canonical taxon profile lookups with IUCN Red List conservation status.",
+        "Georeferenced biodiversity occurrence records filtered by taxon, country, or coordinate bounding box.",
+        "Country-level biodiversity occurrence statistics and published ecological dataset discovery for ESG and TNFD reporting."
+      ],
+      "sources": "Official Global Biodiversity Information Facility API v1 on api.gbif.org, read live at call time. No key.",
+      "hosted_url": "https://gbif-biodiversity-esg-species-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/gbif-biodiversity-esg-species-mcp",
+      "npm": null,
+      "tools_checked": "2026-12-03",
+      "added": "2026-12-03",
+      "money_site": null,
+      "prompts": [
+        "Look up the GBIF species profile and IUCN Red List status for Panthera leo.",
+        "Get country biodiversity occurrence statistics for Costa Rica (CR) from GBIF.",
+        "Search GBIF georeferenced occurrences of threatened species in Brazil."
+      ],
+      "tools": [
+        {
+          "name": "search_species",
+          "title": "Search GBIF species taxonomy",
+          "description": "Search the GBIF Backbone Taxonomy by scientific or common name, returning taxon keys, rank, taxonomic status, and full hierarchy."
+        },
+        {
+          "name": "get_species_profile",
+          "title": "Get GBIF species profile and IUCN status",
+          "description": "Retrieve full taxonomic classification, vernacular names, and IUCN Red List threat category for a GBIF taxon key."
+        },
+        {
+          "name": "search_occurrences",
+          "title": "Search GBIF biodiversity occurrences",
+          "description": "Search georeferenced species occurrence records across GBIF by taxon key, scientific name, ISO country code, year, and basis of record."
+        },
+        {
+          "name": "get_country_biodiversity_stats",
+          "title": "Get country-level GBIF biodiversity stats",
+          "description": "Fetch total GBIF occurrence counts and faceted breakdowns by kingdom, basis of record, and IUCN Red List category for a country."
+        },
+        {
+          "name": "search_datasets",
+          "title": "Search GBIF biodiversity datasets",
+          "description": "Search GBIF published biodiversity datasets, checklists, and sampling event studies by keyword, type, or publishing country."
         }
       ]
     }
