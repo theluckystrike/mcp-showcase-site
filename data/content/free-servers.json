@@ -9978,6 +9978,1296 @@
       ],
       "tools_checked": "2026-12-04",
       "added": "2026-12-04"
+    },
+    {
+      "repo": "openfda-device-510k-clearances-mcp",
+      "topic": "OpenFDA Device 510(k) Clearances",
+      "name": "OpenFDA Device 510(k) Clearances",
+      "tagline": "Live FDA 510(k) premarket medical device clearances, applicants, decision dates, and product code histories.",
+      "knows": [
+        "FDA 510(k) premarket medical device clearances and K-number filings",
+        "Applicant portfolios across Traditional, Special, and Abbreviated pathways",
+        "Product code predicate histories and advisory committee statistics",
+        "Decision dates, clearance codes, device classes, and 21 CFR links"
+      ],
+      "sources": "Official public API at https://api.fda.gov/device/510k.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-device-510k-clearances-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-device-510k-clearances-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Aggregate the top 10 medical device applicants by FDA 510(k) clearance volume.",
+        "Look up FDA 510(k) clearance details for K900571 including decision date and product code.",
+        "Search recent FDA 510(k) clearances for radiology AI software under product code QAS."
+      ],
+      "tools": [
+        {
+          "name": "search_510k_clearances",
+          "title": "Search FDA 510(k) medical device clearances",
+          "description": "Search OpenFDA 510(k) premarket notification clearances by device name, applicant, product code, advisory committee, or decision date window."
+        },
+        {
+          "name": "get_510k_by_k_number",
+          "title": "Get FDA 510(k) clearance by K-number",
+          "description": "Fetch full FDA 510(k) premarket clearance metadata including applicant, decision date, clearance type, product code, and CFR regulation by K-number."
+        },
+        {
+          "name": "get_510k_stats",
+          "title": "Get FDA 510(k) clearance statistics",
+          "description": "Aggregate FDA 510(k) premarket clearance counts grouped by applicant, advisory committee, product code, or decision code."
+        },
+        {
+          "name": "search_510k_by_applicant",
+          "title": "Search FDA 510(k) clearances by applicant",
+          "description": "Search FDA 510(k) medical device clearances submitted by a specific manufacturer or applicant, with optional clearance type and product code filters."
+        },
+        {
+          "name": "search_510k_by_product_code",
+          "title": "Search FDA 510(k) clearances by product code",
+          "description": "Retrieve FDA 510(k) clearances and predicate device candidates for a specific 3-letter FDA product code with optional decision date filtering."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "openfda-device-pma-approvals-mcp",
+      "topic": "OpenFDA Device PMA Approvals",
+      "name": "OpenFDA Device PMA Approvals",
+      "tagline": "Live FDA Class III PMA medical device approvals, post-approval supplements, and advisory committee filings.",
+      "knows": [
+        "FDA Class III Premarket Approval (PMA) medical device filings and trade names",
+        "Post-approval supplement tracks including 30-Day Notice and 180-Day Track",
+        "Advisory committee review portfolios and expedited review flags",
+        "Approval order statements, decision dates, and applicant volume stats"
+      ],
+      "sources": "Official public API at https://api.fda.gov/device/pma.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-device-pma-approvals-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-device-pma-approvals-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Aggregate the top 10 medical device companies by FDA Class III PMA approvals.",
+        "Retrieve approval and supplement records for FDA PMA number P090003.",
+        "List expedited FDA Class III PMA approvals reviewed by the Cardiovascular advisory committee."
+      ],
+      "tools": [
+        {
+          "name": "search_pma_approvals",
+          "title": "Search FDA Class III PMA medical device approvals",
+          "description": "Search OpenFDA Class III Premarket Approval (PMA) filings by trade name, generic device name, applicant, product code, or advisory committee."
+        },
+        {
+          "name": "get_pma_by_number",
+          "title": "Get FDA PMA approval by PMA number",
+          "description": "Fetch FDA Class III PMA original approval and supplement history including approval order statements and decision dates by PMA number."
+        },
+        {
+          "name": "get_pma_stats",
+          "title": "Get FDA PMA approval statistics",
+          "description": "Aggregate FDA Class III PMA approval counts grouped by applicant, advisory committee, supplement type, or FDA product code."
+        },
+        {
+          "name": "search_pma_supplements",
+          "title": "Search FDA PMA post-approval supplements",
+          "description": "Filter FDA PMA post-approval supplements by supplement review track (e.g. \"30-Day Notice\", \"Normal 180 Day Track\", \"Real-Time Process\") and optional query."
+        },
+        {
+          "name": "search_pma_by_advisory_committee",
+          "title": "Search FDA PMA approvals by advisory committee",
+          "description": "List FDA Class III PMA medical device approvals reviewed by a specific medical advisory committee, optionally restricted to expedited reviews."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "openfda-device-recalls-enforcement-mcp",
+      "topic": "OpenFDA Device Recalls Enforcement",
+      "name": "OpenFDA Device Recalls Enforcement",
+      "tagline": "Live FDA medical device recall notices, root cause categories, recalling firms, and 510(k) recall links.",
+      "knows": [
+        "FDA medical device recall notices, corrective actions, and distribution patterns",
+        "FDA root cause categories such as Device Design, Software design, and Process Control",
+        "Recalling firm, recall status, product code, and device class aggregations",
+        "Recall traceability linked to 510(k) K-numbers and product codes"
+      ],
+      "sources": "Official public API at https://api.fda.gov/device/recall.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-device-recalls-enforcement-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-device-recalls-enforcement-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Aggregate FDA medical device recall counts by root cause category.",
+        "Search FDA medical device recalls attributed to Software design root causes.",
+        "Trace FDA medical device recalls linked to 510(k) clearance K020436."
+      ],
+      "tools": [
+        {
+          "name": "search_device_recalls",
+          "title": "Search FDA medical device recalls",
+          "description": "Search OpenFDA medical device recall notices by product description, recalling firm, recall reason, recall status, or FDA device class."
+        },
+        {
+          "name": "get_device_recall_by_number",
+          "title": "Get FDA medical device recall by number",
+          "description": "Fetch full FDA medical device recall details, corrective action, root cause, distribution pattern, and K-numbers by product RES or RES event number."
+        },
+        {
+          "name": "get_device_recall_stats",
+          "title": "Get FDA medical device recall statistics",
+          "description": "Aggregate FDA medical device recall counts grouped by recalling firm, root cause, recall status, product code, or device class."
+        },
+        {
+          "name": "search_recalls_by_root_cause",
+          "title": "Search FDA device recalls by root cause",
+          "description": "Filter FDA medical device recalls by FDA root cause category (e.g. \"Device Design\", \"Software design\", \"Process Control\") and optional device/firm query."
+        },
+        {
+          "name": "search_recalls_by_k_number",
+          "title": "Trace FDA device recalls by 510(k) K-number or product code",
+          "description": "Trace FDA medical device recalls linked to a specific 510(k) K-number or 3-letter FDA product code."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "openfda-device-classification-mcp",
+      "topic": "OpenFDA Device Classification",
+      "name": "OpenFDA Device Classification",
+      "tagline": "Live FDA medical device Class I, II, and III regulatory codes, 21 CFR sections, and review panels.",
+      "knows": [
+        "FDA Class I, II, and III medical device product codes and definitions",
+        "21 CFR regulation number reverse lookups and submission pathway flags",
+        "2-letter FDA review panel listings and medical specialty statistics",
+        "Implant, life-sustaining, GMP exemption, and third-party review indicators"
+      ],
+      "sources": "Official public API at https://api.fda.gov/device/classification.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-device-classification-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-device-classification-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Look up the FDA device class, 21 CFR section, and submission pathway for product code HXZ.",
+        "Find all FDA medical device product codes regulated under 21 CFR 888.4540.",
+        "List Class III implantable medical devices under FDA review panel CV."
+      ],
+      "tools": [
+        {
+          "name": "search_device_classifications",
+          "title": "Search FDA medical device classifications",
+          "description": "Search OpenFDA medical device classification codes by device name, definition, regulatory class (1, 2, or 3), medical specialty, or implant flag."
+        },
+        {
+          "name": "get_classification_by_product_code",
+          "title": "Get FDA device classification by product code",
+          "description": "Fetch exact FDA regulatory classification, device class, 21 CFR section, review panel, GMP exemption, and submission pathway for a 3-letter product code."
+        },
+        {
+          "name": "search_by_cfr_regulation",
+          "title": "Search FDA device classifications by 21 CFR regulation",
+          "description": "Look up all FDA medical device product codes governed by a specific 21 CFR regulation number (e.g. \"888.4540\", \"870.3610\")."
+        },
+        {
+          "name": "search_by_review_panel",
+          "title": "Search FDA device classifications by review panel",
+          "description": "List FDA medical device product codes assigned to a 2-letter FDA review panel (e.g. \"CV\", \"OR\", \"RA\", \"CH\", \"NE\") with optional class filter."
+        },
+        {
+          "name": "get_classification_stats",
+          "title": "Get FDA device classification statistics",
+          "description": "Aggregate FDA medical device classification counts grouped by medical specialty or regulatory device class (Class I, II, III)."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "openfda-drugsfda-approvals-mcp",
+      "topic": "OpenFDA Drugs@FDA Approvals",
+      "name": "OpenFDA Drugs@FDA Approvals",
+      "tagline": "Live Official Drugs@FDA NDA, ANDA, and BLA approvals, sponsors, active ingredients, dosage forms, and submission history.",
+      "knows": [
+        "Official Drugs@FDA NDA, ANDA, and BLA application approvals and sponsors",
+        "Active ingredients, strengths, dosage forms, routes, and TE equivalence codes",
+        "Reference Listed Drug (RLD) and generic product marketing status lookups",
+        "Chronological ORIG and SUPPL submission histories with approval letter PDFs"
+      ],
+      "sources": "Official public API at https://api.fda.gov/drug/drugsfda.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-drugsfda-approvals-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-drugsfda-approvals-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Retrieve full Drugs@FDA application details and products for ANDA078479.",
+        "Search Drugs@FDA Reference Listed Drugs containing semaglutide.",
+        "Aggregate Drugs@FDA approval counts by dosage form."
+      ],
+      "tools": [
+        {
+          "name": "search_drugsfda_approvals",
+          "title": "Search Drugs@FDA NDA, ANDA, and BLA approvals",
+          "description": "Search Official Drugs@FDA approved drug applications by brand name, active ingredient, sponsor name, dosage form, or marketing status."
+        },
+        {
+          "name": "get_application_by_number",
+          "title": "Get Drugs@FDA application by NDA/ANDA/BLA number",
+          "description": "Fetch full Drugs@FDA application metadata, approved products, strengths, TE codes, and recent submissions by FDA application number."
+        },
+        {
+          "name": "get_drugsfda_stats",
+          "title": "Get Drugs@FDA approval statistics",
+          "description": "Aggregate Drugs@FDA approval counts grouped by sponsor, dosage form, route of administration, marketing status, or submission type."
+        },
+        {
+          "name": "search_by_active_ingredient",
+          "title": "Search Drugs@FDA approvals by active ingredient",
+          "description": "Look up Drugs@FDA approved products, reference listed drugs (RLDs), dosage forms, strengths, and generic equivalents by active ingredient."
+        },
+        {
+          "name": "get_application_submission_history",
+          "title": "Get Drugs@FDA chronological submission history",
+          "description": "Retrieve chronological FDA original and supplemental submission history, review priority, class codes, and approval letter PDF links."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "ebi-ena-nucleotide-genomics-mcp",
+      "topic": "EBI ENA Nucleotide Genomics",
+      "name": "EBI ENA Nucleotide Genomics",
+      "tagline": "Zero-key EMBL-EBI European Nucleotide Archive sequencing studies, biological samples, genome assemblies, read runs, and taxonomy.",
+      "knows": [
+        "EMBL-EBI ENA Portal API",
+        "sequencing studies and BioProjects",
+        "biological sample metadata",
+        "genome assemblies and GCA accessions",
+        "FASTQ read runs and NCBI taxonomy"
+      ],
+      "sources": "Official public API at https://www.ebi.ac.uk/ena/portal/api/, read live at call time. No key.",
+      "hosted_url": "https://ebi-ena-nucleotide-genomics-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ebi-ena-nucleotide-genomics-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Search ENA sequencing studies for Homo sapiens (tax_id 9606) related to transcriptome.",
+        "List Illumina RNA-Seq read runs and FASTQ download URLs for ENA study PRJEB2445.",
+        "Look up the full ENA taxonomic lineage and genetic code for tax_id 9606."
+      ],
+      "tools": [
+        {
+          "name": "search_ena_studies",
+          "title": "Search ENA sequencing studies",
+          "description": "Search EMBL-EBI European Nucleotide Archive (ENA) sequencing studies by NCBI taxonomy ID (e.g. \"9606\"), study accession (e.g. \"PRJEB2445\"), or title keyword."
+        },
+        {
+          "name": "search_ena_samples",
+          "title": "Search ENA biological samples",
+          "description": "Search EMBL-EBI ENA biological samples by study accession, NCBI taxonomy ID, or scientific name, returning collection dates and geographic metadata."
+        },
+        {
+          "name": "search_ena_assemblies",
+          "title": "Search ENA genome assemblies",
+          "description": "Search EMBL-EBI ENA genome assemblies by NCBI taxonomy ID, GCA accession (e.g. \"GCA_000001405\"), or assembly name (e.g. \"GRCh38\")."
+        },
+        {
+          "name": "list_study_read_runs",
+          "title": "List sequencing read runs for an ENA study",
+          "description": "List sequencing read runs (ERR/SRR/DRR) for an ENA study accession, including instrument model, library strategy, read/base counts, and FASTQ download URLs."
+        },
+        {
+          "name": "get_ena_taxonomy",
+          "title": "Get ENA taxonomy lineage",
+          "description": "Look up EMBL-EBI ENA taxonomy metadata, rank, common name, genetic code, and full taxonomic lineage by NCBI taxonomy ID or scientific name."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "ebi-pride-proteomics-mcp",
+      "topic": "EBI PRIDE Proteomics",
+      "name": "EBI PRIDE Proteomics",
+      "tagline": "Zero-key EMBL-EBI PRIDE Archive mass spectrometry proteomics datasets, organisms, instruments, diseases, project files, and facets.",
+      "knows": [
+        "EMBL-EBI PRIDE Archive v2 API",
+        "mass spectrometry proteomics projects",
+        "PXD dataset metadata and protocols",
+        "proteomics instruments and PTMs",
+        "raw spectra and mzTab result files"
+      ],
+      "sources": "Official public API at https://www.ebi.ac.uk/pride/ws/archive/v2/, read live at call time. No key.",
+      "hosted_url": "https://ebi-pride-proteomics-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ebi-pride-proteomics-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Search EBI PRIDE mass spectrometry proteomics datasets related to breast cancer.",
+        "Fetch full PRIDE project metadata, organisms, and instruments for PXD000001.",
+        "Aggregate PRIDE proteomics facet counts for software and instruments on cancer datasets."
+      ],
+      "tools": [
+        {
+          "name": "search_pride_projects",
+          "title": "Search EBI PRIDE proteomics projects",
+          "description": "Search EMBL-EBI PRIDE Archive mass spectrometry proteomics projects by keyword (e.g. \"breast cancer\", \"phosphorylation\", \"Orbitrap\") and optional filter expression."
+        },
+        {
+          "name": "get_pride_project",
+          "title": "Get EBI PRIDE project details",
+          "description": "Fetch full metadata for a PRIDE Archive accession (e.g. PXD000001), including organisms, diseases, mass spectrometers, PTMs, protocols, DOI, and PubMed references."
+        },
+        {
+          "name": "list_pride_project_files",
+          "title": "List files in a PRIDE project",
+          "description": "List downloadable mass spectrometry raw files, search results, peak lists, and metadata files for a PRIDE project accession."
+        },
+        {
+          "name": "get_pride_similar_projects",
+          "title": "Find similar PRIDE proteomics projects",
+          "description": "Retrieve proteomics datasets in EBI PRIDE that are similar to a given PRIDE project accession."
+        },
+        {
+          "name": "get_pride_facets",
+          "title": "Get PRIDE proteomics facet counts",
+          "description": "Retrieve aggregated PRIDE Archive facet counts for organisms, diseases, mass spectrometry instruments, search software, and experiment types matching a keyword."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "ebi-pdbe-macromolecules-mcp",
+      "topic": "EBI PDBe Macromolecules",
+      "name": "EBI PDBe Macromolecules",
+      "tagline": "Zero-key EMBL-EBI PDBe 3D protein and nucleic acid macromolecule summaries, polymer entities, bound ligands, quality scores, and UniProt mappings.",
+      "knows": [
+        "EMBL-EBI PDBe REST API",
+        "3D protein and nucleic acid structures",
+        "bound small-molecule ligands",
+        "PDBe validation quality percentiles",
+        "SIFTS PDB-to-UniProt residue mappings"
+      ],
+      "sources": "Official public API at https://www.ebi.ac.uk/pdbe/api/, read live at call time. No key.",
+      "hosted_url": "https://ebi-pdbe-macromolecules-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ebi-pdbe-macromolecules-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch PDBe entry summary, experimental method, and assemblies for PDB 1cbs.",
+        "List bound small-molecule ligands and molecular weights in PDB structure 1cbs.",
+        "Check PDBe validation quality scores and UniProt SIFTS mappings for 1cbs."
+      ],
+      "tools": [
+        {
+          "name": "get_pdb_entry_summary",
+          "title": "Get PDBe entry summary",
+          "description": "Fetch Protein Data Bank in Europe (PDBe) entry summary for a 4-character PDB code (e.g. \"1cbs\", \"4hhb\"), including title, experimental method, assemblies, and release dates."
+        },
+        {
+          "name": "get_pdb_molecules",
+          "title": "Get PDBe macromolecular entities",
+          "description": "Retrieve all protein, nucleic acid, and bound macromolecular entities in a PDB structure, including chain IDs, sequence lengths, molecular weights, genes, and source organisms."
+        },
+        {
+          "name": "get_pdb_ligands",
+          "title": "Get PDBe bound ligands",
+          "description": "Retrieve bound small-molecule ligands and chemical component identifiers (chem_comp_id, name, chain, residue number, molecular weight) for a PDB entry."
+        },
+        {
+          "name": "get_pdb_quality_scores",
+          "title": "Get PDBe validation quality scores",
+          "description": "Retrieve PDBe validation summary quality percentiles (overall quality, geometry quality, and experimental data quality) for a 3D PDB structure."
+        },
+        {
+          "name": "get_pdb_uniprot_mappings",
+          "title": "Get PDBe-to-UniProt residue mappings",
+          "description": "Retrieve SIFTS residue-level mappings linking chains in a PDB 3D structure to canonical UniProt protein accessions."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "string-db-protein-interactions-mcp",
+      "topic": "STRING-db Protein Interactions",
+      "name": "STRING-db Protein Interactions",
+      "tagline": "Zero-key STRING-db protein-protein interaction networks, high-confidence partners, identifier resolution, functional enrichment, and annotations.",
+      "knows": [
+        "STRING-db REST API",
+        "protein-protein interaction networks",
+        "experimental and database evidence scores",
+        "GO, KEGG, and Reactome enrichment",
+        "protein functional annotations"
+      ],
+      "sources": "Official public API at https://string-db.org/api/json/, read live at call time. No key.",
+      "hosted_url": "https://string-db-protein-interactions-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/string-db-protein-interactions-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Retrieve top high-confidence human STRING interaction partners for TP53.",
+        "Compute the STRING protein-protein interaction network among TP53, BRCA1, and MDM2.",
+        "Run GO and KEGG functional enrichment in STRING-db for TP53, BRCA1, and MDM2."
+      ],
+      "tools": [
+        {
+          "name": "resolve_string_identifiers",
+          "title": "Resolve STRING protein identifiers",
+          "description": "Map gene symbols, UniProt IDs, or protein names (e.g. [\"TP53\", \"BRCA1\"]) to canonical STRING IDs and functional descriptions."
+        },
+        {
+          "name": "get_interaction_partners",
+          "title": "Get STRING interaction partners",
+          "description": "Retrieve top protein-protein interaction partners for one or more proteins, including combined, experimental, database, coexpression, and textmining scores."
+        },
+        {
+          "name": "get_protein_network",
+          "title": "Get STRING protein interaction network",
+          "description": "Retrieve all protein-protein interaction edges among a list of 2 or more proteins in STRING-db."
+        },
+        {
+          "name": "get_functional_enrichment",
+          "title": "Run STRING functional enrichment",
+          "description": "Compute statistically enriched Gene Ontology (Process, Function, Component), KEGG, Reactome, Pfam, and Disease terms for a set of proteins."
+        },
+        {
+          "name": "get_protein_functional_annotations",
+          "title": "Get STRING protein functional annotations",
+          "description": "Retrieve Gene Ontology, cellular compartment, pathway, and tissue functional annotations mapped to one or more proteins in STRING-db."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "doaj-open-access-journals-mcp",
+      "topic": "DOAJ Open Access Journals",
+      "name": "DOAJ Open Access Journals",
+      "tagline": "Zero-key Directory of Open Access Journals (DOAJ) peer-reviewed journals, APC fees, Creative Commons licenses, ISSN lookups, and scholarly articles.",
+      "knows": [
+        "DOAJ Public API",
+        "peer-reviewed open-access journals",
+        "article processing charges (APCs) and waivers",
+        "Creative Commons journal licenses",
+        "ISSN lookup and open-access articles"
+      ],
+      "sources": "Official public API at https://doaj.org/api/, read live at call time. No key.",
+      "hosted_url": "https://doaj-open-access-journals-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/doaj-open-access-journals-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Look up ISSN 1471-2105 in DOAJ to check APC fees, license terms, and peer-review policy.",
+        "Search DOAJ open-access journals covering bioinformatics and genomics.",
+        "Search peer-reviewed open-access articles in DOAJ about clinical genomics."
+      ],
+      "tools": [
+        {
+          "name": "search_doaj_journals",
+          "title": "Search DOAJ open-access journals",
+          "description": "Search the Directory of Open Access Journals (DOAJ) by keyword, subject, title, or publisher, returning APC fees, waivers, Creative Commons licenses, and peer-review timelines."
+        },
+        {
+          "name": "get_doaj_journal",
+          "title": "Get DOAJ journal details",
+          "description": "Retrieve full DOAJ record for a 32-character DOAJ journal ID, including APC amounts, fee waivers, Creative Commons licenses, editorial review, and ISSNs."
+        },
+        {
+          "name": "lookup_journal_by_issn",
+          "title": "Look up DOAJ journal by ISSN",
+          "description": "Verify whether a journal is indexed in DOAJ by its print or electronic ISSN (e.g. \"1471-2105\") and inspect its APC charges, license terms, and peer-review policy."
+        },
+        {
+          "name": "search_doaj_articles",
+          "title": "Search DOAJ open-access articles",
+          "description": "Search peer-reviewed open-access scholarly articles indexed in DOAJ by keyword, subject, author, or DOI."
+        },
+        {
+          "name": "get_doaj_article",
+          "title": "Get DOAJ article details",
+          "description": "Fetch full DOAJ metadata for a 32-character DOAJ article ID, including title, abstract, authors, DOI, journal details, and full-text link."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "cloudflare-ip-ranges-network-mcp",
+      "topic": "Cloudflare IP Ranges Network",
+      "name": "Cloudflare IP Ranges Network",
+      "tagline": "Live Cloudflare IPv4, IPv6, and JD Cloud edge CIDR lookup, bulk IP checks, and firewall allowlist generation.",
+      "knows": [
+        "Official Cloudflare IPv4, IPv6, and JD Cloud CIDR blocks from api.cloudflare.com/client/v4/ips",
+        "IP address membership verification against Cloudflare global edge and China JD Cloud networks",
+        "Firewall allowlist generation for Nginx set_real_ip_from, Apache RemoteIPTrustedProxy, Caddy, plain text, and JSON",
+        "Batch IP verification for up to 25 IPv4 or IPv6 addresses in a single call",
+        "Cloudflare IP feed ETag freshness, total IPv4 address capacity, and subnet prefix distribution"
+      ],
+      "sources": "Official public API at https://api.cloudflare.com/client/v4/ips?networks=jdcloud, read live at call time. No key.",
+      "hosted_url": "https://cloudflare-ip-ranges-network-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/cloudflare-ip-ranges-network-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check whether IP address 104.16.132.229 belongs to Cloudflare and return its matching CIDR block.",
+        "Generate an Nginx set_real_ip_from firewall allowlist from Cloudflare official IPv4 and IPv6 CIDR ranges.",
+        "Bulk check whether 104.16.132.229, 173.245.48.1, and 198.51.100.5 belong to Cloudflare."
+      ],
+      "tools": [
+        {
+          "name": "lookup_cloudflare_ip",
+          "title": "Lookup Cloudflare IP address",
+          "description": "Check if an IPv4 or IPv6 address falls inside any official Cloudflare global edge or JD Cloud CIDR block."
+        },
+        {
+          "name": "list_cloudflare_ip_ranges",
+          "title": "List Cloudflare CIDR ranges",
+          "description": "List official Cloudflare IPv4, IPv6, and optional JD Cloud CIDR ranges with IPv4 address counts."
+        },
+        {
+          "name": "get_cloudflare_ip_summary",
+          "title": "Get Cloudflare IP ranges summary",
+          "description": "Fetch the current Cloudflare IP feed ETag, prefix counts, total IPv4 capacity, and subnet prefix distribution."
+        },
+        {
+          "name": "export_cloudflare_firewall_allowlist",
+          "title": "Export Cloudflare firewall allowlist",
+          "description": "Generate ready-to-paste Nginx, Apache, Caddy, plain text, or JSON trusted proxy allowlist rules from live Cloudflare CIDRs."
+        },
+        {
+          "name": "bulk_check_cloudflare_ips",
+          "title": "Bulk check Cloudflare IP addresses",
+          "description": "Check a batch of 1 to 25 IPv4 or IPv6 addresses against Cloudflare official edge CIDR blocks."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "fastly-cdn-ip-ranges-mcp",
+      "topic": "Fastly CDN IP Ranges",
+      "name": "Fastly CDN IP Ranges",
+      "tagline": "Live Fastly CDN IPv4 and IPv6 edge CIDR lookup, bulk IP verification, and origin firewall allowlist generation.",
+      "knows": [
+        "Official Fastly CDN IPv4 and IPv6 CIDR blocks from api.fastly.com/public-ip-list",
+        "Single and batch IPv4/IPv6 membership checks against Fastly edge CDN ranges",
+        "Origin-shielding firewall allowlist generation for Nginx, Apache, HAProxy, plain text, and JSON",
+        "Fastly IPv4 address capacity totals and subnet prefix length breakdown",
+        "Live Fastly edge CIDR inventory filtered by IP version"
+      ],
+      "sources": "Official public API at https://api.fastly.com/public-ip-list, read live at call time. No key.",
+      "hosted_url": "https://fastly-cdn-ip-ranges-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/fastly-cdn-ip-ranges-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check whether 151.101.1.69 belongs to Fastly CDN and return its matching CIDR prefix.",
+        "Generate an Nginx origin-shielding allowlist from Fastly official IPv4 and IPv6 CIDR blocks.",
+        "Summarize Fastly total published IPv4 and IPv6 CIDR counts and IPv4 address capacity."
+      ],
+      "tools": [
+        {
+          "name": "lookup_fastly_ip",
+          "title": "Lookup Fastly CDN IP address",
+          "description": "Check if an IPv4 or IPv6 address falls inside any official Fastly edge CDN CIDR block."
+        },
+        {
+          "name": "list_fastly_ip_ranges",
+          "title": "List Fastly CDN CIDR ranges",
+          "description": "List official Fastly CDN IPv4 and IPv6 CIDR ranges with IP version filtering and IPv4 address counts."
+        },
+        {
+          "name": "get_fastly_ip_summary",
+          "title": "Get Fastly CDN IP ranges summary",
+          "description": "Fetch total Fastly IPv4 and IPv6 CIDR counts, IPv4 address capacity, and subnet prefix length distribution."
+        },
+        {
+          "name": "export_fastly_firewall_allowlist",
+          "title": "Export Fastly firewall allowlist",
+          "description": "Generate ready-to-paste Nginx, Apache, HAProxy, plain text, or JSON origin-shielding rules from live Fastly CIDRs."
+        },
+        {
+          "name": "bulk_check_fastly_ips",
+          "title": "Bulk check Fastly IP addresses",
+          "description": "Verify a batch of 1 to 25 IPv4 or IPv6 addresses against Fastly official edge CDN CIDR ranges."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "github-meta-network-ips-mcp",
+      "topic": "GitHub Meta Network IPs",
+      "name": "GitHub Meta Network IPs",
+      "tagline": "Live GitHub webhook, git, Actions, Pages, and Copilot CIDR IP lookup plus official SSH host key fingerprints.",
+      "knows": [
+        "Official GitHub /meta IPv4 and IPv6 CIDR blocks for hooks, web, api, git, actions, pages, packages, codespaces, and copilot",
+        "IP address attribution across all GitHub service categories",
+        "Category-level CIDR filtering and IPv4 address capacity accounting",
+        "Official GitHub SHA-256 SSH host key fingerprints (RSA, ECDSA, ED25519) and public SSH host keys",
+        "GitHub domain allowlist groups and network footprint summaries"
+      ],
+      "sources": "Official public API at https://api.github.com/meta, read live at call time. No key.",
+      "hosted_url": "https://github-meta-network-ips-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/github-meta-network-ips-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check whether 140.82.112.4 belongs to GitHub and list all matching service categories.",
+        "Filter official GitHub webhook CIDR ranges for firewall allowlisting.",
+        "Retrieve GitHub official SHA-256 SSH host key fingerprints for known_hosts verification."
+      ],
+      "tools": [
+        {
+          "name": "lookup_github_ip",
+          "title": "Lookup GitHub IP address",
+          "description": "Check whether an IPv4 or IPv6 address matches any official GitHub CIDR range (hooks, git, api, web, actions, pages, copilot, codespaces)."
+        },
+        {
+          "name": "filter_github_ip_ranges",
+          "title": "Filter GitHub CIDR ranges",
+          "description": "Filter official GitHub IPv4 and IPv6 CIDR ranges by service category (hooks, web, api, git, packages, pages, actions, copilot)."
+        },
+        {
+          "name": "list_github_ip_categories",
+          "title": "List GitHub IP service categories",
+          "description": "List every IP service category published by GitHub /meta with IPv4/IPv6 CIDR counts and IPv4 address totals."
+        },
+        {
+          "name": "get_github_ssh_and_verification_keys",
+          "title": "Get GitHub SSH key fingerprints and domains",
+          "description": "Fetch GitHub official SHA-256 SSH host key fingerprints, public SSH keys, and domain allowlist groups."
+        },
+        {
+          "name": "get_github_meta_summary",
+          "title": "Get GitHub meta network summary",
+          "description": "Summarize total GitHub CIDR blocks across all service categories, largest footprints, and SSH key algorithms."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "saas-devops-status-monitor-mcp",
+      "topic": "SaaS DevOps Status Monitor",
+      "name": "SaaS DevOps Status Monitor",
+      "tagline": "Unified live operational status, component health, and incident monitoring for Sentry, Supabase, and HashiCorp.",
+      "knows": [
+        "Parallel live operational status across Sentry, Supabase, and HashiCorp Statuspage v2 feeds",
+        "Component-level health filtering by operational status or keyword for each DevOps provider",
+        "Aggregated active and recent incident timelines across Sentry, Supabase, and HashiCorp",
+        "Per-provider status detailed checks including degraded component rosters and scheduled maintenance counts",
+        "Deployment readiness verdicts (ready, degraded, or outage) across selected DevOps stack dependencies"
+      ],
+      "sources": "Official public APIs (https://status.sentry.io/api/v2/, https://status.supabase.com/api/v2/, https://status.hashicorp.com/api/v2/), read live at call time. No key.",
+      "hosted_url": "https://saas-devops-status-monitor-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/saas-devops-status-monitor-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check live operational status across Sentry, Supabase, and HashiCorp in parallel.",
+        "List active or recent incidents across Sentry, Supabase, and HashiCorp.",
+        "Evaluate deployment readiness for our stack depending on Supabase and HashiCorp."
+      ],
+      "tools": [
+        {
+          "name": "get_saas_devops_status_overview",
+          "title": "Get SaaS DevOps status overview",
+          "description": "Fetch live status summaries for Sentry, Supabase, and HashiCorp in parallel and flag any degraded provider."
+        },
+        {
+          "name": "get_provider_status_detail",
+          "title": "Get DevOps provider status detail",
+          "description": "Retrieve detailed operational status, degraded components, and active or recent incidents for sentry, supabase, or hashicorp."
+        },
+        {
+          "name": "list_provider_components",
+          "title": "List DevOps provider components",
+          "description": "List status components for Sentry, Supabase, or HashiCorp with optional status or keyword filtering."
+        },
+        {
+          "name": "list_saas_devops_incidents",
+          "title": "List SaaS DevOps incidents",
+          "description": "Aggregate and sort active or recent incidents across Sentry, Supabase, and HashiCorp."
+        },
+        {
+          "name": "check_devops_stack_readiness",
+          "title": "Check DevOps stack readiness",
+          "description": "Evaluate live operational readiness across a list of DevOps SaaS dependencies (sentry, supabase, hashicorp) and return a ready, degraded, or outage verdict."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "cloud-comms-status-monitor-mcp",
+      "topic": "Cloud Comms Status Monitor",
+      "name": "Cloud Comms Status Monitor",
+      "tagline": "Unified live operational status, component health, and incident monitoring for Twilio, DigitalOcean, and Bitbucket.",
+      "knows": [
+        "Parallel live operational status across Twilio, DigitalOcean, and Bitbucket Statuspage v2 feeds",
+        "Component-level health filtering by status or keyword across communications, cloud, and Git hosting",
+        "Aggregated active and recent incident listings sorted chronologically across all three providers",
+        "Per-provider status details with degraded component lists and latest incident updates",
+        "Operational readiness verdicts (ready, degraded, or outage) for cloud and communications dependencies"
+      ],
+      "sources": "Official public APIs (https://status.twilio.com/api/v2/, https://status.digitalocean.com/api/v2/, https://bitbucket.status.atlassian.com/api/v2/), read live at call time. No key.",
+      "hosted_url": "https://cloud-comms-status-monitor-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/cloud-comms-status-monitor-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check live operational status across Twilio, DigitalOcean, and Bitbucket in parallel.",
+        "Inspect Twilio active incidents and degraded SMS or Voice components.",
+        "Evaluate operational readiness across DigitalOcean and Bitbucket before a release."
+      ],
+      "tools": [
+        {
+          "name": "get_cloud_comms_status_overview",
+          "title": "Get cloud and comms status overview",
+          "description": "Fetch live status summaries for Twilio, DigitalOcean, and Bitbucket in parallel and flag any degraded provider."
+        },
+        {
+          "name": "get_provider_status_detail",
+          "title": "Get cloud/comms provider status detail",
+          "description": "Retrieve detailed operational status, degraded components, and active or recent incidents for twilio, digitalocean, or bitbucket."
+        },
+        {
+          "name": "list_provider_components",
+          "title": "List cloud/comms provider components",
+          "description": "List status components for Twilio, DigitalOcean, or Bitbucket with optional status or keyword filtering."
+        },
+        {
+          "name": "list_cloud_comms_incidents",
+          "title": "List cloud and comms incidents",
+          "description": "Aggregate and sort active or recent incidents across Twilio, DigitalOcean, and Bitbucket."
+        },
+        {
+          "name": "check_cloud_comms_readiness",
+          "title": "Check cloud and comms readiness",
+          "description": "Evaluate live operational readiness across a list of cloud and communications dependencies (twilio, digitalocean, bitbucket) and return a ready, degraded, or outage verdict."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "europe-energy-charts-grid-mcp",
+      "topic": "Europe Energy Charts Grid",
+      "name": "Europe Energy Charts Grid",
+      "tagline": "Live European electricity generation mix, day-ahead spot prices, renewable forecasts, grid signals, and installed power capacity.",
+      "knows": [
+        "Live European net public power generation mix by energy source in MW",
+        "European day-ahead electricity spot prices (EUR/MWh) across bidding zones",
+        "Renewable share forecasts including solar, onshore wind, and offshore wind",
+        "Fraunhofer ISE renewable grid traffic-light signals for load shifting",
+        "Yearly installed generation capacity in GW by technology across Europe"
+      ],
+      "sources": "Official public API at https://api.energy-charts.info/, read live at call time. No key.",
+      "hosted_url": "https://europe-energy-charts-grid-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/europe-energy-charts-grid-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Show the live electricity generation mix in Germany right now from Energy-Charts.",
+        "Fetch today's day-ahead electricity spot prices for the DE-LU bidding zone.",
+        "Check the renewable share forecast and grid traffic-light signal for France."
+      ],
+      "tools": [
+        {
+          "name": "get_europe_power_mix",
+          "title": "Get European power generation mix",
+          "description": "Fetch live European net public electricity generation mix by source (solar, wind, nuclear, hydro, gas, coal, biomass) in MW from Fraunhofer ISE."
+        },
+        {
+          "name": "get_day_ahead_spot_prices",
+          "title": "Get European day-ahead spot prices",
+          "description": "Retrieve day-ahead electricity spot prices (EUR/MWh) for a European bidding zone with min, max, average, and interval series."
+        },
+        {
+          "name": "get_renewable_share_forecast",
+          "title": "Get renewable share forecast",
+          "description": "Fetch renewable electricity share forecast (total renewable %, solar %, onshore wind %, offshore wind %) for a European grid."
+        },
+        {
+          "name": "get_grid_traffic_light_signal",
+          "title": "Get grid traffic-light signal",
+          "description": "Retrieve Fraunhofer ISE renewable grid traffic-light signals (0=red, 1=yellow, 2=green) and renewable share percentages for load shifting."
+        },
+        {
+          "name": "get_installed_power_capacity",
+          "title": "Get installed power capacity",
+          "description": "Fetch yearly installed electricity generation capacity in GW by technology for a European country."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "bitstamp-crypto-markets-mcp",
+      "topic": "Bitstamp Crypto Markets",
+      "name": "Bitstamp Crypto Markets",
+      "tagline": "Live Bitstamp regulated crypto exchange tickers, OHLC candlesticks, orderbook depth, trading pairs, and recent trades.",
+      "knows": [
+        "Live Bitstamp last price, best bid, best ask, spread in basis points, and VWAP",
+        "OHLC candlestick bars from 60-second to 3-day intervals",
+        "Live orderbook depth levels and bid/ask volume imbalance",
+        "Bitstamp tradable currency pairs, decimal precision, and minimum order sizes",
+        "Recent executed buy and sell trades across minute, hour, and day windows"
+      ],
+      "sources": "Official public API at https://www.bitstamp.net/api/v2/, read live at call time. No key.",
+      "hosted_url": "https://bitstamp-crypto-markets-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/bitstamp-crypto-markets-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch the live Bitstamp BTC/USD ticker with bid, ask, and spread in basis points.",
+        "Inspect the top 10 orderbook levels and volume imbalance for ETH/USD on Bitstamp.",
+        "Pull the last 12 hourly OHLC candles for btceur from Bitstamp."
+      ],
+      "tools": [
+        {
+          "name": "get_bitstamp_ticker",
+          "title": "Get Bitstamp live ticker",
+          "description": "Fetch live Bitstamp ticker data including last price, best bid, best ask, spread in basis points, VWAP, 24h volume, and 24h percent change."
+        },
+        {
+          "name": "get_bitstamp_ohlc",
+          "title": "Get Bitstamp OHLC candlesticks",
+          "description": "Fetch OHLC candlestick bars (open, high, low, close, volume) for a Bitstamp trading pair."
+        },
+        {
+          "name": "get_bitstamp_orderbook",
+          "title": "Get Bitstamp orderbook depth",
+          "description": "Retrieve top bid and ask levels from the live Bitstamp orderbook along with spread and bid/ask volume imbalance."
+        },
+        {
+          "name": "list_bitstamp_trading_pairs",
+          "title": "List Bitstamp trading pairs",
+          "description": "Search and list tradable Bitstamp currency pairs with URL symbols, decimals, minimum order sizes, and trading status."
+        },
+        {
+          "name": "get_bitstamp_recent_trades",
+          "title": "Get Bitstamp recent executed trades",
+          "description": "Fetch recent executed trades on Bitstamp for a trading pair including price, amount, buy/sell side, and timestamp."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "gemini-exchange-markets-mcp",
+      "topic": "Gemini Exchange Markets",
+      "name": "Gemini Exchange Markets",
+      "tagline": "Live Gemini regulated crypto exchange spot tickers, orderbook depth, recent trades, trading symbols, and contract specifications.",
+      "knows": [
+        "Live Gemini spot best bid, best ask, spread in basis points, and 24h volume",
+        "Live Gemini orderbook depth and bid/ask volume imbalance",
+        "Recent executed trades on Gemini with trade IDs, prices, and buy/sell side",
+        "Complete directory of supported Gemini spot trading symbols",
+        "Symbol contract specs including tick size, quote increment, and minimum order size"
+      ],
+      "sources": "Official public API at https://api.gemini.com/v1/, read live at call time. No key.",
+      "hosted_url": "https://gemini-exchange-markets-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/gemini-exchange-markets-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Get the live Gemini spot ticker and spread in basis points for btcusd.",
+        "Check the top 10 bid and ask orderbook levels for ethusd on Gemini.",
+        "Fetch contract specifications and minimum order size for solusd on Gemini."
+      ],
+      "tools": [
+        {
+          "name": "get_gemini_ticker",
+          "title": "Get Gemini live spot ticker",
+          "description": "Fetch live Gemini spot ticker data including best bid, best ask, spread in basis points, last trade price, and 24h base/quote volume."
+        },
+        {
+          "name": "get_gemini_orderbook",
+          "title": "Get Gemini orderbook depth",
+          "description": "Retrieve top bid and ask levels from the live Gemini orderbook along with spread and bid/ask volume imbalance."
+        },
+        {
+          "name": "get_gemini_recent_trades",
+          "title": "Get Gemini recent executed trades",
+          "description": "Fetch recent executed trades on Gemini for a trading symbol including trade ID, price, amount, buy/sell side, and timestamp."
+        },
+        {
+          "name": "list_gemini_symbols",
+          "title": "List Gemini trading symbols",
+          "description": "Search and list supported trading symbols on the Gemini exchange."
+        },
+        {
+          "name": "get_gemini_symbol_details",
+          "title": "Get Gemini symbol specifications",
+          "description": "Retrieve trading specifications for a Gemini symbol including tick size, quote increment, minimum order size, status, and product type."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "blockchain-btc-network-stats-mcp",
+      "topic": "Blockchain BTC Network Stats",
+      "name": "Blockchain BTC Network Stats",
+      "tagline": "Live Bitcoin global network stats, hashrate history, multi-currency fiat prices, on-chain charts, and mining pool shares.",
+      "knows": [
+        "Live global Bitcoin price, hashrate in EH/s, difficulty, 24h txs, and miner revenue",
+        "Bitcoin fiat exchange rates across major global currencies",
+        "Historical Bitcoin network hashrate time series in TH/s with percent change",
+        "On-chain metric charts including daily transactions, mempool size, and fees",
+        "Bitcoin mining pool block counts and market share distribution"
+      ],
+      "sources": "Official public APIs (https://api.blockchain.info/, https://blockchain.info/ticker), read live at call time. No key.",
+      "hosted_url": "https://blockchain-btc-network-stats-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/blockchain-btc-network-stats-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch live global Bitcoin network stats including hashrate, difficulty, and 24h transactions.",
+        "Show Bitcoin mining pool block share distribution over the past 4 days.",
+        "Pull 30-day Bitcoin hashrate history and percent change."
+      ],
+      "tools": [
+        {
+          "name": "get_btc_network_stats",
+          "title": "Get Bitcoin global network stats",
+          "description": "Fetch live global Bitcoin network metrics including USD price, hashrate (GH/s and EH/s), mining difficulty, 24h transactions, blocks mined, and miner revenue."
+        },
+        {
+          "name": "get_btc_fiat_prices",
+          "title": "Get Bitcoin fiat exchange prices",
+          "description": "Retrieve live Bitcoin market prices across major global fiat currencies with 15-minute delayed, last, buy, and sell quotes."
+        },
+        {
+          "name": "get_btc_hashrate_history",
+          "title": "Get Bitcoin hashrate history",
+          "description": "Fetch historical Bitcoin network hashrate time series in TH/s with min, max, latest reading, and percent change."
+        },
+        {
+          "name": "get_btc_network_chart",
+          "title": "Get Bitcoin on-chain metric chart",
+          "description": "Pull historical Bitcoin on-chain metric series such as daily transactions, difficulty, market price, mempool size, miner revenue, or fees."
+        },
+        {
+          "name": "get_btc_mining_pools",
+          "title": "Get Bitcoin mining pool distribution",
+          "description": "Retrieve Bitcoin mining pool block counts and share percentages over a recent window."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "crossref-research-funders-mcp",
+      "topic": "Crossref Research Funders",
+      "name": "Crossref Research Funders",
+      "tagline": "Search global research funding agencies, grant counts, funder hierarchies, locations, and funded scholarly works via Crossref.",
+      "knows": [
+        "Global Open Funder Registry search by agency name or keyword",
+        "Funder metadata including direct work counts, sub-agencies, and DOI URIs",
+        "Country and regional directories of registered research funding organizations",
+        "Scholarly publications and grant award numbers linked to specific funders",
+        "Side-by-side comparison of 2 to 5 research funding agencies by portfolio size"
+      ],
+      "sources": "Official public API at https://api.crossref.org/funders, read live at call time. No key.",
+      "hosted_url": "https://crossref-research-funders-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/crossref-research-funders-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Search Crossref for research funding agencies matching Wellcome or National Science Foundation.",
+        "List major research funding agencies registered in Switzerland.",
+        "Compare the funded publication counts of NSF (100000001) and Wellcome (100004440)."
+      ],
+      "tools": [
+        {
+          "name": "search_research_funders",
+          "title": "Search global research funders",
+          "description": "Search global research funding agencies in the Crossref Open Funder Registry returning funder IDs, DOI URIs, canonical names, alternate names, and locations."
+        },
+        {
+          "name": "get_funder_details",
+          "title": "Get research funder details",
+          "description": "Retrieve detailed metadata for a Crossref funder ID including direct work count, descendant work count, sub-agencies, and location."
+        },
+        {
+          "name": "list_funders_by_location",
+          "title": "List research funders by country",
+          "description": "List research funding agencies registered in a specific country or region via Crossref."
+        },
+        {
+          "name": "get_funder_funded_works",
+          "title": "Get publications funded by an agency",
+          "description": "Retrieve scholarly works and grant award numbers funded by a specific Crossref funder ID, optionally filtered by topic query."
+        },
+        {
+          "name": "compare_research_funders",
+          "title": "Compare research funding agencies",
+          "description": "Compare 2 to 5 Crossref research funding agencies side by side by funded work counts, descendant work counts, and sub-agency counts."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "open-meteo-soil-agritech-mcp",
+      "topic": "Open-Meteo Soil AgriTech",
+      "name": "Open-Meteo Soil AgriTech",
+      "tagline": "Precision agriculture soil temperature, soil moisture, evapotranspiration, and crop risk telemetry.",
+      "knows": [
+        "Soil Moisture",
+        "Soil Temperature",
+        "Evapotranspiration",
+        "Irrigation Scheduling",
+        "Crop Frost Risk"
+      ],
+      "sources": "Official public API at https://api.open-meteo.com/v1/forecast, read live at call time. No key.",
+      "hosted_url": "https://open-meteo-soil-agritech-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/open-meteo-soil-agritech-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Calculate a 5-day irrigation water balance for Des Moines, Iowa (41.58, -93.62) using crop coefficient Kc 1.05.",
+        "Assess frost, heat stress, and topsoil moisture risk for Fresno, California (36.74, -119.79) over the next 5 days."
+      ],
+      "tools": [
+        {
+          "name": "get_soil_temperature_profile",
+          "title": "Get soil temperature profile",
+          "description": "Fetch hourly soil temperatures at 0cm, 6cm, 18cm, and 54cm depths for planting and seed germination planning."
+        },
+        {
+          "name": "get_soil_moisture_profile",
+          "title": "Get soil moisture profile",
+          "description": "Retrieve hourly volumetric soil moisture across 0-1cm, 1-3cm, 3-9cm, 9-27cm, and 27-81cm root-zone layers."
+        },
+        {
+          "name": "get_evapotranspiration_forecast",
+          "title": "Get evapotranspiration forecast",
+          "description": "Fetch hourly and daily FAO reference evapotranspiration (ET0), crop evapotranspiration, and vapour pressure deficit (VPD)."
+        },
+        {
+          "name": "calculate_irrigation_water_balance",
+          "title": "Calculate irrigation water balance",
+          "description": "Compute multi-day crop water balance by comparing precipitation totals against FAO ET0 demand and estimating irrigation deficit."
+        },
+        {
+          "name": "assess_crop_frost_and_heat_risk",
+          "title": "Assess crop frost and heat risk",
+          "description": "Evaluate agricultural frost, heat stress, VPD drought stress, and top-layer soil saturation risks across a forecast horizon."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "open-meteo-solar-irradiance-mcp",
+      "topic": "Open-Meteo Solar Irradiance",
+      "name": "Open-Meteo Solar Irradiance",
+      "tagline": "Solar PV shortwave radiation, DNI, diffuse irradiance, and photovoltaic yield estimation.",
+      "knows": [
+        "Solar Irradiance",
+        "Direct Normal Irradiance",
+        "Photovoltaic Yield",
+        "Global Tilted Irradiance",
+        "Solar Energy Forecasting"
+      ],
+      "sources": "Official public API at https://api.open-meteo.com/v1/forecast, read live at call time. No key.",
+      "hosted_url": "https://open-meteo-solar-irradiance-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/open-meteo-solar-irradiance-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Estimate 7-day PV energy yield in kWh for a 10 kWp south-facing 30-degree array in Phoenix (33.45, -112.07).",
+        "Analyze solar cloud intermittency and peak hourly GHI ramp risk for Munich (48.14, 11.58) over the next 3 days."
+      ],
+      "tools": [
+        {
+          "name": "get_hourly_solar_irradiance",
+          "title": "Get hourly solar irradiance",
+          "description": "Fetch hourly shortwave GHI, direct radiation, diffuse radiation, direct normal irradiance (DNI), and cloud cover."
+        },
+        {
+          "name": "get_tilted_panel_irradiance",
+          "title": "Get tilted panel irradiance",
+          "description": "Retrieve hourly global tilted irradiance (GTI) for a custom solar panel tilt and azimuth orientation."
+        },
+        {
+          "name": "get_daily_solar_summary",
+          "title": "Get daily solar summary",
+          "description": "Fetch daily shortwave radiation sum, sunshine duration, daylight duration, and peak UV index for a site."
+        },
+        {
+          "name": "estimate_pv_energy_yield",
+          "title": "Estimate PV energy yield",
+          "description": "Estimate daily and total photovoltaic energy generation (kWh) from hourly tilted irradiance, system capacity (kWp), and performance ratio."
+        },
+        {
+          "name": "analyze_solar_variability_risk",
+          "title": "Analyze solar variability risk",
+          "description": "Analyze cloud-cover intermittency, clear-sky ratio, peak ramp hours, and solar generation stability risk for grid dispatch."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "noaa-swpc-solar-xray-mcp",
+      "topic": "NOAA SWPC Solar X-Ray",
+      "name": "NOAA SWPC Solar X-Ray",
+      "tagline": "Live NOAA GOES X-ray solar flares, geomagnetic Kp index, and live solar wind plasma telemetry.",
+      "knows": [
+        "GOES X-Ray Flux",
+        "Solar Flares",
+        "Geomagnetic Kp Index",
+        "Solar Wind Plasma",
+        "Space Weather Risk"
+      ],
+      "sources": "Official public API at https://services.swpc.noaa.gov/json/, read live at call time. No key.",
+      "hosted_url": "https://noaa-swpc-solar-xray-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/noaa-swpc-solar-xray-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Assess current space weather operational risk for HF radio blackouts, GNSS positioning, and LEO satellite drag.",
+        "List all M-class or stronger solar flares detected by NOAA GOES over the last 7 days."
+      ],
+      "tools": [
+        {
+          "name": "get_goes_xray_flux",
+          "title": "Get GOES X-ray flux",
+          "description": "Fetch recent NOAA GOES primary X-ray flux readings (0.05-0.4nm and 0.1-0.8nm) with current solar flare class (A/B/C/M/X)."
+        },
+        {
+          "name": "get_recent_solar_flares",
+          "title": "Get recent solar flares",
+          "description": "Retrieve the 7-day NOAA GOES catalog of detected solar flares with begin/peak/end times and peak flare class."
+        },
+        {
+          "name": "get_geomagnetic_kp_index",
+          "title": "Get geomagnetic Kp index",
+          "description": "Fetch recent 1-minute planetary geomagnetic Kp index readings and NOAA G-scale storm classification (G0 to G5)."
+        },
+        {
+          "name": "get_solar_wind_telemetry",
+          "title": "Get solar wind telemetry",
+          "description": "Retrieve live DSCOVR/ACE solar wind plasma speed, proton density, temperature, and interplanetary magnetic field (Bt, Bz)."
+        },
+        {
+          "name": "assess_space_weather_operations_risk",
+          "title": "Assess space weather operations risk",
+          "description": "Synthesize current X-ray flux, geomagnetic Kp index, and southward IMF Bz into HF radio, GNSS, and satellite operational risk tiers."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "zippopotam-global-postal-mcp",
+      "topic": "Zippopotam Global Postal",
+      "name": "Zippopotam Global Postal",
+      "tagline": "Global postal and ZIP code lookup across 60+ countries with coordinates, states, and place names.",
+      "knows": [
+        "Postal Codes",
+        "ZIP Code Lookup",
+        "Geocoding",
+        "Regional Logistics",
+        "Address Enrichment"
+      ],
+      "sources": "Official public API at https://api.zippopotam.us/, read live at call time. No key.",
+      "hosted_url": "https://zippopotam-global-postal-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/zippopotam-global-postal-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Calculate the great-circle distance in kilometers and miles between US ZIP 10001 and US ZIP 90210.",
+        "Batch resolve postal codes US 10001, DE 10115, FR 75001, and GB SW1A with coordinates."
+      ],
+      "tools": [
+        {
+          "name": "lookup_postal_code",
+          "title": "Lookup postal code",
+          "description": "Look up a postal or ZIP code in any of 60+ supported countries to retrieve place names, state/region, and WGS84 coordinates."
+        },
+        {
+          "name": "lookup_postal_codes_by_city",
+          "title": "Lookup postal codes by city",
+          "description": "Find all postal codes matching a country code, state/region abbreviation, and city name."
+        },
+        {
+          "name": "calculate_postal_distance",
+          "title": "Calculate postal distance",
+          "description": "Compute great-circle Haversine distance in kilometers and miles between two postal codes across any supported countries."
+        },
+        {
+          "name": "batch_lookup_postal_codes",
+          "title": "Batch lookup postal codes",
+          "description": "Resolve up to 10 postal codes in a single call for logistics routing, territory mapping, or address verification."
+        },
+        {
+          "name": "list_supported_postal_countries",
+          "title": "List supported postal countries",
+          "description": "List the 60+ supported ISO country codes, country names, and sample postal code formats accepted by Zippopotam."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "nager-global-holidays-mcp",
+      "topic": "Nager Global Holidays",
+      "name": "Nager Global Holidays",
+      "tagline": "Global public holidays, long weekends, and business-day checks across 100+ countries.",
+      "knows": [
+        "Public Holidays",
+        "Business Days",
+        "Long Weekends",
+        "Payroll Calendars",
+        "Settlement Schedules"
+      ],
+      "sources": "Official public API at https://date.nager.at/api/v3/, read live at call time. No key.",
+      "hosted_url": "https://nager-global-holidays-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nager-global-holidays-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check whether 2026-12-25 is a US business day and find the next valid settlement business day.",
+        "List all 2026 long weekends in Germany (DE) and identify which ones require a bridge day."
+      ],
+      "tools": [
+        {
+          "name": "get_public_holidays",
+          "title": "Get public holidays",
+          "description": "Fetch official public holidays for a given country and year including local names, global/regional scope, and holiday types."
+        },
+        {
+          "name": "get_long_weekends",
+          "title": "Get long weekends",
+          "description": "Retrieve extended long weekend blocks for a country and year including bridge day requirements for workforce planning."
+        },
+        {
+          "name": "get_next_public_holidays",
+          "title": "Get next public holidays",
+          "description": "Fetch upcoming public holidays for a specific country or worldwide over the next 7 days."
+        },
+        {
+          "name": "check_business_day",
+          "title": "Check business day",
+          "description": "Check whether a specific date is a weekend or public holiday in a country and return the next valid business day."
+        },
+        {
+          "name": "list_holiday_countries",
+          "title": "List holiday countries",
+          "description": "List all 100+ supported ISO country codes and names available in the Nager.Date public holiday registry."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
     }
   ]
 }

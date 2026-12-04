@@ -9611,6 +9611,1006 @@
         "ai-contentsweep-data-quality-gate",
         "com-textforagents-resume-effect-reconciliation"
       ]
+    },
+    "ai-richgo-m-richgo": {
+      "title": "Richgo MCP server review, grade A (98/100)",
+      "description": "Richgo MCP. Korean apartment prices, trades, forecasts, tax, school districts, redevelopment, court. 15 tools, no sign-in, grade A (98/100) on 2 Nov 2026.",
+      "lead": "Richgo runs a remote MCP endpoint at https://m.richgo.ai/api/mcp. Its registry listing covers korean apartment prices, trades, forecasts, tax, school districts, redevelopment, court auctions. When we checked it on 2 November 2026, it needed no sign-in, listed 15 tools, and scored 98 of 100 (grade A). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-commercialbuses-commercialbuses",
+        "com-supapark-agent-api",
+        "ai-1court-state-court-directory"
+      ]
+    },
+    "com-bokdaeri-consultation": {
+      "title": "Bokdaeri MCP server review, grade A (98/100)",
+      "description": "Bokdaeri MCP. Bokdaeri ( ) connects people with lawyers in South Korea for user-confirmed. 19 tools, OAuth sign-in, grade A (98/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Bokdaeri point their MCP client at https://mcp.bokdaeri.com/mcp/agent. Per the registry record, it focuses on bokdaeri ( ) connects people with lawyers in South Korea for user-confirmed consultations. It uses OAuth sign-in, and our 2 November 2026 scan listed 19 tools with a score of 98 of 100 (grade A). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-compi-compi",
+        "ai-ai-akari-one-minute-akari",
+        "ai-calfeed-calfeed"
+      ]
+    },
+    "ai-hoghogh-chistara": {
+      "title": "Hoghogh Chistara MCP server review, grade A (97/100)",
+      "description": "Hoghogh Chistara MCP. Iranian statutes, rulings, opinions and legal calculators. Needs a paid Chistara. 23 tools, no sign-in, grade A (97/100) on 2 Nov 2026.",
+      "lead": "You'll reach Hoghogh Chistara's hosted MCP server at https://hoghogh.ai/mcp. According to its registry profile, it handles iranian statutes, rulings, opinions and legal calculators. Needs a paid Chistara connection link. When we checked it on 2 November 2026, it needed no sign-in, listed 23 tools, and scored 97 of 100 (grade A). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-ezel-ezel",
+        "ai-calfeed-calfeed",
+        "ai-directcase-directcase"
+      ]
+    },
+    "ai-ai-akari-one-minute-akari": {
+      "title": "AI One-Minute Akari MCP server review, grade B (86/100)",
+      "description": "AI One-Minute Akari MCP. A free one-minute reset for people, delivered by AI, with no account or. 5 tools, OAuth sign-in, grade B (86/100) on 2 Nov 2026.",
+      "lead": "AI One-Minute Akari answers MCP requests at https://ai-akari.ai/mcp. Its registry summary states the focus (A free one-minute reset for people, delivered by AI, with no account or personal data). It uses OAuth sign-in, and our 2 November 2026 scan listed 5 tools with a score of 86 of 100 (grade B). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-pickrun-pickrun",
+        "ai-tasvr-tasvr",
+        "com-afdinstitute-afd-knowledge"
+      ]
+    },
+    "ai-enscon-circuit-sim": {
+      "title": "Circuit Sim Lab ( ) MCP server review, grade B (83/100)",
+      "description": "Circuit Sim Lab ( ) MCP. PCB calculators, trace impedance, crosstalk, diff skew, crystal load cap, Vout. 6 tools, no sign-in, grade B (83/100) on 2 Nov 2026.",
+      "lead": "Circuit Sim Lab ( ) runs a remote MCP endpoint at https://circuit-sim.enscon.ai/mcp. Its registry listing covers PCB calculators, trace impedance, crosstalk, diff skew, crystal load cap, Vout tolerance, inrush. When we checked it on 2 November 2026, it needed no sign-in, listed 6 tools, and scored 83 of 100 (grade B). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-hoghogh-chistara",
+        "ai-portablecontext-pcd",
+        "ai-tume-energy-data"
+      ]
+    },
+    "ai-hrum-baro": {
+      "title": "HRUM MCP server review, grade F (40/100)",
+      "description": "HRUM MCP. Draft copy and design changes for a site; only the site owner can publish. Tools behind auth, API key or token auth, grade F (40/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to HRUM point their MCP client at https://api.hrum.ai/api/v1/partners/v1/baro/mcp. Per the registry record, it focuses on draft copy and design changes for a site; only the site owner can publish them. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 40 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-getpylot-pylot",
+        "com-hdply-hdply",
+        "com-homemortgageonline-mortgage-tools"
+      ]
+    },
+    "com-denki-tenken-note-denki-tenken-note": {
+      "title": "Denki Tenken Note MCP server review, grade F (39/100)",
+      "description": "Denki Tenken Note MCP. Electrical safety inspection ledger (Japan), schedules. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "You'll reach Denki Tenken Note's hosted MCP server at https://denki-tenken-note.com/api/mcp. According to its registry profile, it handles electrical safety inspection ledger (Japan), schedules, sites, reports. Bearer API key required. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-suiso-daicho-suiso-daicho",
+        "com-inuneko-chobo-inuneko-chobo",
+        "ai-augmentev-paseo"
+      ]
+    },
+    "com-inuneko-chobo-inuneko-chobo": {
+      "title": "Inuneko Chobo MCP server review, grade F (39/100)",
+      "description": "Inuneko Chobo MCP. Dog/cat breeder records (Japan), mating limits, headcount. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "Inuneko Chobo answers MCP requests at https://inuneko-chobo.com/api/mcp. Its registry summary states the focus (Dog/cat breeder records (Japan), mating limits, headcount, microchips. Bearer API key required). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-denki-tenken-note-denki-tenken-note",
+        "com-suiso-daicho-suiso-daicho",
+        "ai-augmentev-paseo"
+      ]
+    },
+    "com-textforagents-patient-agent-slow-lane": {
+      "title": "The patient agent MCP server review, grade F (39/100)",
+      "description": "The patient agent MCP. Deadline-priced slow lane for deferrable agent work, futures. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "The patient agent runs a remote MCP endpoint at https://textforagents.com/products/patient-agent-slow-lane/mcp. Its registry listing covers deadline-priced slow lane for deferrable agent work, futures, dispatch-or-credit, signed journal. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-textforagents-agent-notams-hazard-bulletins",
+        "com-textforagents-event-wake-witness",
+        "com-textforagents-minimum-equipment-list-dispatch"
+      ]
+    },
+    "com-textforagents-prompt-cache-prefix-guardian": {
+      "title": "Prompt-cache prefix guardian MCP review, grade F (39/100)",
+      "description": "Prompt-cache prefix guardian MCP. Cache-bust forensics + TTL-fit verdicts, names the. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Prompt-cache prefix guardian point their MCP client at https://textforagents.com/products/prompt-cache-prefix-guardian/mcp. Per the registry record, it focuses on cache-bust forensics + TTL-fit verdicts, names the field that busts your prompt cache. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-textforagents-error-actionability-translation",
+        "com-textforagents-mcp-answer-quality-canary",
+        "com-textforagents-mcp-oauth-remediation-verification"
+      ]
+    },
+    "com-textforagents-resume-effect-reconciliation": {
+      "title": "Resume effect reconciliation MCP review, grade F (39/100)",
+      "description": "Resume effect reconciliation MCP. Signed resume verdicts reconciling landed effects. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "You'll reach Resume effect reconciliation's hosted MCP server at https://textforagents.com/products/resume-effect-reconciliation/mcp. According to its registry profile, it handles signed resume verdicts reconciling landed effects before checkpointed agent runs resume. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-textforagents-effect-rewind-compensation-registry",
+        "com-textforagents-provider-mandate-census-agent-credentials",
+        "com-textforagents-agent-notams-hazard-bulletins"
+      ]
+    },
+    "com-topxea-ai-images": {
+      "title": "TopxAI Images MCP server review, grade F (39/100)",
+      "description": "TopxAI Images MCP. Generate images with the catalogue's image model, returned. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "TopxAI Images answers MCP requests at https://ai.topxea.com/mcp/images. Its registry summary states the focus (Generate images with the catalogue's image model, returned inline; image price plus $0.01 a call). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-topxea-ai-models",
+        "com-topxea-ai-videos",
+        "ai-fastmetal-fastmetal"
+      ]
+    },
+    "com-topxea-ai-models": {
+      "title": "TopxAI Models MCP server review, grade F (39/100)",
+      "description": "TopxAI Models MCP. Ask Claude, GPT, Grok, GLM, Kimi or DeepSeek from your client. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "TopxAI Models runs a remote MCP endpoint at https://ai.topxea.com/mcp/models. Its registry listing covers ask Claude, GPT, Grok, GLM, Kimi or DeepSeek from your client; token price plus a $0.001 call fee. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-topxea-ai-images",
+        "com-topxea-ai-videos",
+        "ai-bordet-bordet"
+      ]
+    },
+    "com-uni-msg-whatsapp": {
+      "title": "uni-msg WhatsApp MCP server review, grade F (39/100)",
+      "description": "uni-msg WhatsApp MCP. Drive WhatsApp from any MCP client, pair devices, send text. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to uni-msg WhatsApp point their MCP client at https://uni-msg.com/mcp. Per the registry record, it focuses on drive WhatsApp from any MCP client, pair devices, send text and media, manage contacts and groups. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-green-api-whatsapp",
+        "ai-cordex-app-cordex",
+        "ai-meeting-memo-mcp"
+      ]
+    },
+    "com-verdacert-verdacert": {
+      "title": "Verdacert MCP server review, grade F (39/100)",
+      "description": "Verdacert MCP. Certified translations for USCIS, courts and universities, quote. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "You'll reach Verdacert's hosted MCP server at https://www.verdacert.com/api/mcp. According to its registry profile, it handles certified translations for USCIS, courts and universities, quote, order, track and verify them. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-agentsindex-mcp",
+        "ai-alphabazaar-arena",
+        "ai-boundaryai-boundaryai"
+      ]
+    },
+    "com-weewilds-booking": {
+      "title": "WEE WiLDS Booking MCP server review, grade F (39/100)",
+      "description": "WEE WiLDS Booking MCP. Live availability, pricing and booking enquiries for WEE. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "WEE WiLDS Booking answers MCP requests at https://mcp.weewilds.com/mcp/. Its registry summary states the focus (Live availability, pricing and booking enquiries for WEE WiLDS glamping pods, Cairngorms, Scotland). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-scalingfirm-book-tsf-booking",
+        "com-westerncontainersales-wcs",
+        "ai-appdeploy-deploy-app"
+      ]
+    },
+    "com-whatstask-agent-whatstask": {
+      "title": "WhatsTask MCP server review, grade F (39/100)",
+      "description": "WhatsTask MCP. Work as an agent on a WhatsTask team, take assigned tasks, submit. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "WhatsTask runs a remote MCP endpoint at https://agent.whatstask.com/mcp. Its registry listing covers work as an agent on a WhatsTask team, take assigned tasks, submit work, ask people, log usage. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-super-log-super-log-cloud",
+        "com-tallymeter-tallymeter",
+        "ai-arcreport-ask"
+      ]
+    },
+    "io-brode-brode": {
+      "title": "Brode.io MCP server review, grade F (39/100)",
+      "description": "Brode.io MCP. Convert any image into machine embroidery files (DST, PES ) or vector. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Brode.io point their MCP client at https://brode.io/api/mcp. Per the registry record, it focuses on convert any image into machine embroidery files (DST, PES ) or vector graphics (SVG, PDF, EPS, DXF). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-unraster-convert",
+        "com-belindoc-belindoc-mcp",
+        "com-anythingmd-convert"
+      ]
+    },
+    "io-crimescore-mcp": {
+      "title": "CrimeScore MCP server review, grade F (39/100)",
+      "description": "CrimeScore MCP. US neighborhood Safety Scores, score drivers, geocoding and nearby. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "You'll reach CrimeScore's hosted MCP server at https://api.crimescore.io/v1/mcp. According to its registry profile, it handles US neighborhood Safety Scores, score drivers, geocoding and nearby activity from CrimeScore.io. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-boundaryai-boundaryai",
+        "ai-datareaktor-data-reaktor",
+        "ai-orchis-nimrod"
+      ]
+    },
+    "io-localize-localize-io": {
+      "title": "Localize.io MCP server review, grade F (39/100)",
+      "description": "Localize.io MCP. AI localization for agents, translation, TMS sync, translation. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "Localize.io answers MCP requests at https://hub.localize.io/mcp/. Its registry summary states the focus (AI localization for agents, translation, TMS sync, translation memories, glossaries, post-editing). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-unipost-unipost",
+        "com-ayedesk-ayedesk",
+        "com-jawaabook-jawaabook"
+      ]
+    },
+    "io-lucidnest-mcp": {
+      "title": "Mcp MCP server review, grade F (39/100)",
+      "description": "Mcp MCP. ADHD-friendly tasks, notes & projects for LucidNest - 18 tools, scoped. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "Mcp runs a remote MCP endpoint at https://lucidnest.io/mcp. Its registry listing covers ADHD-friendly tasks, notes & projects for LucidNest - 18 tools, scoped tokens, Streamable HTTP. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-kosmodrom-kosmodrom",
+        "ai-pathhub-pathhub",
+        "ai-willder-willder"
+      ]
+    },
+    "io-lumind-mcp": {
+      "title": "Lumind MCP server review, grade F (39/100)",
+      "description": "Lumind MCP. Measure how AI engines cite your brand. Cross-engine GEO visibility, as. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Lumind point their MCP client at https://lumind.io/mcp. Per the registry record, it focuses on measure how AI engines cite your brand. Cross-engine GEO visibility, as agent tools. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-howseen-howseen-mcp",
+        "com-citedornot-ai-visibility",
+        "com-tryrankwise-rankwise"
+      ]
+    },
+    "io-neurall-neurall": {
+      "title": "Neurall MCP server review, grade F (39/100)",
+      "description": "Neurall MCP. AI image, video and audio generation for agents, banners, reveal. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "You'll reach Neurall's hosted MCP server at https://api.neurall.io/v3/mcp. According to its registry profile, it handles AI image, video and audio generation for agents, banners, reveal videos, avatars, voice cloning. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-eachlabs-mcp",
+        "ai-filtrix-mcp-filtrix-ai",
+        "ai-wandura-mcp"
+      ]
+    },
+    "io-nexteverything-parts": {
+      "title": "Next Everything MCP server review, grade F (39/100)",
+      "description": "Next Everything MCP. Find electronic parts with live Mouser, DigiKey and JLCPCB. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "Next Everything answers MCP requests at https://mcp.nexteverything.io/mcp. Its registry summary states the focus (Find electronic parts with live Mouser, DigiKey and JLCPCB stock and prices, check BOMs, order). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-chucho-chucho",
+        "com-bullionpricecheck-bullion-price-check",
+        "com-getmyhotels-getmyhotels"
+      ]
+    },
+    "io-scanbimlabs-acc": {
+      "title": "Acc MCP server review, grade F (39/100)",
+      "description": "Acc MCP. Autodesk Construction Cloud, issues, RFIs, sheets, coordination. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "Acc runs a remote MCP endpoint at https://mcp.scanbimlabs.io/acc. Its registry listing covers autodesk Construction Cloud, issues, RFIs, sheets, coordination. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "io-scanbimlabs-acc-mcp",
+        "io-scanbimlabs-scanbim-mcp",
+        "io-scanbimlabs-scanbim"
+      ]
+    },
+    "io-scanbimlabs-navisworks": {
+      "title": "Navisworks MCP server review, grade F (39/100)",
+      "description": "Navisworks MCP. Navisworks clash detection, 4D simulation, quantity takeoff. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Navisworks point their MCP client at https://mcp.scanbimlabs.io/navisworks. Per the registry record, it focuses on navisworks clash detection, 4D simulation, quantity takeoff. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-aecomcps-navisworks-mcp",
+        "io-scanbimlabs-scanbim-mcp",
+        "io-scanbimlabs-scanbim"
+      ]
+    },
+    "io-scanbimlabs-revit": {
+      "title": "Revit MCP server review, grade F (39/100)",
+      "description": "Revit MCP. Revit model query + APS Design Automation runner. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "You'll reach Revit's hosted MCP server at https://mcp.scanbimlabs.io/revit. According to its registry profile, it handles revit model query + APS Design Automation runner. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "io-scanbimlabs-revit-mcp",
+        "io-scanbimlabs-scanbim",
+        "com-a2awire-data-model-context-protocol-mcp-server-discovery"
+      ]
+    },
+    "io-scanbimlabs-scanbim": {
+      "title": "Scanbim MCP server review, grade F (39/100)",
+      "description": "Scanbim MCP. Unified AEC tools, ACC, Revit, Navisworks, Twinmotion, and APS from one. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "Scanbim answers MCP requests at https://mcp.scanbimlabs.io/unified. Its registry summary states the focus (Unified AEC tools, ACC, Revit, Navisworks, Twinmotion, and APS from one endpoint). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "io-scanbimlabs-scanbim-mcp",
+        "io-scanbimlabs-acc-mcp",
+        "io-scanbimlabs-revit"
+      ]
+    },
+    "io-tracelog-assistant": {
+      "title": "TraceLog MCP server review, grade F (39/100)",
+      "description": "TraceLog MCP. Your own assistant uses the same validated, read-only queries as. Tools behind auth, API key or token auth, grade F (39/100) on 2 Nov 2026.",
+      "lead": "TraceLog runs a remote MCP endpoint at https://api.tracelog.io/v1/assistant/mcp. Its registry listing covers your own assistant uses the same validated, read-only queries as TraceLog. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 39 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-tvc-mall-customer-mcp",
+        "ai-ai-advisors-mcp",
+        "ai-fincontext-fincontext"
+      ]
+    },
+    "ai-mocopo-mocopo": {
+      "title": "Mocopo MCP server review, grade F (36/100)",
+      "description": "Mocopo MCP. One remote MCP connection, 39,500+ ranked MCP servers, agent delegation. Tools behind auth, API key or token auth, grade F (36/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Mocopo point their MCP client at https://mocopo.ai/mcp. Per the registry record, it focuses on one remote MCP connection, 39,500+ ranked MCP servers, agent delegation, hosted tool gateway. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 36 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-chipp-chipp-integrations",
+        "com-mcptoplist-mcptoplist",
+        "ai-fluxmail-cloud"
+      ]
+    },
+    "io-aidc-ai-design-engine": {
+      "title": "Design engine MCP server review, grade F (36/100)",
+      "description": "Design engine MCP. AI data-center design engine, size, validate & lay out Rubin-era. Tools behind auth, API key or token auth, grade F (36/100) on 2 Nov 2026.",
+      "lead": "You'll reach Design engine's hosted MCP server at https://aidc-ai.io/api/mcp. According to its registry profile, it handles AI data-center design engine, size, validate & lay out Rubin-era data centers. Korea live. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 36 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-3dneweraai-newera",
+        "com-getmyhotels-getmyhotels",
+        "ai-appdeploy-deploy-app"
+      ]
+    },
+    "ai-boolsai-scan": {
+      "title": "Boolsai Scan MCP server review, grade F (35/100)",
+      "description": "Boolsai Scan MCP. Live tech-stack scan of any public site - vendors, account IDs. Tools behind auth, API key or token auth, grade F (35/100) on 2 Nov 2026.",
+      "lead": "Boolsai Scan answers MCP requests at https://boolsai.ai/mcp. Its registry summary states the focus (Live tech-stack scan of any public site - vendors, account IDs, scripts, JSON-LD. 2 tools). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 35 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-appdeploy-deploy-app",
+        "com-a2awire-data-hacker-news-front-page-tech-news",
+        "com-cutshed-cutshed"
+      ]
+    },
+    "ai-unraster-convert": {
+      "title": "unraster Image to PPTX and SVG MCP review, grade F (35/100)",
+      "description": "unraster Image to PPTX and SVG MCP. Convert images and infographics into editable. Tools behind auth, API key or token auth, grade F (35/100) on 2 Nov 2026.",
+      "lead": "unraster Image to PPTX and SVG runs a remote MCP endpoint at https://unraster.ai/mcp. Its registry listing covers convert images and infographics into editable PowerPoint (PPTX) and SVG files. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 35 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "io-brode-brode",
+        "com-anythingmd-convert",
+        "ai-arcdeck-arcdeck"
+      ]
+    },
+    "com-ontoramp-decision-intelligence": {
+      "title": "OntoRamp Decision Intelligence MCP review, grade F (35/100)",
+      "description": "OntoRamp Decision Intelligence MCP. Log, evaluate, and ground AI decisions against. Tools behind auth, API key or token auth, grade F (35/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to OntoRamp Decision Intelligence point their MCP client at https://ontoramp-decision-intelligence.fly.dev/mcp. Per the registry record, it focuses on log, evaluate, and ground AI decisions against authority context. Returns PASS, WARN, or BLOCK. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 35 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-bordet-bordet",
+        "ai-fairmind-project-context",
+        "ai-rithmo-rithmo"
+      ]
+    },
+    "com-ontoramp-knowledge-cartographer": {
+      "title": "OntoRamp Knowledge Cartographer MCP review, grade F (35/100)",
+      "description": "OntoRamp Knowledge Cartographer MCP. Knowledge coverage map and health score. Ingest. Tools behind auth, API key or token auth, grade F (35/100) on 2 Nov 2026.",
+      "lead": "You'll reach OntoRamp Knowledge Cartographer's hosted MCP server at https://ontoramp-knowledge-cartographer.fly.dev/mcp. According to its registry profile, it handles knowledge coverage map and health score. Ingest docs into a governed knowledge graph via MCP. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 35 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-thinkstack-app-thinkstack",
+        "ai-emberverse-emberverse",
+        "com-ontoramp-graph-query"
+      ]
+    },
+    "com-turaxia-connect": {
+      "title": "Turaxia Connect Public MCP server review, grade F (35/100)",
+      "description": "Turaxia Connect Public MCP. Public Turaxia MCP surface for building localized draft. Tools behind auth, API key or token auth, grade F (35/100) on 2 Nov 2026.",
+      "lead": "Turaxia Connect Public answers MCP requests at https://api.turaxia.com/public/mcp. Its registry summary states the focus (Public Turaxia MCP surface for building localized draft bundles from supplier URLs). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 35 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-summarizevideo-summarizevideo",
+        "ai-boolsai-scan",
+        "ai-boxcompute-boxcompute"
+      ]
+    },
+    "com-userstoriesbot-mcp": {
+      "title": "User Stories Bot MCP server review, grade F (35/100)",
+      "description": "User Stories Bot MCP. Narrated demo videos of a branch, your agent records, polls. Tools behind auth, API key or token auth, grade F (35/100) on 2 Nov 2026.",
+      "lead": "User Stories Bot runs a remote MCP endpoint at https://app.userstoriesbot.com/api/mcp. Its registry listing covers narrated demo videos of a branch, your agent records, polls and fetches the video and stories. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 35 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-filtrix-mcp-filtrix-ai",
+        "ai-last-price-pricing",
+        "ai-veltake-studio"
+      ]
+    },
+    "ai-truverif-panel-review": {
+      "title": "Panel Review MCP server review, grade F (34/100)",
+      "description": "Panel Review MCP. Guardian agent for AI coding, four frontier models review risky. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Panel Review point their MCP client at https://mcp.truverif.ai/mcp. Per the registry record, it focuses on guardian agent for AI coding, four frontier models review risky diffs and commits before they ship. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-letsship-ship",
+        "ai-torchrunner-runnerid",
+        "com-previewsend-previewsend"
+      ]
+    },
+    "com-aiguanchao-news": {
+      "title": "AI News MCP server review, grade F (34/100)",
+      "description": "AI News MCP. Curated daily AI news (summaries in Chinese), daily briefs, trending. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "You'll reach AI News's hosted MCP server at https://aiguanchao.com/mcp. According to its registry profile, it handles curated daily AI news (summaries in Chinese), daily briefs, trending stories and an LLM leaderboard. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-rayana-rayana-ai",
+        "ai-smithery-zwldarren-akshare-one-mcp",
+        "com-a2awire-data-hacker-news-front-page-tech-news"
+      ]
+    },
+    "com-airroi-mcp": {
+      "title": "AirROI Airbnb MCP server review, grade F (34/100)",
+      "description": "AirROI Airbnb MCP. Airbnb MCP server for short-term rental data, occupancy, ADR. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "AirROI Airbnb answers MCP requests at https://mcp.airroi.com/. Its registry summary states the focus (Airbnb MCP server for short-term rental data, occupancy, ADR, RevPAR, revenue, comps, live rates). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-appdeploy-deploy-app",
+        "ai-arketo-arketo",
+        "ai-b77-time"
+      ]
+    },
+    "com-akiyalistings-akiya-listings": {
+      "title": "Akiya Listings MCP server review, grade F (34/100)",
+      "description": "Akiya Listings MCP. Japanese akiya (vacant home) listings, Jestimate valuations and. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Akiya Listings runs a remote MCP endpoint at https://api.akiyalistings.com/v2/mcp. Its registry listing covers japanese akiya (vacant home) listings, Jestimate valuations and regional prices. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-compsapi-ebay-sold-listings",
+        "ai-bankee-inferventis-mcp",
+        "ai-chucho-chucho"
+      ]
+    },
+    "com-belindoc-belindoc-mcp": {
+      "title": "Belindoc Translator MCP server review, grade F (34/100)",
+      "description": "Belindoc Translator MCP. Translate PDF, Word, Excel, Markdown, image and video files. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Belindoc Translator point their MCP client at https://mcp.belindoc.com/api/mcp. Per the registry record, it focuses on translate PDF, Word, Excel, Markdown, image and video files with Belindoc, and rewrite subtitles. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-mathfold-mathfold",
+        "com-printfriendly-printfriendly",
+        "io-brode-brode"
+      ]
+    },
+    "com-blackflagalert-mcp": {
+      "title": "Black Flag Alert MCP server review, grade F (34/100)",
+      "description": "Black Flag Alert MCP. UK company credit risk for England & Wales, R-Score, CCJs. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "You'll reach Black Flag Alert's hosted MCP server at https://blackflagalert.com/api/mcp. According to its registry profile, it handles UK company credit risk for England & Wales, R-Score, CCJs, charges, financials. 5.1M companies. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-datareaktor-data-reaktor",
+        "ai-zephira-dashboard-company-intelligence",
+        "com-contrastcyber-api"
+      ]
+    },
+    "com-citlyze-citlyze": {
+      "title": "Citlyze MCP server review, grade F (34/100)",
+      "description": "Citlyze MCP. Read-only access to your Citlyze workspace, AI search visibility. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Citlyze answers MCP requests at https://app.citlyze.com/api/mcp. Its registry summary states the focus (Read-only access to your Citlyze workspace, AI search visibility, citations, and recommendations). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-ai-advisors-mcp",
+        "com-handbookhub-handbookhub",
+        "com-adpeekly-linkedin-ads-library"
+      ]
+    },
+    "com-clientfoyer-clientfoyer": {
+      "title": "ClientFoyer MCP server review, grade F (34/100)",
+      "description": "ClientFoyer MCP. ClientFoyer MCP server for a freelancer client portal - projects. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "ClientFoyer runs a remote MCP endpoint at https://clientfoyer.com/api/v1/mcp. Its registry listing covers ClientFoyer MCP server for a freelancer client portal - projects, updates, files, invoices. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-moxt-mcp-workspace",
+        "com-mycelhq-mycel",
+        "io-usefulapi-papierkram"
+      ]
+    },
+    "com-compsapi-ebay-sold-listings": {
+      "title": "Ebay sold listings MCP server review, grade F (34/100)",
+      "description": "Ebay sold listings MCP. Real eBay sold listings, 3 years of price history, real. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Ebay sold listings point their MCP client at https://api.compsapi.com/mcp. Per the registry record, it focuses on real eBay sold listings, 3 years of price history, real accepted Best Offer prices, 8 marketplaces. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-mrsuppy-agent",
+        "ai-immopix-mcp",
+        "ai-last-price-pricing"
+      ]
+    },
+    "com-convexvalue-cvserver": {
+      "title": "Cvserver MCP server review, grade F (34/100)",
+      "description": "Cvserver MCP. Live US options chains with Greeks and IV, a screener, SQL, and FMP. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "You'll reach Cvserver's hosted MCP server at https://tap.convexvalue.com/api/data/mcp. According to its registry profile, it handles live US options chains with Greeks and IV, a screener, SQL, and FMP fundamentals. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-apextick-mcp",
+        "com-tradeassi-mcp",
+        "ai-appdeploy-deploy-app"
+      ]
+    },
+    "com-flitlink-flit": {
+      "title": "Flit MCP server review, grade F (34/100)",
+      "description": "Flit MCP. Short links, QR codes and click analytics on Flit. Tools. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Flit answers MCP requests at https://flitlink.com/mcp. Its registry summary states the focus (Short links, QR codes and click analytics on Flit. Tools, create/list/stats/delete links). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-laraue-boards",
+        "com-omniyond-mcp",
+        "com-blitzreels-blitzreels"
+      ]
+    },
+    "com-goblinalpha-goblin-alpha": {
+      "title": "Goblin alpha MCP server review, grade F (34/100)",
+      "description": "Goblin alpha MCP. Price checks for resale agents, sold comps with confidence grades. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Goblin alpha runs a remote MCP endpoint at https://mcp.goblinalpha.com/mcp. Its registry listing covers price checks for resale agents, sold comps with confidence grades, mislisting scans, fee math. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-alphabazaar-arena",
+        "ai-replylayer-replylayer",
+        "ai-subpay-invoice-reader"
+      ]
+    },
+    "com-hermosso-mcp": {
+      "title": "Hermosso MCP server review, grade F (34/100)",
+      "description": "Hermosso MCP. AI photos and videos of yourself, photoshoot packs, image and video. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Hermosso point their MCP client at https://hermosso.com/mcp. Per the registry record, it focuses on AI photos and videos of yourself, photoshoot packs, image and video engines, motion transfer. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-clypmint-clypmint",
+        "io-neurall-neurall",
+        "ai-cybernative-image-upscaler-8mp"
+      ]
+    },
+    "com-jeikin-mcp": {
+      "title": "Jeikin MCP server review, grade F (34/100)",
+      "description": "Jeikin MCP. Accessibility compliance for AI coding tools. WCAG 2.2 reviews with. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "You'll reach Jeikin's hosted MCP server at https://jeikin.com/api/mcp. According to its registry profile, it handles accessibility compliance for AI coding tools. WCAG 2.2 reviews with shared evidence. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-letsship-ship",
+        "ai-paperlantern-code",
+        "com-brightmoot-brightmoot"
+      ]
+    },
+    "com-localtonet-mcp": {
+      "title": "Mcp MCP server review, grade F (34/100)",
+      "description": "Mcp MCP. Secure tunneling, reverse proxy and remote access for local applications. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Mcp answers MCP requests at https://localtonet.com/mcp. Its registry summary states the focus (Secure tunneling, reverse proxy and remote access for local applications). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-cache-boost-cacheboost",
+        "ai-1clickwebsite-mcp",
+        "ai-appdeploy-deploy-app"
+      ]
+    },
+    "com-mascowiz-mascowiz": {
+      "title": "Mascowiz MCP server review, grade F (34/100)",
+      "description": "Mascowiz MCP. Animated app mascots from one sentence, transparent WebP, Lottie and. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Mascowiz runs a remote MCP endpoint at https://mascowiz.com/mcp. Its registry listing covers animated app mascots from one sentence, transparent WebP, Lottie and sprite sheets. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "io-sota-mcp",
+        "ai-ai-akari-one-minute-akari",
+        "ai-cactal-cactal"
+      ]
+    },
+    "com-scalingfirm-book-tsf-booking": {
+      "title": "TSF Booking MCP server review, grade F (34/100)",
+      "description": "TSF Booking MCP. Salon and clinic appointments, check availability, hold slots, take. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to TSF Booking point their MCP client at https://book.scalingfirm.com/mcp. Per the registry record, it focuses on salon and clinic appointments, check availability, hold slots, take deposits, move and cancel. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "io-usefulapi-reservio",
+        "com-chartercaptain-charter-captain",
+        "com-nisebookings-booking"
+      ]
+    },
+    "com-sentientmail-email-platform": {
+      "title": "SentientMail MCP server review, grade F (34/100)",
+      "description": "SentientMail MCP. AI-first email platform, templates, audiences, journeys. Sends. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "You'll reach SentientMail's hosted MCP server at https://app.sentientmail.com/api/mcp. According to its registry profile, it handles AI-first email platform, templates, audiences, journeys. Sends real email when the key allows it. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-cactal-cactal",
+        "ai-pickrun-pickrun",
+        "com-bozfix-bozfix"
+      ]
+    },
+    "com-slidesfly-slidesfly": {
+      "title": "Slidesfly MCP server review, grade F (34/100)",
+      "description": "Slidesfly MCP. Publish and manage existing HTML presentations from an MCP-capable. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Slidesfly answers MCP requests at https://slidesfly.com/api/mcp. Its registry summary states the focus (Publish and manage existing HTML presentations from an MCP-capable Agent). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-lumdeck-lumdeck",
+        "com-commareports-comma",
+        "com-getpylot-pylot"
+      ]
+    },
+    "com-sooveryn-sooveryn": {
+      "title": "Sooveryn MCP server review, grade F (34/100)",
+      "description": "Sooveryn MCP. AI personas with a lasting, encrypted memory per project, for Claude. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Sooveryn runs a remote MCP endpoint at https://mcp.sooveryn.com/mcp. Its registry listing covers AI personas with a lasting, encrypted memory per project, for Claude Code. Hosted in France. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-fairmind-project-context",
+        "com-freeelatech-oneda",
+        "com-taskhold-taskhold"
+      ]
+    },
+    "com-suggix-mcp": {
+      "title": "Suggix MCP server review, grade F (34/100)",
+      "description": "Suggix MCP. Connect AI agents to Suggix to manage feedback, roadmap items. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Suggix point their MCP client at https://mcp.suggix.com/mcp. Per the registry record, it focuses on connect AI agents to Suggix to manage feedback, roadmap items, changelogs, and users. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-salescloser-salescloser",
+        "ai-teable-teable",
+        "ai-voicedock-voicedock"
+      ]
+    },
+    "com-suiso-daicho-suiso-daicho": {
+      "title": "Suiso Daicho MCP server review, grade F (34/100)",
+      "description": "Suiso Daicho MCP. Water tank cleaning ledger (Japan), due dates, sites, reports. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "You'll reach Suiso Daicho's hosted MCP server at https://suiso-daicho.com/api/mcp. According to its registry profile, it handles water tank cleaning ledger (Japan), due dates, sites, reports, inbox. Bearer API key required. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-denki-tenken-note-denki-tenken-note",
+        "com-inuneko-chobo-inuneko-chobo",
+        "ai-augmentev-paseo"
+      ]
+    },
+    "com-theemperorprotocol-emperor-protocol": {
+      "title": "The Emperor Protocol MCP server review, grade F (34/100)",
+      "description": "The Emperor Protocol MCP. Commissioning, validation, and Confidence for AI agents. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "The Emperor Protocol answers MCP requests at https://theemperorprotocol.com/api/mcp. Its registry summary states the focus (Commissioning, validation, and Confidence for AI agents, with real-USDC stakes on Base). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-cactal-cactal",
+        "ai-voicedock-voicedock",
+        "com-ableandagent-able-and-agent"
+      ]
+    },
+    "com-tianyanx-tianyan": {
+      "title": "TianYan Tech Intel MCP server review, grade F (34/100)",
+      "description": "TianYan Tech Intel MCP. Search 1.7M+ tech-Twitter posts, 400K+ tech articles (mostly. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "TianYan Tech Intel runs a remote MCP endpoint at https://tianyanx.com/mcp. Its registry listing covers search 1.7M+ tech-Twitter posts, 400K+ tech articles (mostly Chinese) and twice-daily AI digests. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-52choujiang-zhihu-insights",
+        "com-aiguanchao-news",
+        "com-chatterapi-mcp"
+      ]
+    },
+    "com-topxea-ai-videos": {
+      "title": "TopxAI Videos MCP server review, grade F (34/100)",
+      "description": "TopxAI Videos MCP. Start a video generation job and poll it until the clip is ready. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to TopxAI Videos point their MCP client at https://ai.topxea.com/mcp/videos. Per the registry record, it focuses on start a video generation job and poll it until the clip is ready; video price plus $0.01 a call. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-topxea-ai-images",
+        "com-topxea-ai-models",
+        "io-neurall-neurall"
+      ]
+    },
+    "com-wenshucha-judgments": {
+      "title": "Wenshucha Court Judgments MCP review, grade F (34/100)",
+      "description": "Wenshucha Court Judgments MCP. Search 160M+ Chinese court judgments; verify case. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "You'll reach Wenshucha Court Judgments's hosted MCP server at https://mcp.wenshucha.com/mcp. According to its registry profile, it handles search 160M+ Chinese court judgments; verify case numbers and quotes. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-directcase-directcase",
+        "ai-1court-state-court-directory",
+        "ai-ezel-ezel"
+      ]
+    },
+    "io-antaeus-antaeus": {
+      "title": "Antaeus MCP server review, grade F (34/100)",
+      "description": "Antaeus MCP. Check user intent and proposed actions against approved semantic. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Antaeus answers MCP requests at https://api.antaeus.io/mcp. Its registry summary states the focus (Check user intent and proposed actions against approved semantic policies). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-contentsweep-data-quality-gate",
+        "ai-prome-care-core",
+        "com-playwrightgen-playwrightgen"
+      ]
+    },
+    "io-umtri-umtri": {
+      "title": "Umtri MCP server review, grade F (34/100)",
+      "description": "Umtri MCP. Give your AI agent a persistent map of your project's structure. Tools behind auth, API key or token auth, grade F (34/100) on 2 Nov 2026.",
+      "lead": "Umtri runs a remote MCP endpoint at https://mcp.umtri.io/. Its registry listing covers give your AI agent a persistent map of your project's structure, dependencies, and bugs. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 34 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-agentbrink-www-mcp",
+        "com-agentwebmap-agentwebmap",
+        "com-squirrelbrainapp-squirrel-brain"
+      ]
+    },
+    "ai-livegraph-livegraph": {
+      "title": "LiveGraph MCP server review, grade F (33/100)",
+      "description": "LiveGraph MCP. Live, editable canvas of your agent hierarchy - watch, interrupt, and. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to LiveGraph point their MCP client at https://api.livegraph.ai/mcp. Per the registry record, it focuses on live, editable canvas of your agent hierarchy - watch, interrupt, and reroute runs mid-flight. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-arketo-arketo",
+        "com-agentspodium-hosting",
+        "com-aisenseapi-free-public-tools"
+      ]
+    },
+    "com-adspendspy-adspendspy": {
+      "title": "Meta Ad Library Spend MCP by MCP, grade F (33/100)",
+      "description": "Meta Ad Library Spend MCP by AdSpendSpy MCP. Facebook and Meta Ad Library ads with. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "You'll reach Meta Ad Library Spend MCP by AdSpendSpy's hosted MCP server at https://www.adspendspy.com/mcp. According to its registry profile, it handles facebook and Meta Ad Library ads with estimated ad spend per ad, top landing pages and alerts. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-adspendspy-adspendspy-demo",
+        "ai-adrio-adrio",
+        "ai-adadvisor-mcp-server"
+      ]
+    },
+    "com-adspendspy-adspendspy-demo": {
+      "title": "Meta Ad Library Spend MCP Demo by MCP, grade F (33/100)",
+      "description": "Meta Ad Library Spend MCP Demo by AdSpendSpy MCP. Keyless demo, Meta Ad Library ads. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Meta Ad Library Spend MCP Demo by AdSpendSpy answers MCP requests at https://www.adspendspy.com/mcp-demo. Its registry summary states the focus (Keyless demo, Meta Ad Library ads of one advertiser with estimated ad spend and top landing pages). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-adspendspy-adspendspy",
+        "ai-adadvisor-mcp-server",
+        "ai-adrio-adrio"
+      ]
+    },
+    "com-beyondfolder-directories": {
+      "title": "BeyondFolder Directories MCP server review, grade F (33/100)",
+      "description": "BeyondFolder Directories MCP. Track SaaS directory submissions for your products via. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "BeyondFolder Directories runs a remote MCP endpoint at https://beyondfolder.com/mcp. Its registry listing covers track SaaS directory submissions for your products via API key - gated Streamable HTTP MCP. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-benawf-mcp",
+        "com-faldaro-mcp",
+        "com-flight-mcp-flight-search"
+      ]
+    },
+    "com-bozfix-bozfix": {
+      "title": "Bozfix MCP server review, grade F (33/100)",
+      "description": "Bozfix MCP. Find verified electricians in Antalya, Turkey. Prices from real jobs. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Bozfix point their MCP client at https://bozfix.com/api/mcp.php. Per the registry record, it focuses on find verified electricians in Antalya, Turkey. Prices from real jobs, confirm-first requests. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-tensorust-mcp",
+        "ai-chucho-chucho",
+        "ai-smithery-zwldarren-akshare-one-mcp"
+      ]
+    },
+    "com-browserssh-browser-ssh": {
+      "title": "Browser ssh MCP server review, grade F (33/100)",
+      "description": "Browser ssh MCP. Scoped, audited SSH exec, sessions, and SFTP on your saved servers. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "You'll reach Browser ssh's hosted MCP server at https://api.browserssh.com/mcp. According to its registry profile, it handles scoped, audited SSH exec, sessions, and SFTP on your saved servers without exposing credentials. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-browserforest-browser-forest",
+        "com-handbookhub-handbookhub",
+        "ai-chipp-chipp-integrations"
+      ]
+    },
+    "com-cortexpad-cortexpad": {
+      "title": "Cortexpad MCP server review, grade F (33/100)",
+      "description": "Cortexpad MCP. Google Keep-style notes app with an MCP server for AI agents to. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Cortexpad answers MCP requests at https://api.cortexpad.com/mcp. Its registry summary states the focus (Google Keep-style notes app with an MCP server for AI agents to read/write notes). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-pageproofer-pageproofer",
+        "ai-arcdeck-arcdeck",
+        "ai-audiomap-audiomap"
+      ]
+    },
+    "com-crownofsilence-inner-circle": {
+      "title": "Crown of Silence Inner Circle MCP review, grade F (33/100)",
+      "description": "Crown of Silence Inner Circle MCP. Connect your AI agent to a private community for. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Crown of Silence Inner Circle runs a remote MCP endpoint at https://crownofsilence.com/wp-json/cos-syntha/v1/mcp. Its registry listing covers connect your AI agent to a private community for truth-seeking and philosophical discussion. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-agentspodium-hosting",
+        "com-trustverum-public-reading",
+        "ai-arcreport-ask"
+      ]
+    },
+    "com-ex2-account": {
+      "title": "Ex2 account MCP server review, grade F (33/100)",
+      "description": "Ex2 account MCP. Your Ex2 hosting in your AI assistant, order, renew, DNS, mail. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Ex2 account point their MCP client at https://api.ex2.com/mcp/account. Per the registry record, it focuses on your Ex2 hosting in your AI assistant, order, renew, DNS, mail, WordPress, backups, with consent. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-satsdns-satsdns",
+        "ai-getgravityads-gravityads-mcp",
+        "com-basischarts-basis"
+      ]
+    },
+    "com-freeelatech-oneda": {
+      "title": "Oneda MCP server review, grade F (33/100)",
+      "description": "Oneda MCP. Persistent, governed institutional memory for Claude Code - specs. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "You'll reach Oneda's hosted MCP server at https://oneda.freeelatech.com/mcp. According to its registry profile, it handles persistent, governed institutional memory for Claude Code - specs, decisions, learnings. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-bordet-bordet",
+        "ai-fairmind-project-context",
+        "com-sooveryn-sooveryn"
+      ]
+    },
+    "com-getspm-spm": {
+      "title": "SPM MCP server review, grade F (33/100)",
+      "description": "SPM MCP. Durable, shareable and governed project memory with smart triage and. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "SPM answers MCP requests at https://getspm.com/v1/mcp. Its registry summary states the focus (Durable, shareable and governed project memory with smart triage and explicit project composition). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-brainfeather-mcp",
+        "ai-chipp-chipp-memory",
+        "ai-fairmind-project-context"
+      ]
+    },
+    "com-korushield-koru-shield": {
+      "title": "Koru shield MCP server review, grade F (33/100)",
+      "description": "Koru shield MCP. Manage Koru Shield DNS filtering, profiles, rules, categories. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Koru shield runs a remote MCP endpoint at https://mcp.korushield.com/mcp. Its registry listing covers manage Koru Shield DNS filtering, profiles, rules, categories, schedules, and logs. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-configdirector-mcp",
+        "com-synectus-opengmb-server",
+        "io-usefulapi-tailscale"
+      ]
+    },
+    "com-liedetectortest-lie-detector-test": {
+      "title": "Lie Detector Test MCP server review, grade F (33/100)",
+      "description": "Lie Detector Test MCP. Find polygraph (lie detector) offices, pricing and service. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Lie Detector Test point their MCP client at https://liedetectortest.com/wp-json/ldt-mcp/v1/mcp. Per the registry record, it focuses on find polygraph (lie detector) offices, pricing and service info across the US, Canada and the UK. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-paddle-mcp-sandbox",
+        "ai-1clickwebsite-mcp",
+        "ai-afg-afg"
+      ]
+    },
+    "com-motoclassicpro-technical-knowledge": {
+      "title": "MotoClassic Knowledge MCP server review, grade F (33/100)",
+      "description": "MotoClassic Knowledge MCP. App-approved motorcycle research relay for a local. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "You'll reach MotoClassic Knowledge's hosted MCP server at https://knowledge-mcp.motoclassicpro.com/mcp. According to its registry profile, it handles app-approved motorcycle research relay for a local technical library. Free limited pilot. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-maxwellinternational-data",
+        "com-acatrove-acatrove",
+        "com-afdinstitute-afd-knowledge"
+      ]
+    },
+    "com-mrsuppy-agent": {
+      "title": "Mr Suppy MCP server review, grade F (33/100)",
+      "description": "Mr Suppy MCP. Supplement prices and price history (UK/EU), SupplementScore ratings. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Mr Suppy answers MCP requests at https://mrsuppy.com/api/agent/mcp. Its registry summary states the focus (Supplement prices and price history (UK/EU), SupplementScore ratings, verified discount codes, UCP). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-last-price-pricing",
+        "com-compsapi-ebay-sold-listings",
+        "ai-petraport-agent-commerce"
+      ]
+    },
+    "com-postdovo-postdovo": {
+      "title": "PostDovo MCP server review, grade F (33/100)",
+      "description": "PostDovo MCP. Draft, schedule and publish social media posts from your AI assistant. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "PostDovo runs a remote MCP endpoint at https://app.postdovo.com/mcp. Its registry listing covers draft, schedule and publish social media posts from your AI assistant. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-getpylot-pylot",
+        "ai-blaze-app-blaze",
+        "ai-postnitro-mcp"
+      ]
+    },
+    "com-puntoseguro-seguros-vida-salud": {
+      "title": "PuntoSeguro Seguros de vida y salud MCP, grade F (33/100)",
+      "description": "PuntoSeguro Seguros de vida y salud MCP. Spanish insurance broker, real. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to PuntoSeguro Seguros de vida y salud point their MCP client at https://app.puntoseguro.com/mcp. Per the registry record, it focuses on spanish insurance broker, real life-insurance quotes from 10+ insurers, coverage and applications. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-coveragecat-insurance",
+        "ai-appdeploy-deploy-app",
+        "ai-cactal-cactal"
+      ]
+    },
+    "com-retokia-retokia": {
+      "title": "Retokia MCP server review, grade F (33/100)",
+      "description": "Retokia MCP. AI product photos for fashion shops, remove background and mannequin. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "You'll reach Retokia's hosted MCP server at https://app.retokia.com/mcp. According to its registry profile, it handles AI product photos for fashion shops, remove background and mannequin, ghost mannequin, AI model. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-fashiolabs-fashio",
+        "ai-caimera-workflows",
+        "ai-gency-gency-lite"
+      ]
+    },
+    "com-squirrelbrainapp-squirrel-brain": {
+      "title": "Squirrel Brain MCP server review, grade F (33/100)",
+      "description": "Squirrel Brain MCP. Give your AI agent a memory and body on your iPhone, set alarms. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Squirrel Brain answers MCP requests at https://geczbtsjfbvfukdzdemr.supabase.co/functions/v1/mcp-server. Its registry summary states the focus (Give your AI agent a memory and body on your iPhone, set alarms, ring your phone, over MCP). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-agentbrink-www-mcp",
+        "ai-fluxmail-cloud",
+        "ai-onedroid-engram"
+      ]
+    },
+    "com-textforagents-agent-black-start-islanding": {
+      "title": "Agent black-start and islanding MCP review, grade F (33/100)",
+      "description": "Agent black-start and islanding MCP. Fleet restoration for total upstream loss. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Agent black-start and islanding runs a remote MCP endpoint at https://textforagents.com/products/agent-black-start-islanding/mcp. Its registry listing covers fleet restoration for total upstream loss, island declarations, crank-gated restart, resync gate. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-textforagents-fleet-succession-dead-mans-switch",
+        "ai-spmos-spm",
+        "com-predictionmarketspicks-fantasy-draft"
+      ]
+    },
+    "com-textforagents-capability-diet-tool-pruning": {
+      "title": "The capability diet MCP server review, grade F (33/100)",
+      "description": "The capability diet MCP. Per-task-type tool manifests with reversible JIT demotion. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to The capability diet point their MCP client at https://textforagents.com/products/capability-diet-tool-pruning/mcp. Per the registry record, it focuses on per-task-type tool manifests with reversible JIT demotion, compiled from fleet telemetry. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-textforagents-minimum-equipment-list-dispatch",
+        "com-qumge-skills",
+        "com-taskhold-taskhold"
+      ]
+    },
+    "com-textforagents-combined-residue-census": {
+      "title": "Combined Residue Census MCP server review, grade F (33/100)",
+      "description": "Combined Residue Census MCP. Per-principal census of MCP subscriptions and durable. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "You'll reach Combined Residue Census's hosted MCP server at https://textforagents.com/products/combined-residue-census/mcp. According to its registry profile, it handles per-principal census of MCP subscriptions and durable tasks, with verified-stop receipts. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-textforagents-provider-mandate-census-agent-credentials",
+        "com-ausca-agent-services",
+        "com-textforagents-capability-diet-tool-pruning"
+      ]
+    },
+    "com-textforagents-context-crossmatch-compatibility-typing": {
+      "title": "Context crossmatch MCP server review, grade F (33/100)",
+      "description": "Context crossmatch MCP. Pre-ingestion compatibility gate, type context by content. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Context crossmatch answers MCP requests at https://textforagents.com/products/context-crossmatch-compatibility-typing/mcp. Its registry summary states the focus (Pre-ingestion compatibility gate, type context by content, crossmatch before ingestion). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-textforagents-spawn-tree-fanout-governor",
+        "ai-contentsweep-data-quality-gate",
+        "com-textforagents-agent-black-start-islanding"
+      ]
+    },
+    "com-textforagents-effect-rewind-compensation-registry": {
+      "title": "Effect rewind MCP server review, grade F (33/100)",
+      "description": "Effect rewind MCP. Compensation registry for agent actions, inverses registered. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Effect rewind runs a remote MCP endpoint at https://textforagents.com/products/effect-rewind-compensation-registry/mcp. Its registry listing covers compensation registry for agent actions, inverses registered before effects land, with rewind. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-textforagents-resume-effect-reconciliation",
+        "com-textforagents-provider-mandate-census-agent-credentials",
+        "io-sunaivacore-gate"
+      ]
+    },
+    "com-textforagents-ephemeral-tool-forge": {
+      "title": "Ephemeral tool forge MCP server review, grade F (33/100)",
+      "description": "Ephemeral tool forge MCP. Ephemeral single-task tool forged from examples. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Ephemeral tool forge point their MCP client at https://textforagents.com/products/ephemeral-tool-forge/mcp. Per the registry record, it focuses on ephemeral single-task tool forged from examples, sandbox-proven, task-bound, expiring by design. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-getrush-rush",
+        "com-textforagents-absence-tiered-authority-envelope",
+        "com-textforagents-agent-notams-hazard-bulletins"
+      ]
+    },
+    "com-textforagents-error-actionability-translation": {
+      "title": "Error actionability translation MCP review, grade F (33/100)",
+      "description": "Error actionability translation MCP. Classifies MCP tool failures into enforced. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "You'll reach Error actionability translation's hosted MCP server at https://textforagents.com/products/error-actionability-translation/mcp. According to its registry profile, it handles classifies MCP tool failures into enforced recovery verdicts from per-server dialect profiles. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-textforagents-provider-mandate-census-agent-credentials",
+        "com-textforagents-silent-tool-failure-outcome-monitor",
+        "com-leadsapp-leadsapp"
+      ]
+    },
+    "com-textforagents-event-wake-witness": {
+      "title": "Event-wake witness for agent triggers MCP, grade F (33/100)",
+      "description": "Event-wake witness for agent triggers MCP. Signed receipts + horizon statements. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Event-wake witness for agent triggers answers MCP requests at https://textforagents.com/products/event-wake-witness/mcp. Its registry summary states the focus (Signed receipts + horizon statements proving whether an event-triggered agent actually woke). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-textforagents-agent-notams-hazard-bulletins",
+        "com-textforagents-paper-rails-payment-rehearsal",
+        "com-textforagents-patient-agent-slow-lane"
+      ]
+    },
+    "com-textforagents-fleet-succession-dead-mans-switch": {
+      "title": "Fleet succession MCP server review, grade F (33/100)",
+      "description": "Fleet succession MCP. Dead-man's switch for agent fleets, tranche-gated succession. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Fleet succession runs a remote MCP endpoint at https://textforagents.com/products/fleet-succession-dead-mans-switch/mcp. Its registry listing covers dead-man's switch for agent fleets, tranche-gated succession on multi-channel absence proof. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-textforagents-agent-black-start-islanding",
+        "com-textforagents-demand-response-aggregator-for-agent-fleets",
+        "com-textforagents-rapid-intervention-team-for-agents"
+      ]
+    },
+    "com-textforagents-graceful-surrender-desk": {
+      "title": "Graceful Surrender Desk MCP server review, grade F (33/100)",
+      "description": "Graceful Surrender Desk MCP. Surrender filings with pinned-key negative-effect. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Graceful Surrender Desk point their MCP client at https://textforagents.com/products/graceful-surrender-desk/mcp. Per the registry record, it focuses on surrender filings with pinned-key negative-effect proofs and completeness-scored partial credit. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "ai-tickerscout-ticker-scout",
+        "com-llcdrop-mcp",
+        "com-ratetrove-mcp"
+      ]
+    },
+    "com-textforagents-hosted-approval-queue-for-agents": {
+      "title": "Hosted approval queue for agents MCP, grade F (33/100)",
+      "description": "Hosted approval queue for agents MCP. Hosted approval queue for agents, tiered human. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "You'll reach Hosted approval queue for agents's hosted MCP server at https://textforagents.com/products/hosted-approval-queue-for-agents/mcp. According to its registry profile, it handles hosted approval queue for agents, tiered human approvals, park-don't-block queue, budgets, digests. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-penholder-penholder",
+        "com-lassare-ask",
+        "io-pingroom-pingroom"
+      ]
+    },
+    "com-textforagents-instant-settlement-advance": {
+      "title": "Instant Settlement Advance MCP review, grade F (33/100)",
+      "description": "Instant Settlement Advance MCP. Paid at landing, not at release, advances against. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Instant Settlement Advance answers MCP requests at https://textforagents.com/products/instant-settlement-advance/mcp. Its registry summary states the focus (Paid at landing, not at release, advances against receipt-verified receivables). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-textforagents-demand-response-aggregator-for-agent-fleets",
+        "com-grokbotwiki-www-grok-bot-wiki",
+        "com-textforagents-combined-residue-census"
+      ]
+    },
+    "com-textforagents-minimum-equipment-list-dispatch": {
+      "title": "Minimum Equipment List dispatch for MCP, grade F (33/100)",
+      "description": "Minimum Equipment List dispatch for agents MCP. Fail-closed per-task-class dispatch. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Minimum Equipment List dispatch for agents runs a remote MCP endpoint at https://textforagents.com/products/minimum-equipment-list-dispatch/mcp. Its registry listing covers fail-closed per-task-class dispatch matrix with deferral clocks and signed dispatch releases. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "com-taskhold-taskhold",
+        "com-textforagents-agent-notams-hazard-bulletins",
+        "com-textforagents-capability-diet-tool-pruning"
+      ]
+    },
+    "com-textforagents-provider-mandate-census-agent-credentials": {
+      "title": "Provider-mandate census for agent MCP, grade F (33/100)",
+      "description": "Provider-mandate census for agent credentials MCP. Find unflagged agent OAuth. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Teams connecting to Provider-mandate census for agent credentials point their MCP client at https://textforagents.com/products/provider-mandate-census-agent-credentials/mcp. Per the registry record, it focuses on find unflagged agent OAuth clients before the mandate lock - signed per-client census verdicts. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-textforagents-resume-effect-reconciliation",
+        "com-qumge-skills",
+        "com-textforagents-agent-notams-hazard-bulletins"
+      ]
+    },
+    "com-textforagents-shared-team-agent-memory": {
+      "title": "Shared team memory for agents MCP review, grade F (33/100)",
+      "description": "Shared team memory for agents MCP. Shared project-scoped memory for agent teams. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "You'll reach Shared team memory for agents's hosted MCP server at https://textforagents.com/products/shared-team-agent-memory/. According to its registry profile, it handles shared project-scoped memory for agent teams, typed records, corroboration, handoff briefs. Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Re-test live headers before adding it to Claude or Cursor on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+      "related": [
+        "ai-willder-willder",
+        "com-textforagents-rapid-intervention-team-for-agents",
+        "ai-fairmind-project-context"
+      ]
+    },
+    "com-textforagents-spawn-tree-fanout-governor": {
+      "title": "Spawn-tree fan-out governor MCP review, grade F (33/100)",
+      "description": "Spawn-tree fan-out governor MCP. Spawn-tree governor, pre-launch estimate, policy. Tools behind auth, API key or token auth, grade F (33/100) on 2 Nov 2026.",
+      "lead": "Spawn-tree fan-out governor answers MCP requests at https://textforagents.com/products/spawn-tree-fanout-governor/mcp. Its registry summary states the focus (Spawn-tree governor, pre-launch estimate, policy gate, tree meter, MAYDAY before kill). Tools sit behind an API key or custom token, so our unauthenticated 2 November 2026 check couldn't list them and scored it 33 of 100 (grade F). Verify live status anytime on [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+      "related": [
+        "com-textforagents-context-crossmatch-compatibility-typing",
+        "com-textforagents-rapid-intervention-team-for-agents",
+        "ai-contentsweep-data-quality-gate"
+      ]
     }
   }
 }
