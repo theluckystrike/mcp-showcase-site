@@ -284,22 +284,22 @@
         {
           "name": "calculate_uk_take_home",
           "title": "UK take-home pay",
-          "description": "Calculates UK take-home pay for an employee in tax year 2025/26 or 2026/27 from HMRC's published rates: income tax by band (England, Wales and NI, or the six Scottish bands incl. the 2026/27 Scottish starter and basic bands), employee Class 1 National Insurance (8% / 2%), student loan repayments (Plan 1, 2, 4, 5 and Postgraduate, with 2026/27 thresholds), and pension by salary sacrifice or relief at source. Applies the Personal Allowance taper above \u00a3100,000 (\u00a31 per \u00a32, the 60% trap) and reads tax codes such as 1257L, S1257L, K475, BR and D0. Returns net pay a year, a month and a week. Figures copied from gov.uk and HMRC in Oct 2026."
+          "description": "Calculates UK take-home pay for an employee in tax year 2025/26 or 2026/27 from HMRC's published rates: income tax by band (England, Wales and NI, or the six Scottish bands incl. the 2026/27 Scottish starter and basic bands), employee Class 1 National Insurance (8% / 2%), student loan repayments (Plan 1, 2, 4, 5 and Postgraduate, with 2026/27 thresholds), and pension by salary sacrifice or relief at source. Applies the Personal Allowance taper above £100,000 (£1 per £2, the 60% trap) and reads tax codes such as 1257L, S1257L, K475, BR and D0. Returns net pay a year, a month and a week. Figures copied from gov.uk and HMRC in Oct 2026."
         },
         {
           "name": "get_uk_tax_bands",
           "title": "UK income tax bands and thresholds",
-          "description": "Returns the official UK income tax bands for 2025/26 or 2026/27, for England, Wales and Northern Ireland or for Scotland (starter 19%, basic 20%, intermediate 21%, higher 42%, advanced 45%, top 48%), both as taxable-income bands from HMRC's employer tables and as gross-salary bands with the standard \u00a312,570 allowance. Also returns the \u00a3100,000 allowance taper, Class 1 NI thresholds and employee rates by category letter, and student loan thresholds for each plan. A figure that is not published is marked unannounced, never guessed. Copied from gov.uk and HMRC in Oct 2026."
+          "description": "Returns the official UK income tax bands for 2025/26 or 2026/27, for England, Wales and Northern Ireland or for Scotland (starter 19%, basic 20%, intermediate 21%, higher 42%, advanced 45%, top 48%), both as taxable-income bands from HMRC's employer tables and as gross-salary bands with the standard £12,570 allowance. Also returns the £100,000 allowance taper, Class 1 NI thresholds and employee rates by category letter, and student loan thresholds for each plan. A figure that is not published is marked unannounced, never guessed. Copied from gov.uk and HMRC in Oct 2026."
         },
         {
           "name": "compare_salaries",
           "title": "Compare UK salaries after tax",
-          "description": "Compares 1 to 5 UK gross salaries after income tax, National Insurance, student loan and pension for 2025/26 or 2026/27, with the same region, tax code and options for each. Shows net pay a year, month and week, effective and marginal rates, and how much of each pay rise you keep compared with the first salary. Shows when a rise lands in the \u00a3100,000 to \u00a3125,140 Personal Allowance taper (60% in England, 69.5% in Scotland in 2026/27 with NI). Uses HMRC 2025/26 and 2026/27 rates fetched in Oct 2026."
+          "description": "Compares 1 to 5 UK gross salaries after income tax, National Insurance, student loan and pension for 2025/26 or 2026/27, with the same region, tax code and options for each. Shows net pay a year, month and week, effective and marginal rates, and how much of each pay rise you keep compared with the first salary. Shows when a rise lands in the £100,000 to £125,140 Personal Allowance taper (60% in England, 69.5% in Scotland in 2026/27 with NI). Uses HMRC 2025/26 and 2026/27 rates fetched in Oct 2026."
         },
         {
           "name": "marginal_rate_at_income",
           "title": "UK marginal tax rate at a salary",
-          "description": "Returns the true UK marginal rate on the next pounds of salary in 2025/26 or 2026/27: income tax band rate, employee NI and student loan together, plus the Personal Allowance taper between \u00a3100,000 and \u00a3125,140 that makes it 60% plus NI in England, Wales and NI and 67.5% plus NI in Scotland's advanced band. Handles salary sacrifice, relief at source, Scottish bands and tax codes. Measured as the change in deductions over the next `step` pounds (default \u00a3100). Rates from gov.uk and HMRC, fetched Oct 2026."
+          "description": "Returns the true UK marginal rate on the next pounds of salary in 2025/26 or 2026/27: income tax band rate, employee NI and student loan together, plus the Personal Allowance taper between £100,000 and £125,140 that makes it 60% plus NI in England, Wales and NI and 67.5% plus NI in Scotland's advanced band. Handles salary sacrifice, relief at source, Scottish bands and tax codes. Measured as the change in deductions over the next `step` pounds (default £100). Rates from gov.uk and HMRC, fetched Oct 2026."
         }
       ],
       "tools_checked": "2026-11-02",
@@ -955,9 +955,9 @@
       "name": "UK Statutory Sick Pay and Maternity Pay",
       "tagline": "Calculate UK Statutory Sick Pay under the April 2026 rules, maternity and paternity pay, and statutory wage floors from Claude or Cursor.",
       "knows": [
-        "Statutory Sick Pay from 6 April 2026 is paid from the first day of sickness at the lower of \u00a3123.25 or 80% of average weekly earnings. The old waiting days and earnings limit are gone.",
-        "Maternity, paternity, adoption and shared parental pay of \u00a3194.32 a week from April 2026, after six weeks at 90% of earnings.",
-        "The National Living Wage of \u00a312.71 from April 2026 and the \u00a313.21 rate already set for April 2027, with the lower age bands."
+        "Statutory Sick Pay from 6 April 2026 is paid from the first day of sickness at the lower of £123.25 or 80% of average weekly earnings. The old waiting days and earnings limit are gone.",
+        "Maternity, paternity, adoption and shared parental pay of £194.32 a week from April 2026, after six weeks at 90% of earnings.",
+        "The National Living Wage of £12.71 from April 2026 and the £13.21 rate already set for April 2027, with the lower age bands."
       ],
       "sources": "gov.uk rates pages, Employment Rights Act 2025 ss.10-11 and SI 2026/373 on legislation.gov.uk.",
       "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/uk-statutory-sick-pay-maternity-pay-calculator-mcp/mcp",
@@ -968,30 +968,30 @@
         "url": "https://ukmoneycalc.com"
       },
       "prompts": [
-        "I earn \u00a3400 a week and I am off sick for 8 days in May 2026. How much Statutory Sick Pay do I get?",
-        "My average weekly earnings are \u00a3650 and my baby is due in September 2026. What is my maternity pay week by week?",
+        "I earn £400 a week and I am off sick for 8 days in May 2026. How much Statutory Sick Pay do I get?",
+        "My average weekly earnings are £650 and my baby is due in September 2026. What is my maternity pay week by week?",
         "What is the minimum wage for a 19 year old apprentice in June 2026?"
       ],
       "tools": [
         {
           "name": "calculate_statutory_sick_pay",
           "title": "UK Statutory Sick Pay",
-          "description": "Works out UK Statutory Sick Pay (SSP) for a period of sickness. Knows the Employment Rights Act 2025 changes in force from 6 April 2026: SSP is paid from the first qualifying day (no 3 waiting days), the lower earnings limit is gone, and the weekly rate is the lower of \u00a3123.25 or 80% of average weekly earnings. For sickness starting 6 April 2025 to 5 April 2026 it applies the old rules (\u00a3118.75 flat, \u00a3125 lower earnings limit, 3 waiting days, 4-day period of incapacity) and flags the SI 2026/373 transitional rules. Uses HMRC's unrounded daily rates and 28-week cap. Rates fetched from gov.uk and legislation.gov.uk on 2026-11-02."
+          "description": "Works out UK Statutory Sick Pay (SSP) for a period of sickness. Knows the Employment Rights Act 2025 changes in force from 6 April 2026: SSP is paid from the first qualifying day (no 3 waiting days), the lower earnings limit is gone, and the weekly rate is the lower of £123.25 or 80% of average weekly earnings. For sickness starting 6 April 2025 to 5 April 2026 it applies the old rules (£118.75 flat, £125 lower earnings limit, 3 waiting days, 4-day period of incapacity) and flags the SI 2026/373 transitional rules. Uses HMRC's unrounded daily rates and 28-week cap. Rates fetched from gov.uk and legislation.gov.uk on 2026-11-02."
         },
         {
           "name": "calculate_statutory_maternity_pay",
           "title": "UK Statutory Maternity Pay",
-          "description": "Works out UK Statutory Maternity Pay (SMP) week by week for 39 weeks: 90% of average weekly earnings for 6 weeks, then the lower of the flat rate or 90% for 33 weeks. Flat rate \u00a3187.18 from 6 April 2025 and \u00a3194.32 from 5 April 2026, switching for pay weeks that start after the April uprating. Finds the expected week of childbirth, the qualifying week (15th week before), the latest employment start date for 26 weeks' service and the lower earnings limit for that week (\u00a3125 in 2025/26, \u00a3129 in 2026/27). Same structure applies to Statutory Adoption Pay. Figures from gov.uk, fetched 2026-11-02."
+          "description": "Works out UK Statutory Maternity Pay (SMP) week by week for 39 weeks: 90% of average weekly earnings for 6 weeks, then the lower of the flat rate or 90% for 33 weeks. Flat rate £187.18 from 6 April 2025 and £194.32 from 5 April 2026, switching for pay weeks that start after the April uprating. Finds the expected week of childbirth, the qualifying week (15th week before), the latest employment start date for 26 weeks' service and the lower earnings limit for that week (£125 in 2025/26, £129 in 2026/27). Same structure applies to Statutory Adoption Pay. Figures from gov.uk, fetched 2026-11-02."
         },
         {
           "name": "get_minimum_wage_rates",
           "title": "UK National Minimum Wage and National Living Wage",
-          "description": "Returns the UK National Living Wage and National Minimum Wage hourly rates in force on a date, by age band and apprentice rate, and the rate that applies to a given age. Holds April 2024, April 2025, April 2026 (\u00a312.71 for 21 and over, \u00a310.85 for 18 to 20, \u00a38 under 18 and apprentices) and the published April 2027 rates (\u00a313.21, \u00a311.27, \u00a38.31). Can also give weekly and annual pay at the rate for given hours. Rates fetched from gov.uk on 2026-11-02."
+          "description": "Returns the UK National Living Wage and National Minimum Wage hourly rates in force on a date, by age band and apprentice rate, and the rate that applies to a given age. Holds April 2024, April 2025, April 2026 (£12.71 for 21 and over, £10.85 for 18 to 20, £8 under 18 and apprentices) and the published April 2027 rates (£13.21, £11.27, £8.31). Can also give weekly and annual pay at the rate for given hours. Rates fetched from gov.uk on 2026-11-02."
         },
         {
           "name": "check_eligibility",
           "title": "Check UK statutory pay eligibility",
-          "description": "Checks the qualifying conditions for UK Statutory Sick Pay, Maternity, Paternity, Adoption or Shared Parental Pay and returns each condition as met, not met or not checkable, plus the weekly amounts. Knows that from 6 April 2026 SSP has no earnings threshold and no waiting days, and applies the 26 weeks' continuous employment test into the qualifying week (15th week before the due week, or the matching week for adoption) and the lower earnings limit (\u00a3125 in 2025/26, \u00a3129 in 2026/27). Data from gov.uk and legislation.gov.uk, fetched 2026-11-02."
+          "description": "Checks the qualifying conditions for UK Statutory Sick Pay, Maternity, Paternity, Adoption or Shared Parental Pay and returns each condition as met, not met or not checkable, plus the weekly amounts. Knows that from 6 April 2026 SSP has no earnings threshold and no waiting days, and applies the 26 weeks' continuous employment test into the qualifying week (15th week before the due week, or the matching week for adoption) and the lower earnings limit (£125 in 2025/26, £129 in 2026/27). Data from gov.uk and legislation.gov.uk, fetched 2026-11-02."
         }
       ],
       "added": "2026-11-02",
@@ -8684,6 +8684,1296 @@
           "name": "list_iana_timezones",
           "title": "List IANA timezones",
           "description": "Search and list valid IANA timezone identifiers filtered by region or city keyword."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "openfda-device-events-mcp",
+      "topic": "OpenFDA Medical Device Adverse Events",
+      "name": "OpenFDA Device Events",
+      "tagline": "Live FDA MAUDE medical device adverse event reports, manufacturer statistics, malfunctions, and MDR narratives.",
+      "knows": [
+        "FDA MAUDE medical device adverse event reports and device classes",
+        "Manufacturer, product code, and event type aggregations",
+        "Device malfunction, injury, and death surveillance filters",
+        "MedWatch MDR event descriptions and manufacturer evaluation narratives"
+      ],
+      "sources": "Official public API at https://api.fda.gov/device/event.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-device-events-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-device-events-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Search FDA MAUDE medical device adverse event reports for Medtronic insulin pumps",
+        "Aggregate the top 10 medical device manufacturers by FDA MAUDE event volume",
+        "Pull MedWatch MDR event narratives for Dexcom continuous glucose monitors"
+      ],
+      "tools": [
+        {
+          "name": "search_device_events",
+          "title": "Search FDA MAUDE medical device adverse events",
+          "description": "Search OpenFDA MAUDE medical device adverse event reports by brand name, generic device name, manufacturer, and optional event type."
+        },
+        {
+          "name": "get_device_event_by_report_number",
+          "title": "Get FDA MAUDE device event by report number",
+          "description": "Fetch full FDA MAUDE adverse event details including device class, specialty, patient outcomes, and MDR text by report_number."
+        },
+        {
+          "name": "get_manufacturer_device_stats",
+          "title": "Get FDA MAUDE manufacturer and device statistics",
+          "description": "Aggregate FDA MAUDE adverse event counts grouped by manufacturer, generic device name, event type, or FDA product code."
+        },
+        {
+          "name": "search_device_malfunctions",
+          "title": "Search FDA MAUDE device malfunctions and injuries",
+          "description": "Search FDA MAUDE reports filtered by severity (Malfunction, Injury, or Death), device name or model number, and optional FDA product code."
+        },
+        {
+          "name": "get_device_mdr_narratives",
+          "title": "Get FDA MAUDE MDR narrative texts",
+          "description": "Retrieve MedWatch MDR event descriptions and manufacturer evaluation narratives for a medical device or manufacturer."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "openfda-food-recalls-mcp",
+      "topic": "OpenFDA Food Recalls and Enforcement",
+      "name": "OpenFDA Food Recalls",
+      "tagline": "Live FDA food and beverage recall enforcement reports, Class I alerts, state distribution, and recall counts.",
+      "knows": [
+        "FDA food and beverage recall enforcement reports and lot code info",
+        "Class I, Class II, and Class III severity classifications",
+        "US state and nationwide recall distribution pattern filtering",
+        "Recalling firm, status, and state-level enforcement statistics"
+      ],
+      "sources": "Official public API at https://api.fda.gov/food/enforcement.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-food-recalls-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-food-recalls-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "List recent Class I FDA food recalls linked to Listeria contamination",
+        "Search ongoing FDA food recalls affecting California or nationwide distribution",
+        "Aggregate FDA food recall enforcement counts by recall classification"
+      ],
+      "tools": [
+        {
+          "name": "search_food_recalls",
+          "title": "Search FDA food recall enforcement reports",
+          "description": "Search OpenFDA food and beverage recall enforcement reports by product description, reason for recall, recalling firm, recall class, or status."
+        },
+        {
+          "name": "get_recall_by_number",
+          "title": "Get FDA food recall by recall number or event ID",
+          "description": "Fetch full FDA food recall enforcement details (firm, distribution pattern, lot codes, reason, dates) by recall_number or event_id."
+        },
+        {
+          "name": "search_recalls_by_state",
+          "title": "Search FDA food recalls by US state",
+          "description": "Find FDA food recall enforcement reports originating in or distributed to a specific US state (including nationwide recalls)."
+        },
+        {
+          "name": "search_class_i_food_recalls",
+          "title": "Search Class I high-severity FDA food recalls",
+          "description": "Retrieve high-severity Class I FDA food recalls (serious health risk or death), optionally filtered by allergen, pathogen, or product keyword."
+        },
+        {
+          "name": "get_food_recall_stats",
+          "title": "Get FDA food recall statistics",
+          "description": "Aggregate FDA food recall enforcement counts grouped by classification, status, US state, or recalling firm."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "openfda-veterinary-events-mcp",
+      "topic": "OpenFDA Veterinary Drug Adverse Events",
+      "name": "OpenFDA Veterinary Events",
+      "tagline": "Live FDA animal and veterinary drug adverse event reports, species lookups, VeDDRA reactions, and outcomes.",
+      "knows": [
+        "FDA CVM animal and veterinary drug adverse event reports",
+        "Species-specific safety filtering for dogs, cats, cattle, and horses",
+        "VeDDRA veterinary reaction terms and medical outcome tracking",
+        "Veterinary brand, active ingredient, manufacturer, and route statistics"
+      ],
+      "sources": "Official public API at https://api.fda.gov/animalandveterinary/event.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-veterinary-events-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-veterinary-events-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Aggregate FDA veterinary adverse event counts by animal species",
+        "Search FDA veterinary drug adverse event reports for fluralaner in dogs",
+        "List top VeDDRA adverse reaction terms reported to FDA CVM"
+      ],
+      "tools": [
+        {
+          "name": "search_veterinary_events",
+          "title": "Search FDA veterinary drug adverse events",
+          "description": "Search OpenFDA Center for Veterinary Medicine (CVM) adverse event reports by drug name, active ingredient, VeDDRA reaction, species, or outcome."
+        },
+        {
+          "name": "get_veterinary_event_by_id",
+          "title": "Get FDA veterinary adverse event by ID",
+          "description": "Fetch full animal demographics, administered veterinary drugs, VeDDRA reactions, and outcomes by unique_aer_id_number or report_id."
+        },
+        {
+          "name": "search_by_animal_species",
+          "title": "Search FDA veterinary events by animal species",
+          "description": "Retrieve FDA veterinary adverse event reports for a specific animal species, optionally filtered by medical outcome or active ingredient."
+        },
+        {
+          "name": "search_by_vet_drug",
+          "title": "Search FDA veterinary events by drug or manufacturer",
+          "description": "Search FDA animal and veterinary adverse events by drug brand name, active ingredient, or manufacturer."
+        },
+        {
+          "name": "get_veterinary_event_stats",
+          "title": "Get FDA veterinary adverse event statistics",
+          "description": "Aggregate FDA CVM veterinary adverse event counts grouped by animal species, medical outcome, VeDDRA reaction term, or drug route."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "nci-gdc-cancer-genomics-mcp",
+      "topic": "NCI GDC Cancer Genomics",
+      "name": "NCI GDC Cancer Genomics",
+      "tagline": "Live NCI Genomic Data Commons cancer projects, genes, clinical cases, and simple somatic mutations.",
+      "knows": [
+        "NCI GDC TCGA, TARGET, and CPTAC cancer project metadata and summaries",
+        "HGNC and Ensembl cancer gene coordinates, cytobands, and biotypes",
+        "Clinical oncology cases with demographics, primary diagnosis, and tumor stage",
+        "Simple somatic mutations (SSMs) with amino acid changes, COSMIC IDs, and VEP impact"
+      ],
+      "sources": "Official public API at https://api.gdc.cancer.gov/, read live at call time. No key.",
+      "hosted_url": "https://nci-gdc-cancer-genomics-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nci-gdc-cancer-genomics-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Look up NCI GDC gene coordinates, cytoband, and cancer census status for TP53",
+        "Search NCI GDC simple somatic mutations in BRAF with COSMIC IDs and VEP impact",
+        "Retrieve full case counts, file counts, and data categories for TCGA-BRCA"
+      ],
+      "tools": [
+        {
+          "name": "search_gdc_projects",
+          "title": "Search NCI GDC cancer projects",
+          "description": "Search NCI Genomic Data Commons (GDC) cancer genomics projects by primary site, program (e.g. TCGA, TARGET, CPTAC), or disease type."
+        },
+        {
+          "name": "get_gdc_gene",
+          "title": "Get NCI GDC cancer gene details",
+          "description": "Look up a gene in NCI GDC by HGNC symbol (e.g. \"TP53\", \"BRCA1\", \"EGFR\") or Ensembl ID (e.g. \"ENSG00000141510\")."
+        },
+        {
+          "name": "search_gdc_cases",
+          "title": "Search NCI GDC clinical cancer cases",
+          "description": "Search NCI GDC clinical cases by project ID (e.g. \"TCGA-BRCA\"), primary site, or disease type with demographics and diagnosis."
+        },
+        {
+          "name": "search_somatic_mutations",
+          "title": "Search NCI GDC somatic mutations",
+          "description": "Search NCI GDC simple somatic mutations (SSMs) by HGNC gene symbol, returning DNA/protein changes, COSMIC IDs, and VEP impact."
+        },
+        {
+          "name": "get_gdc_project_summary",
+          "title": "Get NCI GDC project summary",
+          "description": "Retrieve full NCI GDC project summary including case counts, file counts, data categories, and experimental strategies by project_id."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "ebi-ols-biomedical-ontologies-mcp",
+      "topic": "EBI OLS Biomedical Ontologies",
+      "name": "EBI OLS Biomedical Ontologies",
+      "tagline": "Live EBI Ontology Lookup Service (OLS4) search for EFO, MONDO, GO, HPO, SNOMED, and CHEBI terms.",
+      "knows": [
+        "EBI OLS4 cross-ontology search across EFO, MONDO, GO, HPO, SNOMED, and CHEBI",
+        "Canonical ontology IRIs, OBO IDs, definitions, synonyms, and xrefs",
+        "Ontology parent, child, ancestor, and descendant hierarchy traversal",
+        "Ontology catalog discovery, release versions, and term counts"
+      ],
+      "sources": "Official public API at https://www.ebi.ac.uk/ols4/api/, read live at call time. No key.",
+      "hosted_url": "https://ebi-ols-biomedical-ontologies-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ebi-ols-biomedical-ontologies-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch the EBI OLS4 definition, synonyms, and cross-references for MONDO_0005015",
+        "Traverse parent terms of MONDO_0005015 in the Mondo Disease Ontology",
+        "Search EBI OLS4 ontologies for terms matching diabetes mellitus"
+      ],
+      "tools": [
+        {
+          "name": "search_ontology_terms",
+          "title": "Search EBI OLS4 biomedical ontology terms",
+          "description": "Search biomedical ontology classes across EBI OLS4 (EFO, MONDO, GO, HPO, SNOMED, CHEBI, etc.) by keyword and optional ontology filter."
+        },
+        {
+          "name": "get_ontology_term",
+          "title": "Get EBI OLS4 ontology term details",
+          "description": "Fetch full definition, IRI, synonyms, obsolescence status, and OBO cross-references for a term by ontology_id and short_form."
+        },
+        {
+          "name": "get_term_hierarchy",
+          "title": "Get EBI OLS4 term hierarchy",
+          "description": "Retrieve parents, children, ancestors, or descendants for an ontology term in EBI OLS4."
+        },
+        {
+          "name": "list_ontologies",
+          "title": "List EBI OLS4 biomedical ontologies",
+          "description": "List biomedical ontologies hosted in EBI OLS4 with term counts, preferred prefixes, versions, and descriptions."
+        },
+        {
+          "name": "get_ontology_info",
+          "title": "Get EBI OLS4 ontology metadata",
+          "description": "Retrieve full metadata, version, term count, property count, and status for a specific EBI OLS4 ontology."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "ebi-interpro-protein-domains-mcp",
+      "topic": "EBI InterPro Protein Domains",
+      "name": "EBI InterPro Protein Domains",
+      "tagline": "Zero-key EBI InterPro protein families, functional domains, active sites, GO annotations, UniProt mappings, and PDB 3D structures.",
+      "knows": [
+        "EBI InterPro API",
+        "protein families and functional domains",
+        "Pfam and PROSITE signatures",
+        "UniProt domain coordinates",
+        "PDB 3D structures"
+      ],
+      "sources": "Official public API at https://www.ebi.ac.uk/interpro/api/, read live at call time. No key.",
+      "hosted_url": "https://ebi-interpro-protein-domains-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ebi-interpro-protein-domains-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch EBI InterPro metadata and GO terms for IPR000719",
+        "List all InterPro domains and residue coordinates for UniProt P04637",
+        "List human Swiss-Prot proteins containing the protein kinase domain IPR000719"
+      ],
+      "tools": [
+        {
+          "name": "search_interpro_entries",
+          "title": "Search EBI InterPro entries",
+          "description": "Search EBI InterPro protein families, functional domains, homologous superfamilies, repeats, and active/binding sites by keyword."
+        },
+        {
+          "name": "get_interpro_entry",
+          "title": "Get EBI InterPro entry details",
+          "description": "Retrieve full details for an InterPro accession (e.g. IPR000719), including description, member databases (Pfam, PROSITE, PANTHER), GO terms, and counts."
+        },
+        {
+          "name": "get_protein_domains",
+          "title": "Get InterPro domains for a UniProt protein",
+          "description": "Retrieve all InterPro protein families, functional domains, and exact residue start/end coordinates mapped to a UniProt accession (e.g. P04637)."
+        },
+        {
+          "name": "list_entry_proteins",
+          "title": "List UniProt proteins for an InterPro entry",
+          "description": "List UniProt proteins containing a specific InterPro domain or family, with optional NCBI taxonomy filter (e.g. 9606 for Homo sapiens)."
+        },
+        {
+          "name": "list_entry_structures",
+          "title": "List PDB 3D structures for an InterPro entry",
+          "description": "Retrieve Protein Data Bank (PDB) 3D structures, experimental methods, and resolutions associated with an InterPro accession."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "reactome-biological-pathways-mcp",
+      "topic": "Reactome Biological Pathways",
+      "name": "Reactome Biological Pathways",
+      "tagline": "Zero-key Reactome curated human biological pathways, biochemical reactions, disease pathways, and molecular participants.",
+      "knows": [
+        "Reactome ContentService",
+        "human biological pathways",
+        "biochemical reactions",
+        "disease pathways",
+        "molecular participants"
+      ],
+      "sources": "Official public API at https://reactome.org/ContentService/, read live at call time. No key.",
+      "hosted_url": "https://reactome-biological-pathways-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/reactome-biological-pathways-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Search Reactome human pathways related to TP53 transcriptional regulation",
+        "Fetch Reactome pathway details and PubMed references for R-HSA-3700989",
+        "List top-level Reactome biological pathways for Homo sapiens"
+      ],
+      "tools": [
+        {
+          "name": "search_reactome_pathways",
+          "title": "Search Reactome pathways and reactions",
+          "description": "Search Reactome ContentService for curated biological pathways, reactions, complexes, or proteins by keyword and species."
+        },
+        {
+          "name": "get_reactome_pathway",
+          "title": "Get Reactome pathway details",
+          "description": "Retrieve full details for a Reactome stable ID (e.g. R-HSA-3700989), including summation, GO biological process, sub-events, disease status, and PubMed references."
+        },
+        {
+          "name": "list_pathway_events",
+          "title": "List contained Reactome pathway events",
+          "description": "List all contained sub-pathways and biochemical reactions inside a Reactome pathway by stable ID."
+        },
+        {
+          "name": "get_pathway_participants",
+          "title": "Get Reactome pathway molecular participants",
+          "description": "Retrieve participating proteins, small molecules, and Ensembl/UniProt/ChEBI reference entities for a Reactome pathway or reaction."
+        },
+        {
+          "name": "list_top_level_pathways",
+          "title": "List top-level Reactome biological pathways",
+          "description": "Retrieve the top-level Reactome pathway hierarchy (such as Immune System, Signal Transduction, Cell Cycle, and Disease) for a species."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "mygene-human-genomics-mcp",
+      "topic": "MyGene Human Genomics",
+      "name": "MyGene Human Genomics",
+      "tagline": "Zero-key MyGene.info v3 human gene annotations, Entrez and Ensembl IDs, genomic coordinates, pathways, and GO terms.",
+      "knows": [
+        "MyGene.info v3",
+        "Entrez and Ensembl gene IDs",
+        "genomic coordinates",
+        "Reactome and KEGG gene pathways",
+        "Gene Ontology annotations"
+      ],
+      "sources": "Official public API at https://mygene.info/v3/, read live at call time. No key.",
+      "hosted_url": "https://mygene-human-genomics-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/mygene-human-genomics-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Resolve the canonical Entrez, Ensembl, and UniProt IDs for human TP53",
+        "Fetch full gene annotation and genomic locus for Entrez Gene 672 (BRCA1)",
+        "Query human genes located inside chr17:43044295-43170245"
+      ],
+      "tools": [
+        {
+          "name": "search_genes",
+          "title": "Search genes on MyGene.info",
+          "description": "Search MyGene.info v3 by gene symbol, full name, alias, or description with optional species filter (default human)."
+        },
+        {
+          "name": "get_gene_annotation",
+          "title": "Get full gene annotation by ID",
+          "description": "Fetch full MyGene.info v3 annotation for an Entrez Gene ID (e.g. \"672\") or Ensembl Gene ID (e.g. \"ENSG00000012048\")."
+        },
+        {
+          "name": "get_gene_pathways_and_go",
+          "title": "Get gene pathways and Gene Ontology terms",
+          "description": "Retrieve Reactome, KEGG, and WikiPathways memberships alongside Gene Ontology (Biological Process, Molecular Function, Cellular Component) terms."
+        },
+        {
+          "name": "query_genes_by_region",
+          "title": "Query genes by genomic chromosome interval",
+          "description": "Find genes overlapping a chromosomal genomic interval such as \"chr17:43044295-43170245\" (hg38)."
+        },
+        {
+          "name": "lookup_gene_by_symbol",
+          "title": "Lookup canonical gene by exact symbol",
+          "description": "Resolve an exact gene symbol (e.g. \"TP53\", \"EGFR\", \"KRAS\") to canonical Entrez, Ensembl, HGNC, UniProt Swiss-Prot IDs, and genomic coordinates."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "myvariant-genomic-variants-mcp",
+      "topic": "MyVariant Genomic Variants",
+      "name": "MyVariant Genomic Variants",
+      "tagline": "Zero-key MyVariant.info v1 HGVS and rsID variant annotations, ClinVar clinical significance, dbSNP, CADD scores, and gnomAD AF.",
+      "knows": [
+        "MyVariant.info v1",
+        "HGVS and dbSNP rsIDs",
+        "ClinVar clinical significance",
+        "CADD and REVEL pathogenicity scores",
+        "gnomAD allele frequencies"
+      ],
+      "sources": "Official public API at https://myvariant.info/v1/, read live at call time. No key.",
+      "hosted_url": "https://myvariant-genomic-variants-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/myvariant-genomic-variants-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Annotate the BRAF V600E variant chr7:g.140453136A>T with ClinVar and CADD scores",
+        "Check ClinVar clinical significance and review status for rs121913529",
+        "Search ClinVar pathogenic variants in the BRAF gene"
+      ],
+      "tools": [
+        {
+          "name": "search_variants",
+          "title": "Search genomic variants on MyVariant.info",
+          "description": "Search MyVariant.info v1 by rsID (e.g. rs121913529), gene symbol, ClinVar condition, or HGVS expression on hg19 or hg38."
+        },
+        {
+          "name": "get_variant_annotation",
+          "title": "Get full variant annotation by HGVS ID",
+          "description": "Fetch full MyVariant.info annotation for an HGVS genomic ID (e.g. chr7:g.140453136A>T for BRAF V600E on hg19), including ClinVar, dbSNP, CADD, and gnomAD."
+        },
+        {
+          "name": "get_variant_clinical_significance",
+          "title": "Get ClinVar clinical significance for a variant",
+          "description": "Retrieve ClinVar clinical significance, review status, RCV accessions, and associated disease conditions for an rsID or HGVS variant."
+        },
+        {
+          "name": "get_variant_pathogenicity_scores",
+          "title": "Get in-silico pathogenicity scores and gnomAD AF",
+          "description": "Retrieve CADD Phred, SIFT, PolyPhen-2, REVEL pathogenicity predictions and gnomAD exome/genome allele frequencies for a variant."
+        },
+        {
+          "name": "search_gene_pathogenic_variants",
+          "title": "Search ClinVar pathogenic variants in a gene",
+          "description": "Query ClinVar pathogenic variants mapped to a specific gene symbol (e.g. BRAF, BRCA1, TP53) with CADD scores and disease conditions."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "mychem-drug-compounds-mcp",
+      "topic": "MyChem Drug Compounds",
+      "name": "MyChem Drug Compounds",
+      "tagline": "Zero-key MyChem.info v1 chemical and drug identifiers, InChIKey, DrugBank, ChEMBL, DrugCentral indications, and pharmacology.",
+      "knows": [
+        "MyChem.info v1",
+        "InChIKey chemical identifiers",
+        "DrugBank and ChEMBL",
+        "FDA pharmacology classes",
+        "PubChem Lipinski properties"
+      ],
+      "sources": "Official public API at https://mychem.info/v1/, read live at call time. No key.",
+      "hosted_url": "https://mychem-drug-compounds-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/mychem-drug-compounds-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch DrugBank, ChEMBL, and PubChem annotations for imatinib InChIKey KTUFNOKKBVMGRW-UHFFFAOYSA-N",
+        "Retrieve FDA pharmacology classes and indications for imatinib",
+        "Search ChEMBL and DrugCentral drugs indicated for leukemia"
+      ],
+      "tools": [
+        {
+          "name": "search_drugs_and_compounds",
+          "title": "Search drugs and chemical compounds on MyChem.info",
+          "description": "Search MyChem.info v1 by drug name (e.g. \"imatinib\", \"aspirin\"), DrugBank ID, ChEMBL ID, or CAS number to get cross-database identifiers and clinical phase."
+        },
+        {
+          "name": "get_compound_annotation",
+          "title": "Get full compound annotation by InChIKey or ID",
+          "description": "Fetch chemical identifiers, DrugBank, ChEMBL, PubChem CID, UNII, RxCUI, ATC codes, formula, molecular weight, and SMILES by InChIKey, DrugBank ID, or ChEMBL ID."
+        },
+        {
+          "name": "get_drug_pharmacology",
+          "title": "Get drug pharmacology and therapeutic indications",
+          "description": "Retrieve FDA Established Pharmacologic Classes, DrugCentral and ChEMBL MeSH therapeutic indications, clinical phase, approvals, and black box warning status."
+        },
+        {
+          "name": "get_compound_properties",
+          "title": "Get physicochemical and drug-likeness properties",
+          "description": "Retrieve PubChem and ChEMBL physicochemical properties including formula, molecular weight, XLogP, TPSA, H-bond donors/acceptors, Lipinski RO5 violations, QED, and SMILES."
+        },
+        {
+          "name": "search_drugs_by_indication",
+          "title": "Search drugs and clinical candidates by indication",
+          "description": "Search ChEMBL and DrugCentral annotated drugs and clinical candidates by therapeutic indication or disease keyword (e.g. \"leukemia\", \"hypertension\", \"melanoma\")."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "aws-ip-ranges-cloud-security-mcp",
+      "topic": "AWS IP Ranges and Cloud Security",
+      "name": "AWS IP Ranges Cloud Security",
+      "tagline": "Live AWS IPv4 and IPv6 CIDR prefix lookup, service and region filtering, and cloud firewall allowlist analytics.",
+      "knows": [
+        "Official AWS IPv4 and IPv6 CIDR prefixes from ip-ranges.amazonaws.com",
+        "IP address attribution to AWS services, regions, and network border groups",
+        "Service-level prefix filtering for EC2, S3, CloudFront, Route53, and API Gateway",
+        "Regional and network border group prefix coverage across AWS global infrastructure",
+        "AWS ip-ranges.json syncToken and publication freshness tracking"
+      ],
+      "sources": "Official public API at https://ip-ranges.amazonaws.com/ip-ranges.json, read live at call time. No key.",
+      "hosted_url": "https://aws-ip-ranges-cloud-security-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/aws-ip-ranges-cloud-security-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check whether IP address 52.94.76.1 belongs to AWS and list its matching services and region",
+        "Filter official AWS CloudFront IPv4 CIDR prefixes for firewall allowlisting",
+        "Summarize the latest AWS ip-ranges.json syncToken, prefix totals, and largest services"
+      ],
+      "tools": [
+        {
+          "name": "lookup_aws_ip",
+          "title": "Lookup AWS IP address",
+          "description": "Check if an IPv4 or IPv6 address falls inside any official AWS CIDR prefix and return matching services, regions, and border groups."
+        },
+        {
+          "name": "filter_aws_ip_ranges",
+          "title": "Filter AWS CIDR prefixes",
+          "description": "Filter official AWS IPv4 and IPv6 CIDR prefixes by service (e.g. EC2, S3, CLOUDFRONT), region (e.g. us-east-1, GLOBAL), or network border group."
+        },
+        {
+          "name": "list_aws_ip_services",
+          "title": "List AWS IP services",
+          "description": "List AWS service codes in ip-ranges.json with IPv4 and IPv6 prefix totals and region coverage."
+        },
+        {
+          "name": "list_aws_ip_regions",
+          "title": "List AWS IP regions",
+          "description": "List AWS regions present in ip-ranges.json with IPv4 and IPv6 prefix counts and service coverage."
+        },
+        {
+          "name": "get_aws_ip_ranges_summary",
+          "title": "Get AWS IP ranges summary",
+          "description": "Fetch syncToken, publication timestamp, total IPv4 and IPv6 prefix counts, and top AWS services from ip-ranges.json."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "gcp-cloud-ip-ranges-mcp",
+      "topic": "GCP Cloud IP Ranges",
+      "name": "GCP Cloud IP Ranges",
+      "tagline": "Live Google Cloud IPv4 and IPv6 CIDR prefix lookup, regional scope filtering, and IPv4 capacity comparisons.",
+      "knows": [
+        "Official Google Cloud IPv4 and IPv6 CIDR prefixes from gstatic.com/ipranges/cloud.json",
+        "IP address attribution to Google Cloud regional scopes",
+        "Regional CIDR filtering for firewall and egress allowlists",
+        "IPv4 address capacity and prefix footprint comparisons across GCP regions",
+        "Google Cloud cloud.json syncToken and creation timestamp monitoring"
+      ],
+      "sources": "Official public API at https://www.gstatic.com/ipranges/cloud.json, read live at call time. No key.",
+      "hosted_url": "https://gcp-cloud-ip-ranges-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/gcp-cloud-ip-ranges-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check whether 34.1.208.10 belongs to Google Cloud and return its regional scope",
+        "List all official Google Cloud IPv4 CIDR ranges for us-central1",
+        "Compare IPv4 address capacity and prefix counts across us-central1, us-east1, and europe-west1"
+      ],
+      "tools": [
+        {
+          "name": "lookup_gcp_ip",
+          "title": "Lookup GCP IP address",
+          "description": "Check if an IPv4 or IPv6 address falls inside any official Google Cloud CIDR prefix and return matching regional scopes."
+        },
+        {
+          "name": "filter_gcp_ip_ranges",
+          "title": "Filter GCP CIDR prefixes",
+          "description": "Filter official Google Cloud IPv4 and IPv6 CIDR prefixes by regional scope (e.g. us-central1, europe-west1, global)."
+        },
+        {
+          "name": "list_gcp_ip_scopes",
+          "title": "List GCP regional scopes",
+          "description": "List Google Cloud regional scopes with IPv4 and IPv6 prefix counts and total IPv4 address capacity."
+        },
+        {
+          "name": "get_gcp_ip_ranges_summary",
+          "title": "Get GCP IP ranges summary",
+          "description": "Fetch syncToken, creationTime, IPv4 and IPv6 prefix counts, total IPv4 addresses, and largest scopes from cloud.json."
+        },
+        {
+          "name": "compare_gcp_region_footprints",
+          "title": "Compare GCP regional IP footprints",
+          "description": "Compare CIDR prefix counts and IPv4 address capacity across 2 to 10 Google Cloud regional scopes."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "github-platform-status-mcp",
+      "topic": "GitHub Platform Status",
+      "name": "GitHub Platform Status",
+      "tagline": "Live GitHub operational status, component health, incident timelines, and scheduled maintenance windows.",
+      "knows": [
+        "Live GitHub overall operational status indicator and summary",
+        "Component-level health for Git Operations, Actions, API Requests, Copilot, Packages, and Pages",
+        "Active and historical GitHub incident listings by impact severity",
+        "Full incident update timelines and affected component rosters",
+        "Upcoming, active, and recent GitHub scheduled maintenance windows"
+      ],
+      "sources": "Official public API at https://www.githubstatus.com/api/v2/, read live at call time. No key.",
+      "hosted_url": "https://github-platform-status-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/github-platform-status-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check live GitHub operational status and list any degraded components or active incidents",
+        "Inspect the current status of GitHub Actions and Git Operations",
+        "List the 5 most recent GitHub incidents and their impact levels"
+      ],
+      "tools": [
+        {
+          "name": "get_github_status_summary",
+          "title": "Get GitHub status summary",
+          "description": "Fetch live GitHub overall status indicator, description, degraded component list, and active incident counts."
+        },
+        {
+          "name": "list_github_components",
+          "title": "List GitHub platform components",
+          "description": "List GitHub services (Git Operations, Actions, Webhooks, API Requests, Copilot, Packages, Pages) with optional status or keyword filters."
+        },
+        {
+          "name": "list_github_incidents",
+          "title": "List GitHub incidents",
+          "description": "List active or recent GitHub incidents with impact severity, affected components, and latest update message."
+        },
+        {
+          "name": "get_github_incident_details",
+          "title": "Get GitHub incident details",
+          "description": "Retrieve full update timeline and affected components for a specific GitHub incident ID."
+        },
+        {
+          "name": "list_github_maintenances",
+          "title": "List GitHub scheduled maintenances",
+          "description": "List upcoming, active, or recent GitHub scheduled maintenance windows."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "cloudflare-network-status-mcp",
+      "topic": "Cloudflare Network Status",
+      "name": "Cloudflare Network Status",
+      "tagline": "Live Cloudflare global edge network status, PoP and core service health, incident timelines, and maintenances.",
+      "knows": [
+        "Live Cloudflare global operational indicator and component health summary",
+        "Edge PoP status search across 300+ global datacenters by city or IATA code",
+        "Core Cloudflare platform service health for Workers, DNS, R2, CDN, and WAF",
+        "Active and recent Cloudflare network incidents with full update timelines",
+        "Upcoming and in-progress Cloudflare datacenter scheduled maintenance windows"
+      ],
+      "sources": "Official public API at https://www.cloudflarestatus.com/api/v2/, read live at call time. No key.",
+      "hosted_url": "https://cloudflare-network-status-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/cloudflare-network-status-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check live Cloudflare global status and count any non-operational components or active incidents",
+        "Search Cloudflare edge components for Frankfurt (FRA) and Cloudflare Workers status",
+        "List upcoming Cloudflare scheduled maintenances affecting European PoPs"
+      ],
+      "tools": [
+        {
+          "name": "get_cloudflare_status_summary",
+          "title": "Get Cloudflare status summary",
+          "description": "Fetch live Cloudflare overall status indicator, operational vs degraded component counts, active incidents, and maintenance totals."
+        },
+        {
+          "name": "search_cloudflare_components",
+          "title": "Search Cloudflare components and PoPs",
+          "description": "Search Cloudflare edge datacenters (e.g. FRA, SJC, LHR) and core services (Workers, DNS, R2, WAF) by keyword or status."
+        },
+        {
+          "name": "list_cloudflare_incidents",
+          "title": "List Cloudflare incidents",
+          "description": "List active or recent Cloudflare incidents with impact severity, affected components, and latest status update."
+        },
+        {
+          "name": "get_cloudflare_incident_details",
+          "title": "Get Cloudflare incident details",
+          "description": "Retrieve full timeline updates and impacted components for a specific Cloudflare incident ID."
+        },
+        {
+          "name": "list_cloudflare_maintenances",
+          "title": "List Cloudflare scheduled maintenances",
+          "description": "List upcoming, active, or recent Cloudflare edge datacenter and platform scheduled maintenances."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "ai-cloud-status-monitor-mcp",
+      "topic": "AI Cloud Status Monitor",
+      "name": "AI Cloud Status Monitor",
+      "tagline": "Unified live operational status, component health, and incident monitoring for OpenAI, Anthropic, and Vercel.",
+      "knows": [
+        "Unified live operational status across OpenAI, Anthropic, and Vercel",
+        "Per-provider component health for Chat Completions, Claude API, and Vercel Edge Network",
+        "Cross-provider active and recent incident aggregation sorted chronologically",
+        "Deployment readiness verdicts (ready, degraded, outage) for custom AI cloud dependency stacks",
+        "Live statuspage freshness timestamps and degraded component diagnostics"
+      ],
+      "sources": "Official public APIs at https://status.openai.com/api/v2/, https://status.anthropic.com/api/v2/, https://www.vercel-status.com/api/v2/, read live at call time. No key.",
+      "hosted_url": "https://ai-cloud-status-monitor-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ai-cloud-status-monitor-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check live operational status across OpenAI, Anthropic, and Vercel in one overview",
+        "List any active or recent incidents across OpenAI, Anthropic, and Vercel",
+        "Run a deployment readiness check for an AI stack depending on openai, anthropic, and vercel"
+      ],
+      "tools": [
+        {
+          "name": "get_ai_cloud_status_overview",
+          "title": "Get AI cloud status overview",
+          "description": "Fetch live status summaries for OpenAI, Anthropic, and Vercel in parallel and flag any degraded provider."
+        },
+        {
+          "name": "get_provider_status_detail",
+          "title": "Get AI provider status detail",
+          "description": "Retrieve detailed operational status, degraded components, and active or recent incidents for openai, anthropic, or vercel."
+        },
+        {
+          "name": "list_provider_components",
+          "title": "List AI provider components",
+          "description": "List status components for OpenAI, Anthropic, or Vercel with optional status or keyword filtering."
+        },
+        {
+          "name": "list_ai_cloud_incidents",
+          "title": "List AI cloud incidents",
+          "description": "Aggregate and sort active or recent incidents across OpenAI, Anthropic, and Vercel."
+        },
+        {
+          "name": "check_ai_stack_readiness",
+          "title": "Check AI stack deployment readiness",
+          "description": "Evaluate live operational readiness across a list of AI cloud dependencies (openai, anthropic, vercel) and return a ready, degraded, or outage verdict."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "devops-registry-status-mcp",
+      "topic": "DevOps Registry Status",
+      "name": "DevOps Registry Status",
+      "tagline": "Unified live status, component health, and incident feeds for npm, PyPI, and Atlassian Jira Software.",
+      "knows": [
+        "Unified npm, PyPI, and Atlassian Jira operational status",
+        "Per-component health and degraded service filtering",
+        "Currently unresolved CI/CD and package registry incidents",
+        "Recent resolved incident timelines and status updates",
+        "Scheduled maintenance windows across core DevOps platforms"
+      ],
+      "sources": "Official public APIs at https://status.npmjs.org/api/v2/, https://status.python.org/api/v2/, https://jira-software.status.atlassian.com/api/v2/, read live at call time. No key.",
+      "hosted_url": "https://devops-registry-status-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/devops-registry-status-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check live operational status across npm, PyPI, and Atlassian Jira right now.",
+        "List any degraded components on PyPI or npm.",
+        "Show the 5 most recent incidents for Atlassian Jira Software."
+      ],
+      "tools": [
+        {
+          "name": "get_all_registries_status",
+          "title": "Get unified status for npm, PyPI, and Jira",
+          "description": "Fetch live status indicators, degraded component counts, and active incident counts across npm, PyPI/Python Infrastructure, and Atlassian Jira Software in one call."
+        },
+        {
+          "name": "get_provider_status_summary",
+          "title": "Get DevOps provider status summary",
+          "description": "Retrieve detailed live status, component state counts, active incidents, and scheduled maintenances for npm, pypi, or jira."
+        },
+        {
+          "name": "list_provider_components",
+          "title": "List DevOps provider components",
+          "description": "List individual service components and operational statuses for npm, pypi, or jira, optionally filtered to degraded components only."
+        },
+        {
+          "name": "get_active_incidents",
+          "title": "Get active DevOps incidents",
+          "description": "Retrieve currently unresolved incidents and latest updates across npm, pypi, jira, or all three providers."
+        },
+        {
+          "name": "get_recent_incidents",
+          "title": "Get recent DevOps incident history",
+          "description": "Fetch recent resolved and unresolved incidents for npm, pypi, or jira to check recent CI/CD or package registry disruptions."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "coinbase-spot-exchange-rates-mcp",
+      "topic": "Coinbase Spot Exchange Rates",
+      "name": "Coinbase Spot Exchange Rates",
+      "tagline": "Live Coinbase crypto and fiat exchange rates, spot, buy, and sell prices, spreads, and currency lookup.",
+      "knows": [
+        "Live Coinbase spot, buy, and sell quotes with spread",
+        "Multi-currency crypto and fiat exchange rates",
+        "Instant Coinbase amount conversion with inverse rates",
+        "Supported Coinbase fiat and cryptocurrency directory",
+        "Side-by-side spot price comparison across up to 6 pairs"
+      ],
+      "sources": "Official public API at https://api.coinbase.com/v2/, read live at call time. No key.",
+      "hosted_url": "https://coinbase-spot-exchange-rates-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/coinbase-spot-exchange-rates-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch the live Coinbase BTC-USD spot, buy, and sell price with spread.",
+        "Convert 2.5 ETH to USD and EUR using live Coinbase exchange rates.",
+        "Compare live Coinbase spot prices for BTC-USD, ETH-USD, and SOL-USD."
+      ],
+      "tools": [
+        {
+          "name": "get_coinbase_spot_price",
+          "title": "Get Coinbase spot, buy, and sell price",
+          "description": "Fetch live Coinbase spot, buy, and sell prices along with absolute and percentage spread for a currency pair (e.g. BTC-USD, ETH-EUR)."
+        },
+        {
+          "name": "get_coinbase_exchange_rates",
+          "title": "Get Coinbase exchange rates",
+          "description": "Retrieve live Coinbase exchange rates for a base currency against major currencies or a custom list of target currency codes."
+        },
+        {
+          "name": "convert_coinbase_amount",
+          "title": "Convert currency amount via Coinbase rates",
+          "description": "Convert a specified monetary or crypto amount from one currency to another using live Coinbase v2 exchange rates."
+        },
+        {
+          "name": "list_coinbase_currencies",
+          "title": "List supported Coinbase currencies",
+          "description": "List supported Coinbase fiat or cryptocurrency codes and names with optional search filter."
+        },
+        {
+          "name": "compare_coinbase_spot_prices",
+          "title": "Compare Coinbase spot prices across pairs",
+          "description": "Fetch and compare live Coinbase spot prices across 2 to 6 currency pairs in a single call."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "kraken-crypto-orderbook-mcp",
+      "topic": "Kraken Crypto Orderbook",
+      "name": "Kraken Crypto Orderbook",
+      "tagline": "Live Kraken crypto ticker, orderbook depth, OHLC candlesticks, recent trades, and tradable asset pairs.",
+      "knows": [
+        "Live Kraken bid, ask, spread in basis points, 24h volume, and VWAP",
+        "Real-time orderbook depth levels and bid/ask volume imbalance",
+        "Historical and current OHLC candlestick bars across 9 intervals",
+        "Tradable Kraken asset pair specs, decimals, and minimum orders",
+        "Recent executed market and limit trades with buy/sell side"
+      ],
+      "sources": "Official public API at https://api.kraken.com/0/public/, read live at call time. No key.",
+      "hosted_url": "https://kraken-crypto-orderbook-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/kraken-crypto-orderbook-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Get the live Kraken ticker and spread in basis points for XBTUSD.",
+        "Inspect the top 10 orderbook depth levels and volume imbalance for ETHUSD on Kraken.",
+        "Pull the last 12 hourly OHLC candles for SOLUSD from Kraken."
+      ],
+      "tools": [
+        {
+          "name": "get_kraken_ticker",
+          "title": "Get Kraken live ticker",
+          "description": "Fetch live Kraken ticker data including best bid, best ask, spread in basis points, 24h volume, VWAP, high, low, and trade count."
+        },
+        {
+          "name": "get_kraken_orderbook",
+          "title": "Get Kraken orderbook depth",
+          "description": "Retrieve top bid and ask levels from the live Kraken orderbook along with spread and bid/ask volume imbalance."
+        },
+        {
+          "name": "get_kraken_ohlc",
+          "title": "Get Kraken OHLC candlesticks",
+          "description": "Fetch historical and current OHLC candlestick bars (open, high, low, close, VWAP, volume) for a Kraken trading pair."
+        },
+        {
+          "name": "list_kraken_asset_pairs",
+          "title": "List Kraken tradable asset pairs",
+          "description": "Search and list tradable Kraken asset pairs with WebSocket symbols, price/lot decimals, and minimum order sizes."
+        },
+        {
+          "name": "get_kraken_recent_trades",
+          "title": "Get Kraken recent executed trades",
+          "description": "Fetch recent executed market and limit trades on Kraken for a trading pair including price, volume, and buy/sell side."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "blockstream-bitcoin-explorer-mcp",
+      "topic": "Blockstream Bitcoin Explorer",
+      "name": "Blockstream Bitcoin Explorer",
+      "tagline": "Live Bitcoin tip height, mempool stats, sat/vB fee estimates, address balances, UTXOs, and transactions via Blockstream.",
+      "knows": [
+        "Live Bitcoin mainnet tip block height, hash, and mempool congestion",
+        "Confirmation fee estimates in sat/vB from 1-block fast to 144-block economy",
+        "Bitcoin address confirmed and unconfirmed balances in satoshis and BTC",
+        "Address unspent transaction outputs (UTXOs) and confirmation heights",
+        "Full Bitcoin transaction vsize, fee rate, inputs, and output breakdown"
+      ],
+      "sources": "Official public API at https://blockstream.info/api/, read live at call time. No key.",
+      "hosted_url": "https://blockstream-bitcoin-explorer-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/blockstream-bitcoin-explorer-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check the current Bitcoin tip block height, mempool size, and recommended 1-block and 6-block fee rates.",
+        "Inspect confirmed balance and transaction count for Bitcoin address 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa.",
+        "Look up Bitcoin transaction 4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b."
+      ],
+      "tools": [
+        {
+          "name": "get_bitcoin_network_status",
+          "title": "Get Bitcoin network tip and mempool status",
+          "description": "Fetch the live Bitcoin mainnet tip block height, tip block hash, mempool transaction count, virtual size in vMB, and pending fees."
+        },
+        {
+          "name": "get_bitcoin_fee_estimates",
+          "title": "Get Bitcoin confirmation fee estimates",
+          "description": "Retrieve live Bitcoin sat/vB fee rate estimates from Blockstream for fast (1-3 blocks), medium (6 blocks), and economy (24-144 blocks) confirmation targets."
+        },
+        {
+          "name": "get_bitcoin_address_summary",
+          "title": "Get Bitcoin address balance and stats",
+          "description": "Inspect a Bitcoin mainnet address for confirmed balance, unconfirmed mempool delta, total received/spent satoshis, and transaction counts."
+        },
+        {
+          "name": "get_bitcoin_address_utxos",
+          "title": "Get Bitcoin address UTXOs",
+          "description": "List unspent transaction outputs (UTXOs) for a Bitcoin mainnet address including txid, vout, satoshi and BTC value, and confirmation status."
+        },
+        {
+          "name": "get_bitcoin_transaction",
+          "title": "Get Bitcoin transaction details",
+          "description": "Fetch full Bitcoin transaction details by 64-character hex txid including confirmation status, block height, fee, vsize, fee rate (sat/vB), and outputs."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "open-fx-exchange-rates-mcp",
+      "topic": "Open FX Exchange Rates",
+      "name": "Open FX Exchange Rates",
+      "tagline": "Zero-key global FX spot rates across 160+ ISO 4217 currencies with conversion, cross-rate matrix, and quote comparison.",
+      "knows": [
+        "Live global FX spot rates across 160+ ISO 4217 currencies",
+        "Direct and inverse currency conversion for any supported pair",
+        "Pairwise FX cross-rate matrices across up to 8 currencies",
+        "Searchable ISO 4217 currency code coverage and latest reference rates",
+        "Side-by-side multi-currency payout comparison for treasury and billing"
+      ],
+      "sources": "Official public API at https://open.er-api.com/v6/latest/, read live at call time. No key.",
+      "hosted_url": "https://open-fx-exchange-rates-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/open-fx-exchange-rates-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Convert 2500 USD to EUR using live FX spot rates.",
+        "Build a live FX cross-rate matrix for USD, EUR, GBP, JPY, and CHF.",
+        "Compare what 10000 USD equals in EUR, GBP, CAD, AUD, and SGD."
+      ],
+      "tools": [
+        {
+          "name": "get_fx_latest_rates",
+          "title": "Get live global FX spot rates",
+          "description": "Fetch live foreign exchange spot rates for a base ISO 4217 currency against major or custom target currencies."
+        },
+        {
+          "name": "convert_fx_currency",
+          "title": "Convert currency via live FX rates",
+          "description": "Convert a numeric monetary amount between any two of 160+ supported ISO 4217 currencies using live FX spot rates."
+        },
+        {
+          "name": "get_fx_cross_rate_matrix",
+          "title": "Build FX cross-rate matrix",
+          "description": "Compute a live pairwise FX cross-rate matrix across 2 to 8 ISO 4217 currencies for multi-currency treasury and pricing desks."
+        },
+        {
+          "name": "list_fx_supported_currencies",
+          "title": "List supported FX currency codes",
+          "description": "List all 160+ ISO 4217 currency codes supported by the open FX feed with optional prefix filtering and latest rates."
+        },
+        {
+          "name": "compare_fx_quote_currencies",
+          "title": "Compare FX amount across target currencies",
+          "description": "Convert a single base amount across 2 to 10 target ISO 4217 currencies side by side with direct and inverse FX rates."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "open-meteo-historical-climate-mcp",
+      "topic": "Open-Meteo Historical Climate",
+      "name": "Open-Meteo Historical Climate",
+      "tagline": "80+ year ERA5 historical weather and climate reanalysis by coordinates and date range.",
+      "knows": [
+        "ERA5 Reanalysis",
+        "Historical Weather",
+        "Climate Normals",
+        "Degree Days",
+        "Precipitation History"
+      ],
+      "sources": "Official public API at https://archive-api.open-meteo.com/v1/archive, read live at call time. No key.",
+      "hosted_url": "https://open-meteo-historical-climate-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/open-meteo-historical-climate-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Compute heating and cooling degree days for Berlin (52.52, 13.41) across winter 2024 using base 18 C.",
+        "Detect extreme heat and heavy rainfall days in Chicago (41.88, -87.63) during summer 2024."
+      ],
+      "tools": [
+        {
+          "name": "get_historical_daily_weather",
+          "title": "Get historical daily weather",
+          "description": "Fetch daily ERA5 historical temperature max/min/mean, precipitation, peak wind speed, and solar radiation for coordinates and date range."
+        },
+        {
+          "name": "get_historical_hourly_weather",
+          "title": "Get historical hourly weather",
+          "description": "Retrieve hourly ERA5 historical temperature, relative humidity, precipitation, surface pressure, and wind speed up to 14 days."
+        },
+        {
+          "name": "analyze_climate_period_stats",
+          "title": "Analyze climate period stats",
+          "description": "Compute aggregate climate statistics including mean, min, and max temperature, total precipitation, rainy day count, and peak wind."
+        },
+        {
+          "name": "calculate_degree_days",
+          "title": "Calculate heating and cooling degree days",
+          "description": "Calculate cumulative heating degree days (HDD) and cooling degree days (CDD) from ERA5 daily mean temperatures for energy modeling."
+        },
+        {
+          "name": "detect_historical_weather_extremes",
+          "title": "Detect historical weather extremes",
+          "description": "Identify extreme heat, freeze, heavy rainfall, and high-wind anomaly days across a historical period."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "open-meteo-ensemble-forecast-mcp",
+      "topic": "Open-Meteo Ensemble Forecast",
+      "name": "Open-Meteo Ensemble Forecast",
+      "tagline": "Multi-model probabilistic weather ensemble forecasts for energy trading and logistics risk.",
+      "knows": [
+        "Ensemble Forecasting",
+        "Probabilistic Weather",
+        "Wind Risk",
+        "Precipitation Uncertainty",
+        "Energy Meteorology"
+      ],
+      "sources": "Official public API at https://ensemble-api.open-meteo.com/v1/ensemble, read live at call time. No key.",
+      "hosted_url": "https://open-meteo-ensemble-forecast-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/open-meteo-ensemble-forecast-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Compare ICON, GFS, and ECMWF temperature ensemble spreads for Rotterdam (51.92, 4.48) over the next 3 days.",
+        "Assess 10m wind speed ensemble P90 gusts and operational weather risk for the North Sea (55.0, 4.0)."
+      ],
+      "tools": [
+        {
+          "name": "get_temperature_ensemble_spread",
+          "title": "Get temperature ensemble spread",
+          "description": "Retrieve multi-member ensemble temperature mean, P10/P50/P90 percentiles, and peak member spread across a forecast horizon."
+        },
+        {
+          "name": "get_precipitation_probability_risk",
+          "title": "Get precipitation probability risk",
+          "description": "Compute hourly ensemble precipitation exceedance probabilities, member mean rainfall, and risk tier."
+        },
+        {
+          "name": "get_wind_ensemble_forecast",
+          "title": "Get wind ensemble forecast",
+          "description": "Analyze 10m wind speed ensemble mean, P90 peak wind, and high-wind exceedance probability for energy and maritime logistics."
+        },
+        {
+          "name": "compare_ensemble_models",
+          "title": "Compare ensemble NWP models",
+          "description": "Compare temperature ensemble mean, spread, and precipitation across ICON, GFS, and ECMWF models for a location."
+        },
+        {
+          "name": "assess_ensemble_weather_risk",
+          "title": "Assess ensemble weather risk",
+          "description": "Synthesize ensemble temperature uncertainty, heavy rainfall probability, and high-wind risk into an operational risk rating."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "launch-library-spaceflight-mcp",
+      "topic": "Launch Library Spaceflight",
+      "name": "Launch Library Spaceflight",
+      "tagline": "Global orbital rocket launches, space agencies, launch pads, and upcoming spaceflight schedules.",
+      "knows": [
+        "Orbital Launches",
+        "Space Agencies",
+        "Launch Pads",
+        "Rocket Manifests",
+        "Spaceflight Schedules"
+      ],
+      "sources": "Official public APIs at https://ll.thespacedevs.com/2.2.0/, https://lldev.thespacedevs.com/2.2.0/, read live at call time. No key.",
+      "hosted_url": "https://launch-library-spaceflight-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/launch-library-spaceflight-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "List the next 5 upcoming orbital rocket launches with provider, rocket vehicle, orbit, and pad location.",
+        "Summarize upcoming global launch cadence by launch service provider and readiness status."
+      ],
+      "tools": [
+        {
+          "name": "get_upcoming_launches",
+          "title": "Get upcoming orbital launches",
+          "description": "List upcoming global orbital rocket launches with NET timestamp, readiness status, rocket vehicle, provider, orbit, and launch pad."
+        },
+        {
+          "name": "get_previous_launches",
+          "title": "Get recent completed launches",
+          "description": "Retrieve recent completed orbital rocket launches with mission status, provider, rocket configuration, and pad location."
+        },
+        {
+          "name": "search_space_agencies",
+          "title": "Search space agencies",
+          "description": "Search global government and commercial space agencies with country code, type, founding year, and launch record."
+        },
+        {
+          "name": "list_launch_pads",
+          "title": "List orbital launch pads",
+          "description": "List global orbital launch pads with latitude/longitude coordinates, spaceport location, and historical launch totals."
+        },
+        {
+          "name": "get_launch_manifest_summary",
+          "title": "Get launch manifest summary",
+          "description": "Summarize upcoming global orbital launch cadence grouped by launch service provider, readiness status, and next scheduled launch."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "wikipedia-rest-knowledge-mcp",
+      "topic": "Wikipedia REST Knowledge",
+      "name": "Wikipedia REST Knowledge",
+      "tagline": "Wikipedia REST page summaries, related topics, on-this-day events, and featured articles.",
+      "knows": [
+        "Wikipedia REST API",
+        "Entity Summaries",
+        "Knowledge Graph",
+        "Historical Events",
+        "Featured Content"
+      ],
+      "sources": "Official public APIs at https://en.wikipedia.org/api/rest_v1/, https://en.wikipedia.org/w/rest.php/v1/, read live at call time. No key.",
+      "hosted_url": "https://wikipedia-rest-knowledge-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/wikipedia-rest-knowledge-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Get the Wikipedia summary, Wikibase QID, and related topics for Cloudflare.",
+        "Retrieve Wikipedia featured content and On This Day historical events for July 20."
+      ],
+      "tools": [
+        {
+          "name": "get_wikipedia_summary",
+          "title": "Get Wikipedia page summary",
+          "description": "Retrieve a structured Wikipedia article summary, short description, Wikibase QID, coordinates, thumbnail, and canonical URL."
+        },
+        {
+          "name": "get_related_topics",
+          "title": "Get related Wikipedia topics",
+          "description": "Find related Wikipedia articles and topic briefs matching a subject or keyword query."
+        },
+        {
+          "name": "get_on_this_day_events",
+          "title": "Get On This Day historical events",
+          "description": "Fetch historical events, births, deaths, holidays, or selected highlights for a calendar month and day."
+        },
+        {
+          "name": "get_featured_wikipedia_content",
+          "title": "Get Wikipedia featured content",
+          "description": "Retrieve the featured article of the day, top most-read pages, and in-the-news highlights for a specified date."
+        },
+        {
+          "name": "get_random_wikipedia_summary",
+          "title": "Get random Wikipedia summary",
+          "description": "Fetch a random Wikipedia article summary with short description, extract, and canonical URL."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "dictionary-lexicon-definitions-mcp",
+      "topic": "Dictionary Lexicon Definitions",
+      "name": "Dictionary Lexicon Definitions",
+      "tagline": "English definitions, IPA phonetics, synonyms, antonyms, and part-of-speech lexical analysis.",
+      "knows": [
+        "English Dictionary",
+        "IPA Phonetics",
+        "Synonyms and Antonyms",
+        "Part of Speech",
+        "Lexical Analysis"
+      ],
+      "sources": "Official public API at https://api.dictionaryapi.dev/api/v2/entries/en/, read live at call time. No key.",
+      "hosted_url": "https://dictionary-lexicon-definitions-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/dictionary-lexicon-definitions-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Look up definitions, IPA phonetics, and synonyms for the word resilience.",
+        "Compare the parts of speech and overlapping synonyms between resilient and durable."
+      ],
+      "tools": [
+        {
+          "name": "get_word_definitions",
+          "title": "Get English word definitions",
+          "description": "Retrieve English dictionary definitions grouped by part of speech with usage examples and reference URLs."
+        },
+        {
+          "name": "get_word_phonetics",
+          "title": "Get word IPA phonetics",
+          "description": "Fetch IPA phonetic transcriptions and audio pronunciation links for an English word."
+        },
+        {
+          "name": "get_synonyms_antonyms",
+          "title": "Get synonyms and antonyms",
+          "description": "Extract deduplicated synonyms and antonyms across all senses and parts of speech for an English word."
+        },
+        {
+          "name": "analyze_part_of_speech",
+          "title": "Analyze part of speech",
+          "description": "Analyze an English word across all grammatical parts of speech with sense counts, example counts, and primary definitions."
+        },
+        {
+          "name": "compare_word_lexicons",
+          "title": "Compare two word lexicons",
+          "description": "Compare primary definitions, grammatical parts of speech, and overlapping synonyms between two English words."
         }
       ],
       "tools_checked": "2026-12-04",
