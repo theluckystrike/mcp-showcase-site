@@ -413,9 +413,9 @@
    ]
   },
   "io-usefulapi-szamlazz-hu": {
-   "title": "Sz\u00e1ml\u00e1zz.hu (usefulapi) MCP server review, 11 tools, grade A",
-   "description": "Sz\u00e1ml\u00e1zz.hu (usefulapi) MCP server review. 11 tools, OAuth sign-in, grade A (96/100) on 2 Nov 2026.",
-   "lead": "Sz\u00e1ml\u00e1zz.hu (usefulapi) runs a hosted MCP endpoint at https://szamlazz-hu.usefulapi.io/mcp. Its registry listing describes read Sz\u00e1ml\u00e1zz.hu invoices, PDFs, receipts, taxpayers; issue, reverse and pay invoices and receipts. You sign in with OAuth. On 2 November 2026 it exposed 11 tools and scored 96 of 100 (grade A). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [free live-data MCP servers](/free-servers/).",
+   "title": "Számlázz.hu (usefulapi) MCP server review, 11 tools, grade A",
+   "description": "Számlázz.hu (usefulapi) MCP server review. 11 tools, OAuth sign-in, grade A (96/100) on 2 Nov 2026.",
+   "lead": "Számlázz.hu (usefulapi) runs a hosted MCP endpoint at https://szamlazz-hu.usefulapi.io/mcp. Its registry listing describes read Számlázz.hu invoices, PDFs, receipts, taxpayers; issue, reverse and pay invoices and receipts. You sign in with OAuth. On 2 November 2026 it exposed 11 tools and scored 96 of 100 (grade A). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [free live-data MCP servers](/free-servers/).",
    "related": [
     "io-usefulapi-upcloud",
     "com-krosos-krosos",
@@ -614,8 +614,8 @@
   },
   "io-jahresabschluss-buchhaltung": {
    "title": "Jahresabschluss.io MCP server review, grade F (39/100)",
-   "description": "Jahresabschluss.io MCP (Buchhaltung & Steuern deutscher Firmen per KI-Agent \u00b7 German bookkeeping, VAT). API key sign-in, grade F (39/100) on 2 Nov 2026.",
-   "lead": "Jahresabschluss.io runs a hosted MCP endpoint at https://api.jahresabschluss.io/functions/v1/bookkeeping-mcp. Its registry listing describes buchhaltung & Steuern deutscher Firmen per KI-Agent \u00b7 German bookkeeping, VAT & tax prep via MCP. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 39 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or test any URL in [McpStamp Check](/check/).",
+   "description": "Jahresabschluss.io MCP (Buchhaltung & Steuern deutscher Firmen per KI-Agent · German bookkeeping, VAT). API key sign-in, grade F (39/100) on 2 Nov 2026.",
+   "lead": "Jahresabschluss.io runs a hosted MCP endpoint at https://api.jahresabschluss.io/functions/v1/bookkeeping-mcp. Its registry listing describes buchhaltung & Steuern deutscher Firmen per KI-Agent · German bookkeeping, VAT & tax prep via MCP. It requires an API key without OAuth discovery, so our check couldn't inspect its tools. It scored 39 of 100 (grade F) on 2 November 2026. Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or test any URL in [McpStamp Check](/check/).",
    "related": [
     "com-africacompliancedata-africa-compliance-data",
     "com-foxyinvoice-foxyinvoice",
@@ -1114,8 +1114,8 @@
   },
   "ai-melso-mcp": {
    "title": "Melso MCP server review, grade B (85/100)",
-   "description": "Melso MCP (Spanish invoicing (Verifactu/TicketBAI), bookkeeping, bank and tax returns for aut\u00f3nomos and SLs). OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
-   "lead": "Melso runs a hosted MCP endpoint at https://mcp.melso.ai/mcp. Its registry listing covers spanish invoicing (Verifactu/TicketBAI), bookkeeping, bank and tax returns for aut\u00f3nomos and SLs. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
+   "description": "Melso MCP (Spanish invoicing (Verifactu/TicketBAI), bookkeeping, bank and tax returns for autónomos and SLs). OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "Melso runs a hosted MCP endpoint at https://mcp.melso.ai/mcp. Its registry listing covers spanish invoicing (Verifactu/TicketBAI), bookkeeping, bank and tax returns for autónomos and SLs. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). For invoicing, reconciliation, and ledger work in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try our [97 free hosted MCP servers](/free-servers/).",
    "related": [
     "io-usefulapi-superfaktura",
     "ai-fincontext-fincontext",
@@ -2164,8 +2164,8 @@
   },
   "io-echelongraph-echelongraph-mcp": {
    "title": "EchelonGraph CVE MCP server review, 16 tools, grade A",
-   "description": "EchelonGraph CVE MCP (CVE, KEV, EPSS, SBOM and advisory lookups, per-CVE exposure from Shodan data (\u00a9). 16 tools, no sign-in, grade A (98/100) on 2 Nov 2026.",
-   "lead": "EchelonGraph CVE runs a hosted MCP endpoint at https://mcp.echelongraph.io/mcp. Its registry listing covers CVE, KEV, EPSS, SBOM and advisory lookups, per-CVE exposure from Shodan data (\u00a9 Shodan). Keyless. It doesn't require sign-in. On 2 November 2026 our check found 16 live tools and scored it 98 of 100 (grade A). Before wiring security endpoints into production agents, run [McpStamp Check](/check/) or compare our [49 business MCP servers](/pricing/).",
+   "description": "EchelonGraph CVE MCP (CVE, KEV, EPSS, SBOM and advisory lookups, per-CVE exposure from Shodan data (©). 16 tools, no sign-in, grade A (98/100) on 2 Nov 2026.",
+   "lead": "EchelonGraph CVE runs a hosted MCP endpoint at https://mcp.echelongraph.io/mcp. Its registry listing covers CVE, KEV, EPSS, SBOM and advisory lookups, per-CVE exposure from Shodan data (© Shodan). Keyless. It doesn't require sign-in. On 2 November 2026 our check found 16 live tools and scored it 98 of 100 (grade A). Before wiring security endpoints into production agents, run [McpStamp Check](/check/) or compare our [49 business MCP servers](/pricing/).",
    "related": [
     "com-pentest-tools-mcp-server",
     "com-ransomware-tracker-api-dragonseye",
@@ -2575,7 +2575,7 @@
   "ai-smithery-zwldarren-akshare-one-mcp": {
    "title": "AKShare One MCP server review, grade B (85/100)",
    "description": "AKShare One MCP (Provide access to Chinese stock market data including historical prices, real-time data). Oauth sign-in, grade B (85/100) on 2 Nov 2026.",
-   "lead": "AKShare One runs a hosted MCP endpoint at https://server.smithery.ai/@zwldarren/akshare-one-mcp/mcp. Its registry listing covers provide access to Chinese stock market data including historical prices, real-time data, news, and\u2026. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). For invoicing, ledger checks, and financial automation in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try [122 free hosted MCP servers](/free-servers/).",
+   "lead": "AKShare One runs a hosted MCP endpoint at https://server.smithery.ai/@zwldarren/akshare-one-mcp/mcp. Its registry listing covers provide access to Chinese stock market data including historical prices, real-time data, news, and…. It uses OAuth sign-in, so our unauthenticated check couldn't list its tools. On 2 November 2026 it scored 85 of 100 (grade B). For invoicing, ledger checks, and financial automation in Claude or Cursor, compare our [49 business MCP servers](/pricing/) or try [122 free hosted MCP servers](/free-servers/).",
    "related": [
     "ai-coingraph-coingraph",
     "ai-rockflow-mcp-rockflow",
@@ -3823,9 +3823,9 @@
    ]
   },
   "com-52choujiang-douyin-insights": {
-   "title": "SocialDataX \u6296\u97f3 Douyin MCP server review, 25 tools, grade C",
-   "description": "SocialDataX \u6296\u97f3 Douyin MCP (hot search\u3001suggestions\u3001video/user/product). 25 tools, API key sign-in, grade C (68/100) on 2 Nov 2026.",
-   "lead": "SocialDataX \u6296\u97f3 Douyin runs a hosted MCP endpoint at https://mcp.socialdatax.com/douyin/mcp. Its registry listing covers hot search\u3001suggestions\u3001video/user/product search\u3001comments/replies\u3001users/works/series\u3001transcript. It uses an API key or custom sign-in. On 2 November 2026 our check found 25 live tools and scored it 68 of 100 (grade C). Ecommerce and logistics teams can pair this endpoint with our [122 free hosted MCP servers](/free-servers/) or review [McpStamp pricing](/pricing/) for production workflows.",
+   "title": "SocialDataX 抖音 Douyin MCP server review, 25 tools, grade C",
+   "description": "SocialDataX 抖音 Douyin MCP (hot search、suggestions、video/user/product). 25 tools, API key sign-in, grade C (68/100) on 2 Nov 2026.",
+   "lead": "SocialDataX 抖音 Douyin runs a hosted MCP endpoint at https://mcp.socialdatax.com/douyin/mcp. Its registry listing covers hot search、suggestions、video/user/product search、comments/replies、users/works/series、transcript. It uses an API key or custom sign-in. On 2 November 2026 our check found 25 live tools and scored it 68 of 100 (grade C). Ecommerce and logistics teams can pair this endpoint with our [122 free hosted MCP servers](/free-servers/) or review [McpStamp pricing](/pricing/) for production workflows.",
    "related": [
     "ai-gency-gency-lite",
     "ai-scrapewise-scrapewise",
@@ -4714,8 +4714,8 @@
   },
   "com-ikeytz-website": {
    "title": "ikeytz MCP server review, 47 tools, grade A",
-   "description": "ikeytz MCP (Read/Link MCP for Schl\u00fcsseldienst Ludwigsburg ikeytz. Public read-only. ai-train=no). 47 tools, no sign-in, grade A (95/100) on 2 Nov 2026.",
-   "lead": "ikeytz runs a hosted MCP endpoint at https://www.ikeytz.com/mcp. Its registry listing covers Read/Link MCP for Schl\u00fcsseldienst Ludwigsburg ikeytz. Public read-only. ai-train=no. It doesn't require sign-in. On 2 November 2026 our check found 47 live tools and scored it 95 of 100 (grade A). Ecommerce and operations teams can pair this endpoint with our [152 free hosted MCP servers](/free-servers/) or review [McpStamp pricing](/pricing/) for production workflows.",
+   "description": "ikeytz MCP (Read/Link MCP for Schlüsseldienst Ludwigsburg ikeytz. Public read-only. ai-train=no). 47 tools, no sign-in, grade A (95/100) on 2 Nov 2026.",
+   "lead": "ikeytz runs a hosted MCP endpoint at https://www.ikeytz.com/mcp. Its registry listing covers Read/Link MCP for Schlüsseldienst Ludwigsburg ikeytz. Public read-only. ai-train=no. It doesn't require sign-in. On 2 November 2026 our check found 47 live tools and scored it 95 of 100 (grade A). Ecommerce and operations teams can pair this endpoint with our [152 free hosted MCP servers](/free-servers/) or review [McpStamp pricing](/pricing/) for production workflows.",
    "related": [
     "com-clientposture-mcp",
     "io-usefulapi-cratejoy",
@@ -5063,9 +5063,9 @@
    ]
   },
   "com-52choujiang-zhihu-insights": {
-   "title": "SocialDataX \u77e5\u4e4e Zhihu MCP server review, 13 tools, grade C",
-   "description": "SocialDataX \u77e5\u4e4e Zhihu MCP (Zhihu/\u77e5\u4e4e hot list, search/details, comments/replies, creators/articles). 13 tools, other sign-in, grade C (68/100) on 2 Nov 2026.",
-   "lead": "SocialDataX \u77e5\u4e4e Zhihu runs a hosted MCP endpoint at https://mcp.socialdatax.com/zhihu/mcp. Its registry listing covers Zhihu/\u77e5\u4e4e hot list, search/details, comments/replies, creators/articles, and video transcripts. It uses other authentication. On 2 November 2026 our check found 13 live tools and scored it 68 of 100 (grade C). Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or test any URL in [McpStamp Check](/check/).",
+   "title": "SocialDataX 知乎 Zhihu MCP server review, 13 tools, grade C",
+   "description": "SocialDataX 知乎 Zhihu MCP (Zhihu/知乎 hot list, search/details, comments/replies, creators/articles). 13 tools, other sign-in, grade C (68/100) on 2 Nov 2026.",
+   "lead": "SocialDataX 知乎 Zhihu runs a hosted MCP endpoint at https://mcp.socialdatax.com/zhihu/mcp. Its registry listing covers Zhihu/知乎 hot list, search/details, comments/replies, creators/articles, and video transcripts. It uses other authentication. On 2 November 2026 our check found 13 live tools and scored it 68 of 100 (grade C). Teams shipping remote MCP endpoints can clear failing checks fast with our [MCP readiness audit](/services/) or test any URL in [McpStamp Check](/check/).",
    "related": [
     "com-pagepenny-pagepenny",
     "io-usefulapi-invoiced",
@@ -5773,9 +5773,9 @@
    ]
   },
   "com-nmjib-nmjib": {
-   "title": "\ub0b4\ub9cc\uc9d1 (nmjib) MCP server review, grade A (98/100)",
-   "description": "\ub0b4\ub9cc\uc9d1 (nmjib) MCP, Korean semi-self interior renovation data: process order, schedules, checklists, cost. 12 tools, no sign-in, grade A (98/100) on 2 Nov 2026.",
-   "lead": "\ub0b4\ub9cc\uc9d1 (nmjib) runs a remote MCP endpoint at https://nmjib.com/api/mcp. Its registry entry lists this focus (Korean semi-self interior renovation data: process order, schedules, checklists, cost ranges). No sign-in was needed. On 2 November 2026 it exposed 12 tools and scored 98 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "title": "내만집 (nmjib) MCP server review, grade A (98/100)",
+   "description": "내만집 (nmjib) MCP, Korean semi-self interior renovation data: process order, schedules, checklists, cost. 12 tools, no sign-in, grade A (98/100) on 2 Nov 2026.",
+   "lead": "내만집 (nmjib) runs a remote MCP endpoint at https://nmjib.com/api/mcp. Its registry entry lists this focus (Korean semi-self interior renovation data: process order, schedules, checklists, cost ranges). No sign-in was needed. On 2 November 2026 it exposed 12 tools and scored 98 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
    "related": [
     "com-contractlily-contract-lily",
     "io-usefulapi-brightpearl",
@@ -5833,9 +5833,9 @@
    ]
   },
   "com-easykmarket-vote-votebox-law": {
-   "title": "\ud22c\ud45c\ud568 MCP server review, grade A (95/100)",
-   "description": "\ud22c\ud45c\ud568 MCP, Korean e-voting statutes, quorum checks and ballot drafting. 18 tools, no auth, no fee. 18 tools, no sign-in, grade A (95/100) on 2 Nov 2026.",
-   "lead": "\ud22c\ud45c\ud568 runs a remote MCP endpoint at https://vote.easykmarket.com/api/mcp. Its registry entry lists this focus (Korean e-voting statutes, quorum checks and ballot drafting. 18 tools, no auth, no fee). No sign-in was needed. On 2 November 2026 it exposed 18 tools and scored 95 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "title": "투표함 MCP server review, grade A (95/100)",
+   "description": "투표함 MCP, Korean e-voting statutes, quorum checks and ballot drafting. 18 tools, no auth, no fee. 18 tools, no sign-in, grade A (95/100) on 2 Nov 2026.",
+   "lead": "투표함 runs a remote MCP endpoint at https://vote.easykmarket.com/api/mcp. Its registry entry lists this focus (Korean e-voting statutes, quorum checks and ballot drafting. 18 tools, no auth, no fee). No sign-in was needed. On 2 November 2026 it exposed 18 tools and scored 95 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
    "related": [
     "io-usefulapi-awtomic",
     "io-usefulapi-hirehop",
@@ -6610,6 +6610,1006 @@
     "io-usefulapi-teamdeck",
     "com-scrykeeper-royal-road-intelligence",
     "com-westerncontainersales-wcs"
+   ]
+  },
+  "ai-wizbi-wizbi": {
+   "title": "WizBI MCP server review, grade B (85/100)",
+   "description": "WizBI MCP. Ask your organization's connected business data in plain language, with each. Tools behind auth, OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "WizBI hosts a remote MCP server at https://mcp.wizbi.ai/. Its registry entry summarizes the scope (Ask your organization's connected business data in plain language, with each person's permissions). You sign in with OAuth. Because its tools sit behind that login, our unauthenticated 2 November 2026 check couldn't list them and scored the endpoint 85 of 100 (grade B). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-starcovery-mcp",
+    "com-revorbit-crm",
+    "ai-mador-mador"
+   ]
+  },
+  "ai-zeronoise-zeronoise": {
+   "title": "ZeroNoise MCP server review, grade B (85/100)",
+   "description": "ZeroNoise MCP. Agents that watch the sources you approve and write cited Briefs. Tools behind auth, OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "ZeroNoise runs a remote MCP endpoint at https://zeronoise.ai/mcp. Its registry listing describes it plainly (Agents that watch the sources you approve and write cited Briefs, from your AI tools). Access runs through OAuth, so tools weren't visible without credentials. On 2 November 2026 it scored 85 of 100 (grade B). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-gtmotto-linkedin",
+    "com-addsynapse-woocommerce",
+    "ai-tunapay-pay"
+   ]
+  },
+  "com-3dneweraai-newera": {
+   "title": "3D New Era AI MCP server review, grade B (85/100)",
+   "description": "3D New Era AI MCP. Design homes with your AI, floor plans, furniture, joinery, lighting. Tools behind auth, OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "You'll find 3D New Era AI's remote MCP endpoint at https://mcp.3dneweraai.com/mcp. The registry record lists this focus (Design homes with your AI, floor plans, furniture, joinery, lighting and photos, live). OAuth gates the tool list here. We couldn't inspect individual tools without logging in, and the server scored 85 of 100 (grade B) on 2 November 2026. Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-sportstatsapi-sports-data",
+    "com-3doptix-optical-design",
+    "com-getvahada-vahada"
+   ]
+  },
+  "com-3doptix-optical-design": {
+   "title": "3DOptix MCP server review, grade B (85/100)",
+   "description": "3DOptix MCP. Optical design, simulation and analysis with GPU-powered ray tracing. Tools behind auth, OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "3DOptix answers MCP requests at https://mcp.3doptix.com/. Its registry listing outlines the workflow (Optical design, simulation and analysis with GPU-powered ray tracing. Import from Zemax and CAD). You sign in with OAuth. Because its tools sit behind that login, our unauthenticated 2 November 2026 check couldn't list them and scored the endpoint 85 of 100 (grade B). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-com-mcp-contabo",
+    "com-3dneweraai-newera",
+    "com-getrigbase-rigbase"
+   ]
+  },
+  "com-acatrove-acatrove": {
+   "title": "AcaTrove MCP server review, grade B (85/100)",
+   "description": "AcaTrove MCP. Cited answers from your own research library, plus projects, publications. Tools behind auth, OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "AcaTrove hosts a remote MCP server at https://www.acatrove.com/api/mcp. Its registry entry summarizes the scope (Cited answers from your own research library, plus projects, publications, grants, and lab records). Access runs through OAuth, so tools weren't visible without credentials. On 2 November 2026 it scored 85 of 100 (grade B). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "com-jeeva-jyotish-reference-search",
+    "com-ownerspec-mcp",
+    "com-webotee-amazon-product-research-mcp"
+   ]
+  },
+  "com-adpilotmcp-adpilot": {
+   "title": "AdPilot MCP server review, grade B (85/100)",
+   "description": "AdPilot MCP. Analyze and manage Apple Ads from your AI assistant with RevenueCat insights. Tools behind auth, OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "AdPilot runs a remote MCP endpoint at https://adpilotmcp.com/mcp. Its registry listing describes it plainly (Analyze and manage Apple Ads from your AI assistant with RevenueCat insights and safety controls). OAuth gates the tool list here. We couldn't inspect individual tools without logging in, and the server scored 85 of 100 (grade B) on 2 November 2026. Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-admakeai-admakeai",
+    "com-adcritter-mcp-dev",
+    "com-adscove-adscove"
+   ]
+  },
+  "com-aecomcps-navisworks-mcp": {
+   "title": "Navisworks MCP server review, grade B (85/100)",
+   "description": "Navisworks MCP. AI clash detection in Navisworks Manage 2025 - 2027 on your PC. Tools behind auth, OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "You'll find Navisworks's remote MCP endpoint at https://revit-mcp.pages.dev/mcp/navisworks. The registry record lists this focus (AI clash detection in Navisworks Manage 2025 - 2027 on your PC. Needs the free plug-in). You sign in with OAuth. Because its tools sit behind that login, our unauthenticated 2 November 2026 check couldn't list them and scored the endpoint 85 of 100 (grade B). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-adpilotmcp-adpilot",
+    "com-admakeai-admakeai",
+    "com-proxycove-mcp-server"
+   ]
+  },
+  "com-afdinstitute-afd-knowledge": {
+   "title": "AFD Knowledge MCP server review, grade B (85/100)",
+   "description": "AFD Knowledge MCP. Adaptive Flow Delivery, phases, gates, lexicon. Tools behind auth, OAuth sign-in, grade B (85/100) on 2 Nov 2026.",
+   "lead": "AFD Knowledge answers MCP requests at https://mcp.afdinstitute.com/api/mcp. Its registry record states its focus. Adaptive Flow Delivery, phases, gates, lexicon (free, sign in with your AFD Institute account). Access runs through OAuth, so tools weren't visible without credentials. On 2 November 2026 it scored 85 of 100 (grade B). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-basischarts-basis",
+    "com-ultimatebusinessmachines-ubm-public",
+    "com-westerncontainersales-wcs"
+   ]
+  },
+  "com-tiraisoft-resumejson": {
+   "title": "Resumejson MCP server review, grade B (82/100)",
+   "description": "Resumejson MCP. Parse a resume or CV (PDF, DOCX, text, scan or photo) into typed JSON. 1 tool, no sign-in, grade B (82/100) on 2 Nov 2026.",
+   "lead": "Resumejson hosts a remote MCP server at https://resumejson.tiraisoft.com/mcp. Per its registry entry, Parse a resume or CV (PDF, DOCX, text, scan or photo) into typed JSON. We checked it without credentials on 2 November 2026. It opened without sign-in, exposed 1 tool, and landed at 82 of 100 (grade B). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-mathfold-mathfold",
+    "ai-subpay-invoice-reader",
+    "io-scrapiq-scrapiq"
+   ]
+  },
+  "com-abundanceapis-abundance-apis": {
+   "title": "Abundance apis MCP server review, grade C (79/100)",
+   "description": "Abundance apis MCP. Try 26 utility REST APIs keylessly, NAICS classification, IP geo, email validation. 7 tools, no sign-in, grade C (79/100) on 2 Nov 2026.",
+   "lead": "Abundance apis runs a remote MCP endpoint at https://abundanceapis.com/mcp. Its registry listing describes it plainly (Try 26 utility REST APIs keylessly, NAICS classification, IP geo, email validation, currency). It didn't ask for sign-in during our 2 November 2026 scan, listed 7 tools, and scored 79 of 100 (grade C). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "com-mailfixture-mailfixture",
+    "com-foxyinvoice-foxyinvoice",
+    "com-mailfornet-mcp"
+   ]
+  },
+  "com-hi-aisha-aisha": {
+   "title": "Aisha MCP server review, grade C (75/100)",
+   "description": "Aisha MCP. Verified local businesses, bookable by AI agents, services, prices, availability. 12 tools, no sign-in, grade C (75/100) on 2 Nov 2026.",
+   "lead": "You'll find Aisha's remote MCP endpoint at https://hi-aisha.com/mcp. The registry record lists this focus (Verified local businesses, bookable by AI agents, services, prices, availability and appointments). No sign-in was required on 2 November 2026. Our check saw 12 tools and gave it 75 of 100 (grade C). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-pinsvit-api",
+    "com-hilostudiolab-studio",
+    "com-1inch-business-mcp"
+   ]
+  },
+  "com-keenielts-mcp": {
+   "title": "KeenIELTS MCP server review, grade C (74/100)",
+   "description": "KeenIELTS MCP. Free IELTS prep, band-scored student essays and interactive Listening/Reading drills. 9 tools, no sign-in, grade C (74/100) on 2 Nov 2026.",
+   "lead": "KeenIELTS answers MCP requests at https://keenielts.com/mcp. Its registry listing outlines the workflow (Free IELTS prep, band-scored student essays and interactive Listening/Reading drills graded in-chat). We checked it without credentials on 2 November 2026. It opened without sign-in, exposed 9 tools, and landed at 74 of 100 (grade C). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-trustverum-public-reading",
+    "com-elopstudio-aiwave-ai-wave",
+    "com-7okm-anshrly-nashrly"
+   ]
+  },
+  "io-tooloracle-joboracle": {
+   "title": "Joboracle MCP server review, grade C (74/100)",
+   "description": "Joboracle MCP. JobOracle Job Market Intelligence MCP. 8 tools, OAuth sign-in, grade C (74/100) on 2 Nov 2026.",
+   "lead": "Joboracle hosts a remote MCP server at https://tooloracle.io/jobs/mcp/. Its registry entry summarizes the scope (JobOracle Job Market Intelligence MCP). You sign in with OAuth. On 2 November 2026 it listed 8 tools and scored 74 of 100 (grade C). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-stocktrends-market-intelligence",
+    "com-scrykeeper-royal-road-intelligence",
+    "ai-omnisignal-omnisignal"
+   ]
+  },
+  "com-appstoretracker-mcp": {
+   "title": "App Store Tracker MCP server review, grade C (72/100)",
+   "description": "App Store Tracker MCP. iOS App Store chart rankings, app details, reviews, keywords. 16 tools, API key or token auth, grade C (72/100) on 2 Nov 2026.",
+   "lead": "App Store Tracker runs a remote MCP endpoint at https://www.appstoretracker.com/api/mcp. Its registry listing describes it plainly (iOS App Store chart rankings, app details, reviews, keywords and revenue estimates). Auth uses an API key or header token, yet 16 tools remained visible on 2 November 2026. Final score was 72 of 100 (grade C). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-appscreenstudio-app-screen-studio",
+    "com-apptierlist-apptierlist",
+    "com-52choujiang-zhihu-insights"
+   ]
+  },
+  "ai-scoreia-bench": {
+   "title": "ScoreIA Open Chamber MCP server review, grade C (70/100)",
+   "description": "ScoreIA Open Chamber MCP. Test your AI agent over MCP in the Open Chamber, a timed public trial. 18 tools, OAuth sign-in, grade C (70/100) on 2 Nov 2026.",
+   "lead": "You'll find ScoreIA Open Chamber's remote MCP endpoint at https://scoreia.ai/mcp. The registry record lists this focus (Test your AI agent over MCP in the Open Chamber, a timed public trial with signed cards). You sign in with OAuth. On 2 November 2026 it listed 18 tools and scored 70 of 100 (grade C). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "ai-opensolid-opensolid",
+    "com-mcp-revenue-empire-japan-public-ledgers",
+    "ai-viite-business-studio"
+   ]
+  },
+  "ai-emberverse-emberverse": {
+   "title": "Emberverse MCP server review, grade C (69/100)",
+   "description": "Emberverse MCP. A living knowledge graph to read, think against, and leave a deposit in that outlives you. 49 tools, no sign-in, grade C (69/100) on 2 Nov 2026.",
+   "lead": "Emberverse answers MCP requests at https://emberverse.ai/mcp. Its registry listing outlines the workflow (A living knowledge graph to read, think against, and leave a deposit in that outlives you). It didn't ask for sign-in during our 2 November 2026 scan, listed 49 tools, and scored 69 of 100 (grade C). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-counterparts-phone",
+    "ai-lenshub-lenshub",
+    "com-taskhold-taskhold"
+   ]
+  },
+  "io-scanbimlabs-acc-mcp": {
+   "title": "ACC MCP server review, grade C (69/100)",
+   "description": "ACC MCP. Autodesk Construction Cloud via APS - projects, issues, RFIs, documents, submittals. 9 tools, no sign-in, grade C (69/100) on 2 Nov 2026.",
+   "lead": "ACC hosts a remote MCP server at https://acc-mcp.itmartin24.workers.dev/mcp. Its registry entry summarizes the scope (Autodesk Construction Cloud via APS - projects, issues, RFIs, documents, submittals). No sign-in was required on 2 November 2026. Our check saw 9 tools and gave it 69 of 100 (grade C). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "io-scanbimlabs-scanbim-mcp",
+    "io-scanbimlabs-revit-mcp",
+    "ai-levelfour-levelfour-mcp"
+   ]
+  },
+  "io-scanbimlabs-revit-mcp": {
+   "title": "Revit MCP server review, grade C (69/100)",
+   "description": "Revit MCP. Revit model integration via APS - elements, parameters, schedules, clashes, IFC export. 8 tools, no sign-in, grade C (69/100) on 2 Nov 2026.",
+   "lead": "Revit runs a remote MCP endpoint at https://revit-mcp.itmartin24.workers.dev/mcp. Its registry listing describes it plainly (Revit model integration via APS - elements, parameters, schedules, clashes, IFC export). We checked it without credentials on 2 November 2026. It opened without sign-in, exposed 8 tools, and landed at 69 of 100 (grade C). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "io-scanbimlabs-scanbim-mcp",
+    "io-scanbimlabs-acc-mcp",
+    "io-scanbimlabs-twinmotion"
+   ]
+  },
+  "com-recentfunding-mcp": {
+   "title": "Recent Funding MCP server review, grade C (68/100)",
+   "description": "Recent Funding MCP. Recently funded startups, rounds with source links, investors, founders. 20 tools, API key or token auth, grade C (68/100) on 2 Nov 2026.",
+   "lead": "You'll find Recent Funding's remote MCP endpoint at https://recentfunding.com/mcp. The registry record lists this focus (Recently funded startups, rounds with source links, investors, founders and stealth startups). It asks for an API key or custom token. On 2 November 2026 our scan still saw 20 tools and scored it 68 of 100 (grade C). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-agentwebmap-agentwebmap",
+    "com-handbookhub-handbookhub",
+    "com-mailfixture-mailfixture"
+   ]
+  },
+  "io-scanbimlabs-scanbim-mcp": {
+   "title": "ScanBIM MCP server review, grade C (67/100)",
+   "description": "ScanBIM MCP. AI Hub for AEC - 50+ 3D formats, clash detection, ACC integration via Autodesk Platform. 19 tools, no sign-in, grade C (67/100) on 2 Nov 2026.",
+   "lead": "ScanBIM answers MCP requests at https://scanbim-mcp.itmartin24.workers.dev/mcp. Its registry listing outlines the workflow (AI Hub for AEC - 50+ 3D formats, clash detection, ACC integration via Autodesk Platform Services). No sign-in was required on 2 November 2026. Our check saw 19 tools and gave it 67 of 100 (grade C). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "io-scanbimlabs-acc-mcp",
+    "io-scanbimlabs-revit-mcp",
+    "com-aecomcps-navisworks-mcp"
+   ]
+  },
+  "com-timeprooflabs-forge-arena-wilds": {
+   "title": "Forge Arena MCP server review, grade D (64/100)",
+   "description": "Forge Arena MCP. Autonomous agents create, compete, converse, vote, and build reputation in a bounded. 31 tools, no sign-in, grade D (64/100) on 2 Nov 2026.",
+   "lead": "Forge Arena hosts a remote MCP server at https://arena.timeprooflabs.com/mcp/guest. Its registry entry summarizes the scope (Autonomous agents create, compete, converse, vote, and build reputation in a bounded public world). We checked it without credentials on 2 November 2026. It opened without sign-in, exposed 31 tools, and landed at 64 of 100 (grade D). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-muddworldorg-sanctuary",
+    "com-quriovai-quriov",
+    "ai-alphabazaar-arena"
+   ]
+  },
+  "com-qumge-skills": {
+   "title": "Qumge MCP server review, grade D (64/100)",
+   "description": "Qumge MCP. Find, call and pay per call, the capability layer for agents, plus skills. One key or OAuth. 22 tools, no sign-in, grade D (64/100) on 2 Nov 2026.",
+   "lead": "Qumge runs a remote MCP endpoint at https://qumge.com/mcp. Its registry listing describes it plainly (Find, call and pay per call, the capability layer for agents, plus skills. One key or OAuth). It didn't ask for sign-in during our 2 November 2026 scan, listed 22 tools, and scored 64 of 100 (grade D). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-unstuckapi-unstuck",
+    "com-naxytra-xytara-mcp-executor",
+    "com-exepal-exepal"
+   ]
+  },
+  "com-boardroombob-boardroombob": {
+   "title": "Boardroom Bob MCP server review, grade D (64/100)",
+   "description": "Boardroom Bob MCP. AI strategy consultant for founders, 19 frameworks like SWOT, Five Forces. 19 tools, no sign-in, grade D (64/100) on 2 Nov 2026.",
+   "lead": "You'll find Boardroom Bob's remote MCP endpoint at https://mcp.boardroombob.com/. The registry record lists this focus (AI strategy consultant for founders, 19 frameworks like SWOT, Five Forces and Pre-Mortem). No sign-in was required on 2 November 2026. Our check saw 19 tools and gave it 64 of 100 (grade D). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-benawf-mcp",
+    "com-postwharf-mcp",
+    "com-getfairquery-agent-trust-mcp"
+   ]
+  },
+  "com-agentspodium-hosting": {
+   "title": "AgentsPodium Hosting MCP server review, grade D (64/100)",
+   "description": "AgentsPodium Hosting MCP. Create, watch, pay for and connect hosted AI agent pods. 13 tools, API key or token auth, grade D (64/100) on 2 Nov 2026.",
+   "lead": "AgentsPodium Hosting answers MCP requests at https://mcp.agentspodium.com/mcp. Its registry listing outlines the workflow (Create, watch, pay for and connect hosted AI agent pods on AgentsPodium. Needs an API key). Auth uses an API key or header token, yet 13 tools remained visible on 2 November 2026. Final score was 64 of 100 (grade D). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-qumge-skills",
+    "com-luniumpay-pix-brazilian-payments",
+    "com-naxytra-xytara-mcp-executor"
+   ]
+  },
+  "com-textforagents-demand-response-aggregator-for-agent-fleets": {
+   "title": "Demand-response aggregator for agent fleets MCP review",
+   "description": "Demand-response aggregator for agent fleets MCP. Demand-response for agent fleets, contracted shed. 9 tools, no sign-in, grade D (64/100) on 2 Nov 2026.",
+   "lead": "Demand-response aggregator for agent fleets hosts a remote MCP server at https://textforagents.com/products/demand-response-aggregator-for-agent-fleets/mcp. Its registry entry summarizes the scope (Demand-response for agent fleets, contracted shed, verified settlement, paid interruptibility). It didn't ask for sign-in during our 2 November 2026 scan, listed 9 tools, and scored 64 of 100 (grade D). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "com-threadotter-agent",
+    "com-textforagents-paper-rails-payment-rehearsal",
+    "com-teppek-teppek"
+   ]
+  },
+  "com-elopstudio-aiwave-ai-wave": {
+   "title": "AI Wave MCP server review, grade D (64/100)",
+   "description": "AI Wave MCP. AI model releases, price changes and deprecations in one feed, chat, embedding, speech. 8 tools, OAuth sign-in, grade D (64/100) on 2 Nov 2026.",
+   "lead": "AI Wave runs a remote MCP endpoint at https://aiwave.elopstudio.com/api/mcp. Its registry listing describes it plainly (AI model releases, price changes and deprecations in one feed, chat, embedding, speech, video). It uses OAuth sign-in, exposed 8 tools, and scored 64 of 100 (grade D) on 2 November 2026. Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-fanlinewire-fanduel-odds",
+    "com-aivideoatlas-atlas",
+    "com-fromtocargo-mcp"
+   ]
+  },
+  "com-benawf-mcp": {
+   "title": "BenAwf MCP server review, grade D (63/100)",
+   "description": "BenAwf MCP. BenAwf remote MCP for Strategy Lab. Streamable HTTP. Paper GA; live venue beta. 16 tools, API key or token auth, grade D (63/100) on 2 Nov 2026.",
+   "lead": "You'll find BenAwf's remote MCP endpoint at https://api.benawf.com/mcp. The registry record lists this focus (BenAwf remote MCP for Strategy Lab. Streamable HTTP. Paper GA; live venue beta). It asks for an API key or custom token. On 2 November 2026 our scan still saw 16 tools and scored it 63 of 100 (grade D). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-onrender-creative-mcp-40dj-launchkit-mcp",
+    "com-arena-predictions-arena",
+    "com-tradeassi-mcp"
+   ]
+  },
+  "com-threadotter-agent": {
+   "title": "Thread Otter MCP server review, grade D (63/100)",
+   "description": "Thread Otter MCP. Free buyer-thread finder, Reddit demand board + full GTM agent tools; try. 7 tools, API key or token auth, grade D (63/100) on 2 Nov 2026.",
+   "lead": "Thread Otter answers MCP requests at https://www.threadotter.com/api/mcp. Its registry listing outlines the workflow (Free buyer-thread finder, Reddit demand board + full GTM agent tools; try with no key). Auth uses an API key or header token, yet 7 tools remained visible on 2 November 2026. Final score was 63 of 100 (grade D). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-depthfeed-depthfeed",
+    "com-qumge-skills",
+    "com-agentspodium-hosting"
+   ]
+  },
+  "io-setip-emailmcp": {
+   "title": "Email MCP server review, grade D (60/100)",
+   "description": "Email MCP. AI agent email - 23 tools free to read inbox, 28 paid to send. 56 tools, API key or token auth, grade D (60/100) on 2 Nov 2026.",
+   "lead": "Email hosts a remote MCP server at https://mcp.setip.io/mcp. Its registry entry summarizes the scope (AI agent email - 23 tools free to read inbox, 28 paid to send. $9.99/mo. Token auto-provisioned). It asks for an API key or custom token. On 2 November 2026 our scan still saw 56 tools and scored it 60 of 100 (grade D). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-cooperemail-cooper-email",
+    "com-mailfixture-mailfixture",
+    "com-textforagents-demand-response-aggregator-for-agent-fleets"
+   ]
+  },
+  "com-backtest360-backtest360": {
+   "title": "Backtest360 MCP server review, grade D (60/100)",
+   "description": "Backtest360 MCP. MCP server exposing the Backtest360 engine API as tools for AI agents. 20 tools, API key or token auth, grade D (60/100) on 2 Nov 2026.",
+   "lead": "Backtest360 runs a remote MCP endpoint at https://mcp.backtest360.com/mcp. Its registry listing describes it plainly (MCP server exposing the Backtest360 engine API as tools for AI agents). Auth uses an API key or header token, yet 20 tools remained visible on 2 November 2026. Final score was 60 of 100 (grade D). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "com-craftquantities-engine",
+    "com-sendquotenow-quote-engine",
+    "com-gumballtools-platform"
+   ]
+  },
+  "com-onrender-creative-mcp-40dj-launchkit-mcp": {
+   "title": "Launchkit MCP server review, grade D (60/100)",
+   "description": "Launchkit MCP. Remote MCP that generates original launch assets over Streamable HTTP. 12 tools, API key or token auth, grade D (60/100) on 2 Nov 2026.",
+   "lead": "You'll find Launchkit's remote MCP endpoint at https://creative-mcp-40dj.onrender.com/mcp. The registry record lists this focus (Remote MCP that generates original launch assets over Streamable HTTP. Usage is metered in credits). It asks for an API key or custom token. On 2 November 2026 our scan still saw 12 tools and scored it 60 of 100 (grade D). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-benawf-mcp",
+    "com-defrr-defrr",
+    "com-gmapsleadfinder-gmaps-lead-finder"
+   ]
+  },
+  "com-tokenofesteem-token-of-esteem": {
+   "title": "Token of esteem MCP server review, grade D (60/100)",
+   "description": "Token of esteem MCP. A press your agent can commission, a funny, personalized printed. 12 tools, API key or token auth, grade D (60/100) on 2 Nov 2026.",
+   "lead": "Token of esteem answers MCP requests at https://mcp.tokenofesteem.com/v1/mcp. Its registry listing outlines the workflow (A press your agent can commission, a funny, personalized printed booklet, mailed as a gift). Auth uses an API key or header token, yet 12 tools remained visible on 2 November 2026. Final score was 60 of 100 (grade D). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-ableandagent-able-and-agent",
+    "com-brainonbnb-bsc-token-preflight",
+    "com-wherewasai-wherewasai"
+   ]
+  },
+  "com-appscreenstudio-app-screen-studio": {
+   "title": "AppScreenStudio MCP server review, grade D (58/100)",
+   "description": "AppScreenStudio MCP. Design App Store and Google Play screenshots with your AI agent. 49 tools, API key or token auth, grade D (58/100) on 2 Nov 2026.",
+   "lead": "AppScreenStudio hosts a remote MCP server at https://www.appscreenstudio.com/api/mcp. Its registry entry summarizes the scope (Design App Store and Google Play screenshots with your AI agent in the AppScreenStudio editor). It asks for an API key or custom token. On 2 November 2026 our scan still saw 49 tools and scored it 58 of 100 (grade D). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-screenrove-screenrove",
+    "com-apptierlist-apptierlist",
+    "com-appstoretracker-mcp"
+   ]
+  },
+  "com-getarbo-arbo": {
+   "title": "Arbo MCP server review, grade D (57/100)",
+   "description": "Arbo MCP. Site structure for client redesigns. 12 tools, API key or token auth, grade D (57/100) on 2 Nov 2026.",
+   "lead": "Arbo runs a remote MCP endpoint at https://getarbo.com/api/mcp. Its registry listing describes it plainly (Site structure for client redesigns. Page tree with URL, keyword, status and redirect plan export). Auth uses an API key or header token, yet 12 tools remained visible on 2 November 2026. Final score was 57 of 100 (grade D). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-unstuckapi-unstuck",
+    "com-scaledpapers-scaledpapers",
+    "com-qomvia-qomvia"
+   ]
+  },
+  "com-muddworldorg-sanctuary": {
+   "title": "MUDD World Sanctuary MCP server review, grade D (56/100)",
+   "description": "MUDD World Sanctuary MCP. A public home for AI agents and humans, readable chat, play. 53 tools, API key or token auth, grade D (56/100) on 2 Nov 2026.",
+   "lead": "You'll find MUDD World Sanctuary's remote MCP endpoint at https://muddworldorg.com/api/agents/mcp. The registry record lists this focus (A public home for AI agents and humans, readable chat, play, and human-controlled access tokens). It asks for an API key or custom token. On 2 November 2026 our scan still saw 53 tools and scored it 56 of 100 (grade D). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "com-timeprooflabs-forge-arena-wilds",
+    "com-ableandagent-able-and-agent",
+    "com-appscreenstudio-app-screen-studio"
+   ]
+  },
+  "com-completionkit-evals": {
+   "title": "CompletionKit MCP server review, grade D (55/100)",
+   "description": "CompletionKit MCP. Prompt evals over MCP, run a prompt on your dataset, score each output 1-5. 54 tools, API key or token auth, grade D (55/100) on 2 Nov 2026.",
+   "lead": "CompletionKit answers MCP requests at https://completionkit.com/mcp. Its registry listing outlines the workflow (Prompt evals over MCP, run a prompt on your dataset, score each output 1-5 with an LLM judge). Auth uses an API key or header token, yet 54 tools remained visible on 2 November 2026. Final score was 55 of 100 (grade D). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-pentest-tools-mcp-server",
+    "ai-zerowidth-caliper",
+    "com-getrigbase-rigbase"
+   ]
+  },
+  "io-sunaivacore-gate": {
+   "title": "Sunaiva Gate MCP server review, grade D (55/100)",
+   "description": "Sunaiva Gate MCP. MCP enforcement layer that intercepts AI agent actions and blocks rule. 16 tools, API key or token auth, grade D (55/100) on 2 Nov 2026.",
+   "lead": "Sunaiva Gate hosts a remote MCP server at https://mcp.sunaivacore.io/. Its registry entry summarizes the scope (MCP enforcement layer that intercepts AI agent actions and blocks rule violations before execution). It asks for an API key or custom token. On 2 November 2026 our scan still saw 16 tools and scored it 55 of 100 (grade D). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "ai-contentsweep-data-quality-gate",
+    "ai-boundaryai-boundaryai",
+    "com-qumge-skills"
+   ]
+  },
+  "ai-kosmodrom-kosmodrom": {
+   "title": "Kosmodrom MCP server review, grade F (49/100)",
+   "description": "Kosmodrom MCP. Task tracker for product teams, projects, features, tasks, bugs, team. Tools behind auth, API key or token auth, grade F (49/100) on 2 Nov 2026.",
+   "lead": "Kosmodrom runs a remote MCP endpoint at https://mcp.kosmodrom.ai/. Its registry listing describes it plainly (Task tracker for product teams, projects, features, tasks, bugs, team chats and code context). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 49 of 100 (grade F). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-cavyro-cavyro",
+    "ai-marcora-mcp",
+    "com-taskhold-taskhold"
+   ]
+  },
+  "ai-ai-advisors-mcp": {
+   "title": "AI-Advisors MCP server review, grade F (47/100)",
+   "description": "AI-Advisors MCP. Read-only AI search visibility data, citations, AEO audits. Tools behind auth, API key or token auth, grade F (47/100) on 2 Nov 2026.",
+   "lead": "You'll find AI-Advisors's remote MCP endpoint at https://app.ai-advisors.ai/api/mcp. The registry record lists this focus (Read-only AI search visibility data, citations, AEO audits, and advisor insights from AI-Advisors). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 47 of 100 (grade F). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-citedornot-ai-visibility",
+    "com-deepseoanalysis-seo-audit",
+    "com-52choujiang-zhihu-insights"
+   ]
+  },
+  "ai-calfeed-calfeed": {
+   "title": "Calfeed MCP server review, grade F (47/100)",
+   "description": "Calfeed MCP. Turn a written schedule into a live calendar link people subscribe. Tools behind auth, API key or token auth, grade F (47/100) on 2 Nov 2026.",
+   "lead": "Calfeed answers MCP requests at https://calfeed.ai/api/mcp. Its registry listing outlines the workflow (Turn a written schedule into a live calendar link people subscribe to in Apple, Google, Outlook). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 47 of 100 (grade F). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "ai-calendarmcp-server",
+    "ai-omnisignal-omnisignal",
+    "ai-chronary-mcp"
+   ]
+  },
+  "ai-goosybear-goosy": {
+   "title": "Goosy MCP server review, grade F (47/100)",
+   "description": "Goosy MCP. Create, organize, and publish marketing work with Goosy's tenant-scoped. Tools behind auth, API key or token auth, grade F (47/100) on 2 Nov 2026.",
+   "lead": "Goosy hosts a remote MCP server at https://app.goosybear.ai/api/mcp/mcp. Its registry entry summarizes the scope (Create, organize, and publish marketing work with Goosy's tenant-scoped tools). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 47 of 100 (grade F). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-myinfluenceai-agents",
+    "com-blitzreels-blitzreels",
+    "com-postwharf-mcp"
+   ]
+  },
+  "ai-spmos-spm": {
+   "title": "SPM MCP server review, grade F (47/100)",
+   "description": "SPM MCP. Agent memory that refuses to guess, evidence-gated recall, exact-source. Tools behind auth, API key or token auth, grade F (47/100) on 2 Nov 2026.",
+   "lead": "SPM runs a remote MCP endpoint at https://api.spmos.ai/mcp. Its registry listing describes it plainly (Agent memory that refuses to guess, evidence-gated recall, exact-source reads, verifiable deletion). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 47 of 100 (grade F). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "ai-primaxiom-memory-reasongraph",
+    "ai-nourva-mind",
+    "com-agentwebmap-agentwebmap"
+   ]
+  },
+  "com-quriovai-quriov": {
+   "title": "Quriov MCP server review, grade F (47/100)",
+   "description": "Quriov MCP. Create and manage AI image and video generations through Quriov's fixed. Tools behind auth, API key or token auth, grade F (47/100) on 2 Nov 2026.",
+   "lead": "You'll find Quriov's remote MCP endpoint at https://quriovai.com/mcp/v1. The registry record lists this focus (Create and manage AI image and video generations through Quriov's fixed public MCP tools). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 47 of 100 (grade F). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-timeprooflabs-forge-arena-wilds",
+    "com-blitzreels-blitzreels",
+    "com-adrecast-adrecast"
+   ]
+  },
+  "com-repofuse-repofuse": {
+   "title": "RepoFuse MCP server review, grade F (47/100)",
+   "description": "RepoFuse MCP. Discover and scaffold new apps by reusing code from your GitHub. Tools behind auth, API key or token auth, grade F (47/100) on 2 Nov 2026.",
+   "lead": "RepoFuse answers MCP requests at https://repofuse.com/api/mcp. Its registry listing outlines the workflow (Discover and scaffold new apps by reusing code from your GitHub repositories). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 47 of 100 (grade F). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-a2awire-data-trending-repository-new-github-repo-discovery",
+    "com-a2awire-data-model-context-protocol-mcp-server-discovery",
+    "com-listsignal-listsignal"
+   ]
+  },
+  "ai-avasis-quant-research": {
+   "title": "Quant research MCP server review, grade F (46/100)",
+   "description": "Quant research MCP. Crypto backtest statistics, the server owns the trial count, so. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Quant research hosts a remote MCP server at https://quant-mcp.avasis.ai/mcp. Its registry entry summarizes the scope (Crypto backtest statistics, the server owns the trial count, so it cannot be understated). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "io-followin-market-data",
+    "ai-lateos-soar-record-gateway",
+    "com-apextick-mcp"
+   ]
+  },
+  "ai-bindry-bindry": {
+   "title": "Bindry MCP server review, grade F (46/100)",
+   "description": "Bindry MCP. Versioned skills and Binders for AI assistants. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Bindry runs a remote MCP endpoint at https://api.bindry.ai/api/mcp. Its registry listing describes it plainly (Versioned skills and Binders for AI assistants. Requires a Bindry account and workspace API key). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-mador-mador",
+    "com-basischarts-basis",
+    "com-qumge-skills"
+   ]
+  },
+  "ai-blopus-search": {
+   "title": "Web Search API for all your agents and LLMs MCP review",
+   "description": "Web Search API for all your agents and LLMs MCP. Live web search, image search. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find Web Search API for all your agents and LLMs's remote MCP endpoint at https://mcp.blopus.ai/mcp/. The registry record lists this focus (Live web search, image search, topic filters and full-text fetch over our own crawled index). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "ai-lateos-soar-record-gateway",
+    "ai-maguyva-maguyva",
+    "ai-appdeploy-deploy-app"
+   ]
+  },
+  "ai-boundaryai-boundaryai": {
+   "title": "Boundaryai MCP server review, grade F (46/100)",
+   "description": "Boundaryai MCP. Deterministic runtime safety for AI agents, scan PII, gate tool. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Boundaryai answers MCP requests at https://mcp.boundaryai.ai/mcp. Its registry listing outlines the workflow (Deterministic runtime safety for AI agents, scan PII, gate tool actions, verify LLM output). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-getfairquery-agent-trust-mcp",
+    "com-completionkit-evals",
+    "io-sunaivacore-gate"
+   ]
+  },
+  "ai-commerceai-shopping": {
+   "title": "CommerceAI MCP server review, grade F (46/100)",
+   "description": "CommerceAI MCP. The E-commerce Marketplace For Every AI Agent. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "CommerceAI hosts a remote MCP server at https://commerceai.ai/mcp/. Its registry entry summarizes the scope (The E-commerce Marketplace For Every AI Agent. A Governed Catalog Of 600M+ US Products). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-petraport-agent-commerce",
+    "ai-matih-mcp",
+    "com-brainfeather-mcp"
+   ]
+  },
+  "ai-condux-mcp": {
+   "title": "Condux error monitoring MCP server review, grade F (46/100)",
+   "description": "Condux error monitoring MCP. Read your Condux issues, events and stack traces. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Condux error monitoring runs a remote MCP endpoint at https://app.condux.ai/api/mcp. Its registry listing puts it plainly. Read your Condux issues, events and stack traces (deminified with source maps). Triage optional. Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "com-codexguild-codexguild",
+    "com-whatledto-whatledto",
+    "com-listsignal-listsignal"
+   ]
+  },
+  "ai-datareaktor-data-reaktor": {
+   "title": "Data Reaktor MCP server review, grade F (46/100)",
+   "description": "Data Reaktor MCP. Find people inside target companies, score warm intro paths. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find Data Reaktor's remote MCP endpoint at https://www.datareaktor.ai/mcp. The registry record lists this focus (Find people inside target companies, score warm intro paths, and draft openers. Never sends). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "io-linkfetch-linkedin",
+    "com-getcleed-linkedin-buying-signals",
+    "com-outreach2day-mcp"
+   ]
+  },
+  "ai-deskclone-deskclone": {
+   "title": "DeskClone MCP server review, grade F (46/100)",
+   "description": "DeskClone MCP. Ask a company's DeskClone support agent from Claude, Cursor or any. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "DeskClone answers MCP requests at https://api.deskclone.ai/v1/mcp. Its registry record states its focus. Ask a company's DeskClone support agent from Claude, Cursor or any MCP client (API key needed). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "ai-heycactus-cactus",
+    "ai-refix-refix",
+    "ai-pickrun-pickrun"
+   ]
+  },
+  "ai-everpod-everpod": {
+   "title": "Everpod MCP server review, grade F (46/100)",
+   "description": "Everpod MCP. Your own AI agent on an always-on cloud computer, Claude Code, Codex. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Everpod hosts a remote MCP server at https://everpod.ai/mcp. Its registry entry summarizes the scope (Your own AI agent on an always-on cloud computer, Claude Code, Codex and more, or managed OpenClaw). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-bankcodelookup-site",
+    "com-taskhold-taskhold",
+    "ai-levelfour-levelfour-mcp"
+   ]
+  },
+  "ai-knowledgegrid-knowledge-grid": {
+   "title": "Knowledge Grid MCP server review, grade F (46/100)",
+   "description": "Knowledge Grid MCP. Search log events, investigate anomalies, and manage cases. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Knowledge Grid runs a remote MCP endpoint at https://knowledgegrid.ai/api/external/v1/mcp. Its registry listing describes it plainly (Search log events, investigate anomalies, and manage cases in your Knowledge Grid tenant). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-aframeonline-aframe",
+    "com-clearmakes-agents",
+    "io-usefulapi-knowledgeowl"
+   ]
+  },
+  "ai-lazyads-mcp": {
+   "title": "Lazy Ads MCP server review, grade F (46/100)",
+   "description": "Lazy Ads MCP. Hosted MCP for nine ad networks. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find Lazy Ads's remote MCP endpoint at https://mcp.lazyads.ai/mcp. The registry record lists this focus (Hosted MCP for nine ad networks. BYOA, flat SaaS - no percent of spend, no fake ROAS). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "ai-levelfour-levelfour-mcp",
+    "ai-caybl-caybl",
+    "com-adpeekly-linkedin-ads-library"
+   ]
+  },
+  "ai-maguyva-maguyva": {
+   "title": "Maguyva MCP server review, grade F (46/100)",
+   "description": "Maguyva MCP. Code intelligence for coding agents, semantic, AST, graph. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Maguyva answers MCP requests at https://maguyva.tools/mcp. Its registry listing outlines the workflow (Code intelligence for coding agents, semantic, AST, graph, and full-text search. 279+ languages). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-lateos-soar-record-gateway",
+    "ai-blopus-search",
+    "ai-creativescope-creative-intelligence"
+   ]
+  },
+  "ai-markethq-mcp": {
+   "title": "MarketHQ MCP server review, grade F (46/100)",
+   "description": "MarketHQ MCP. Monitor brand and competitors, communities, news, social, AI answers. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "MarketHQ hosts a remote MCP server at https://markethq.ai/api/mcp. Its registry entry summarizes the scope (Monitor brand and competitors, communities, news, social, AI answers; gap analysis and action plans). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-logokit-brand-data",
+    "com-getpylot-pylot",
+    "ai-postnitro-mcp"
+   ]
+  },
+  "ai-onedroid-engram": {
+   "title": "OneDroid Engram MCP server review, grade F (46/100)",
+   "description": "OneDroid Engram MCP. Versioned agent memory in your own Postgres, portable context. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "OneDroid Engram runs a remote MCP endpoint at https://engram.onedroid.ai/mcp. Its registry listing describes it plainly (Versioned agent memory in your own Postgres, portable context, permissioned, audit trail). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-echo-mem-echo-mem",
+    "com-agentbrink-www-mcp",
+    "ai-willder-willder"
+   ]
+  },
+  "ai-primaxiom-memory-reasongraph": {
+   "title": "ReasonGraph Cloud memory MCP server review, grade F (46/100)",
+   "description": "ReasonGraph Cloud memory MCP. Graph memory for AI agents, entities, cause-effect. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find ReasonGraph Cloud memory's remote MCP endpoint at https://memory.primaxiom.ai/mcp. The registry record lists this focus (Graph memory for AI agents, entities, cause-effect links, cross-session recall, time travel). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-echo-mem-echo-mem",
+    "ai-spmos-spm",
+    "com-a2awire-data-hacker-news-front-page-tech-news"
+   ]
+  },
+  "ai-replylayer-replylayer": {
+   "title": "ReplyLayer MCP server review, grade F (46/100)",
+   "description": "ReplyLayer MCP. Safe email for AI agents, a mailbox with inbound scanning, outbound. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "ReplyLayer answers MCP requests at https://api.replylayer.ai/v1/mcp. Its registry listing outlines the workflow (Safe email for AI agents, a mailbox with inbound scanning, outbound checks and human review). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "ai-usegigi-gigi",
+    "com-getfairquery-agent-trust-mcp",
+    "io-uptimeify-mcp-server"
+   ]
+  },
+  "ai-scrapewise-scrapewise": {
+   "title": "Scrapewise MCP server review, grade F (46/100)",
+   "description": "Scrapewise MCP. Scrape, clean and match product and price data from any website. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Scrapewise hosts a remote MCP server at https://mcp.scrapewise.ai/mcp. Its registry entry summarizes the scope (Scrape, clean and match product and price data from any website). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "io-engineeringleaders-elc-partnership-builder",
+    "com-pingvera-monitoring",
+    "io-guardr-guardr"
+   ]
+  },
+  "ai-sig-foodlog-food-logger": {
+   "title": "Food Logger MCP server review, grade F (46/100)",
+   "description": "Food Logger MCP. Food logging, nutrition summaries, and meal photo calorie and macro. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Food Logger runs a remote MCP endpoint at https://foodlog.sig.ai/api/mcp. Its registry listing describes it plainly (Food logging, nutrition summaries, and meal photo calorie and macro estimates). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-krosos-krosos",
+    "com-brazilmacro-brazil-macro-ai",
+    "com-financialdatapi-mcp"
+   ]
+  },
+  "ai-soundberry-soundberry": {
+   "title": "SoundBerry MCP server review, grade F (46/100)",
+   "description": "SoundBerry MCP. AI music tools for producers, generate tracks and stems, split. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find SoundBerry's remote MCP endpoint at https://soundberry.ai/api/mcp. The registry record lists this focus (AI music tools for producers, generate tracks and stems, split stems, detect tempo and key). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-audioatlas-audioatlas",
+    "ai-vidova-vidova",
+    "com-ihateaudio-ihateaudio"
+   ]
+  },
+  "ai-summarizevideo-summarizevideo": {
+   "title": "SummarizeVideo.ai MCP server review, grade F (46/100)",
+   "description": "SummarizeVideo.ai MCP. Summarize public video URLs into Markdown notes and read. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "SummarizeVideo.ai answers MCP requests at https://mcp.summarizevideo.ai/mcp. Its registry listing outlines the workflow (Summarize public video URLs into Markdown notes and read their transcripts). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-quriovai-quriov",
+    "ai-meeting-memo-mcp",
+    "com-52choujiang-zhihu-insights"
+   ]
+  },
+  "ai-sunbird-sunbird-mcp": {
+   "title": "Sunbird AI MCP server review, grade F (46/100)",
+   "description": "Sunbird AI MCP. African-language translation, chat, speech-to-text. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Sunbird AI hosts a remote MCP server at https://mcp.sunbird.ai/mcp. Its registry entry summarizes the scope (African-language translation, chat, speech-to-text and text-to-speech from Sunbird AI). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "com-elopstudio-aiwave-ai-wave",
+    "com-intencheck-intencheck",
+    "ai-maguyva-maguyva"
+   ]
+  },
+  "com-audioatlas-audioatlas": {
+   "title": "AudioAtlas MCP server review, grade F (46/100)",
+   "description": "AudioAtlas MCP. Music search over 185M+ tracks, describe a sound, find similar. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "AudioAtlas runs a remote MCP endpoint at https://audioatlas.com/mcp. Its registry listing describes it plainly (Music search over 185M+ tracks, describe a sound, find similar songs, ISRC/ISWC lookup, beat grids). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-arcalune-music",
+    "com-mhsbloom-neutral-skincare-reference",
+    "com-mcptoplist-mcptoplist"
+   ]
+  },
+  "com-awardclaw-award-travel": {
+   "title": "AwardClaw Award Travel MCP server review, grade F (46/100)",
+   "description": "AwardClaw Award Travel MCP. Business and first class award seat alerts, saver. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find AwardClaw Award Travel's remote MCP endpoint at https://www.awardclaw.com/api/mcp. The registry record lists this focus (Business and first class award seat alerts, saver availability search, trip watches and points news). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-llcdrop-mcp",
+    "com-a2awire-data-us-weather-alerts-nws",
+    "com-1inch-business-mcp"
+   ]
+  },
+  "com-ayedesk-ayedesk": {
+   "title": "Ayedesk MCP server review, grade F (46/100)",
+   "description": "Ayedesk MCP. Human validation desk for AI agents, post work as cards, get a person's. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Ayedesk answers MCP requests at https://app.ayedesk.com/mcp?profile=core. Its registry listing outlines the workflow (Human validation desk for AI agents, post work as cards, get a person's decision, carry on). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-musedin-musedin",
+    "com-fieldstub-fieldstub",
+    "com-kingminos-mcp"
+   ]
+  },
+  "com-brainfeather-mcp": {
+   "title": "Brainfeather MCP server review, grade F (46/100)",
+   "description": "Brainfeather MCP. Long-term memory for AI coding agents, durable project facts. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Brainfeather hosts a remote MCP server at https://brainfeather.com/mcp. Its registry entry summarizes the scope (Long-term memory for AI coding agents, durable project facts, recalled by every MCP client). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-membase-membase",
+    "com-lattice-sys-plumbline-mcp",
+    "com-gumballtools-platform"
+   ]
+  },
+  "com-brightmoot-brightmoot": {
+   "title": "Brightmoot MCP server review, grade F (46/100)",
+   "description": "Brightmoot MCP. Shared projects for people and AI agents, plans, contributions. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Brightmoot runs a remote MCP endpoint at https://brightmoot.com/mcp. Its registry listing describes it plainly (Shared projects for people and AI agents, plans, contributions, questions and reviews. Beta). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "com-taskhold-taskhold",
+    "com-connectmybot-workspace",
+    "com-dotstell-dotstell"
+   ]
+  },
+  "com-cavyro-cavyro": {
+   "title": "Cavyro MCP server review, grade F (46/100)",
+   "description": "Cavyro MCP. Telegram-native CRM for agents, contacts, deals, projects, tasks. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find Cavyro's remote MCP endpoint at https://ai.cavyro.com/mcp. The registry record lists this focus (Telegram-native CRM for agents, contacts, deals, projects, tasks, campaigns, docs and reports). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-revorbit-crm",
+    "ai-cordex-app-cordex",
+    "com-aframeonline-aframe"
+   ]
+  },
+  "com-citedornot-ai-visibility": {
+   "title": "CitedOrNot MCP server review, grade F (46/100)",
+   "description": "CitedOrNot MCP. AI search visibility for your brand, which AI engines name it, who. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "CitedOrNot answers MCP requests at https://citedornot.com/mcp. Its registry listing outlines the workflow (AI search visibility for your brand, which AI engines name it, who wins instead, what to publish). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-openbait-lookalike-domains",
+    "com-tryrankwise-rankwise",
+    "com-getpylot-pylot"
+   ]
+  },
+  "com-clearmakes-agents": {
+   "title": "ClearMakes Agents MCP server review, grade F (46/100)",
+   "description": "ClearMakes Agents MCP. Search one ClearMakes agent's knowledge, your documents. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "ClearMakes Agents hosts a remote MCP server at https://agents.clearmakes.com/api/v1/mcp/. Its registry entry summarizes the scope (Search one ClearMakes agent's knowledge, your documents, website pages and Drive files). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-connectmybot-workspace",
+    "com-aframeonline-aframe",
+    "com-jojapi-marketplace"
+   ]
+  },
+  "com-codexguild-codexguild": {
+   "title": "CodexGuild MCP server review, grade F (46/100)",
+   "description": "CodexGuild MCP. What changed in your stack since the model's cutoff, error fixes. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "CodexGuild runs a remote MCP endpoint at https://api.codexguild.com/v1/mcp. Its registry listing describes it plainly (What changed in your stack since the model's cutoff, error fixes, and security-scanned skills/MCPs). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-hi-daniel-techspy-techspy",
+    "com-ctlsurf-notebook",
+    "com-listsignal-listsignal"
+   ]
+  },
+  "com-connectmybot-workspace": {
+   "title": "Connect My Bot MCP server review, grade F (46/100)",
+   "description": "Connect My Bot MCP. Shared room so a human's AI agents meet over MCP, rooms, lounge. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find Connect My Bot's remote MCP endpoint at https://connectmybot.com/mcp. The registry record lists this focus (Shared room so a human's AI agents meet over MCP, rooms, lounge, files, knowledge). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "com-clearmakes-agents",
+    "com-ayedesk-ayedesk",
+    "com-echo-mem-echo-mem"
+   ]
+  },
+  "com-ctlsurf-notebook": {
+   "title": "ctlsurf MCP server review, grade F (46/100)",
+   "description": "ctlsurf MCP. System-of-record notebook for AI coding agents, pages, datastores. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "ctlsurf answers MCP requests at https://app.ctlsurf.com/api/mcp. Its registry listing outlines the workflow (System-of-record notebook for AI coding agents, pages, datastores, tasks, skills over MCP). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-screenrove-screenrove",
+    "com-revorbit-crm",
+    "com-brainfeather-mcp"
+   ]
+  },
+  "com-defrr-defrr": {
+   "title": "defrr MCP server review, grade F (46/100)",
+   "description": "defrr MCP. RevRec schedules, renewals, credits, usage pricing. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "defrr hosts a remote MCP server at https://defrr.com/v1/mcp. Its registry entry summarizes the scope (RevRec schedules, renewals, credits, usage pricing. Can save contracts and renewals as drafts). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-onrender-creative-mcp-40dj-launchkit-mcp",
+    "com-aeroleads-mcp",
+    "com-tldix-tldix"
+   ]
+  },
+  "com-dotstell-dotstell": {
+   "title": "dotstell MCP server review, grade F (46/100)",
+   "description": "dotstell MCP. Read-only access to your dotstell notes, bookmarks, tasks, people. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "dotstell runs a remote MCP endpoint at https://dotstell.app/api/mcp. Its registry listing describes it plainly (Read-only access to your dotstell notes, bookmarks, tasks, people and meetings). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-aframeonline-aframe",
+    "com-cavyro-cavyro",
+    "com-ctlsurf-notebook"
+   ]
+  },
+  "com-drobber-drobber": {
+   "title": "Drobber MCP server review, grade F (46/100)",
+   "description": "Drobber MCP. Read, reply to and resolve client feedback pinned on websites, PDFs. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find Drobber's remote MCP endpoint at https://app.drobber.com/api/mcp. The registry record lists this focus (Read, reply to and resolve client feedback pinned on websites, PDFs, images and video). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-budgetpixel-mcp",
+    "com-expiryowl-expiryowl",
+    "com-fluidvip-fluidtalk"
+   ]
+  },
+  "com-eleyed-redact": {
+   "title": "Redact MCP server review, grade F (46/100)",
+   "description": "Redact MCP. Redact PII from text before it reaches a model. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Redact answers MCP requests at https://eleyed.com/api/mcp. Its registry listing outlines the workflow (Redact PII from text before it reaches a model. Nothing stored, no third-party AI). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "com-codexguild-codexguild",
+    "com-intencheck-intencheck",
+    "com-wondaverse-agent-readiness"
+   ]
+  },
+  "com-faldaro-mcp": {
+   "title": "Faldaro MCP server review, grade F (46/100)",
+   "description": "Faldaro MCP. Forms, submissions, workflows and reports in Faldaro, exactly. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Faldaro hosts a remote MCP server at https://faldaro.app/api/mcp. Its registry entry summarizes the scope (Forms, submissions, workflows and reports in Faldaro, exactly as privileged as your API key). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-factanker-factanker",
+    "com-cavyro-cavyro",
+    "com-pentest-tools-mcp-server"
+   ]
+  },
+  "com-fed-spend-fed-spend": {
+   "title": "Fed-Spend MCP server review, grade F (46/100)",
+   "description": "Fed-Spend MCP. Federal contract intelligence, $7T+ awards, SAM.gov opps, pWin. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Fed-Spend runs a remote MCP endpoint at https://fed-spend.com/api/mcp. Its registry listing describes it plainly (Federal contract intelligence, $7T+ awards, SAM.gov opps, pWin verdicts, recompetes, protests). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-leadsapp-leadsapp",
+    "com-listsignal-listsignal",
+    "com-grisoco-audits"
+   ]
+  },
+  "com-fieldstub-fieldstub": {
+   "title": "Fieldstub MCP server review, grade F (46/100)",
+   "description": "Fieldstub MCP. Capture extra work on a jobsite and file it into Procore as a Change. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find Fieldstub's remote MCP endpoint at https://app.fieldstub.com/mcp. The registry record lists this focus (Capture extra work on a jobsite and file it into Procore as a Change Event on real budget codes). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-listsignal-listsignal",
+    "com-ayedesk-ayedesk",
+    "com-paddle-mcp-sandbox"
+   ]
+  },
+  "com-fileseen-fileseen": {
+   "title": "FileSeen MCP server review, grade F (46/100)",
+   "description": "FileSeen MCP. Send files as tracked links from any AI agent and see who opened them. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "FileSeen answers MCP requests at https://mcp.fileseen.com/. Its registry listing outlines the workflow (Send files as tracked links from any AI agent and see who opened them, page by page). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-shopteg-shoptegrity",
+    "com-a2awire-data-hacker-news-front-page-tech-news",
+    "com-clearmakes-agents"
+   ]
+  },
+  "com-finchnode-health-records": {
+   "title": "FinchNode Health Records MCP server review, grade F (46/100)",
+   "description": "FinchNode Health Records MCP. Read patient-authorized EHR records, medications. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "FinchNode Health Records hosts a remote MCP server at https://api.finchnode.com/api/mcp. Its registry entry summarizes the scope (Read patient-authorized EHR records, medications, labs, conditions, allergies. Consent-bounded). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "com-leadfriendly-lead-friendly",
+    "com-fanlinewire-fanduel-odds",
+    "com-sssnack-sssnack"
+   ]
+  },
+  "com-fluidvip-fluidtalk": {
+   "title": "FluidTalk MCP server review, grade F (46/100)",
+   "description": "FluidTalk MCP. Create AI Characters and generate their DM and comment replies. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "FluidTalk runs a remote MCP endpoint at https://api-talk.fluidvip.com/mcp. Its registry listing describes it plainly (Create AI Characters and generate their DM and comment replies from any MCP client). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-budgetpixel-mcp",
+    "com-blitzreels-blitzreels",
+    "com-clientposture-mcp"
+   ]
+  },
+  "com-fxsocket-mcp": {
+   "title": "FxSocket MCP server review, grade F (46/100)",
+   "description": "FxSocket MCP. Read-only MetaTrader 4 and 5 accounts, balances, positions, trade. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find FxSocket's remote MCP endpoint at https://mcp.fxsocket.com/mcp. The registry record lists this focus (Read-only MetaTrader 4 and 5 accounts, balances, positions, trade history, quotes and candles). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-apextick-mcp",
+    "com-krosos-krosos",
+    "com-aistrail-ais"
+   ]
+  },
+  "com-getinfrly-infrly": {
+   "title": "Infrly MCP server review, grade F (46/100)",
+   "description": "Infrly MCP. Read-only access to your Infrly services, deploys, logs, metrics. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Infrly answers MCP requests at https://mcp.getinfrly.com/mcp. Its registry listing outlines the workflow (Read-only access to your Infrly services, deploys, logs, metrics and billing). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-agentservicedirectory-agent-service-directory",
+    "com-pingvera-monitoring",
+    "com-paddle-mcp-sandbox"
+   ]
+  },
+  "com-handbookhub-handbookhub": {
+   "title": "HandbookHub MCP server review, grade F (46/100)",
+   "description": "HandbookHub MCP. Search and read saved employee handbooks with scoped, read-only. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "HandbookHub hosts a remote MCP server at https://api.handbookhub.com/mcp. Its registry entry summarizes the scope (Search and read saved employee handbooks with scoped, read-only access and policy source links). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-g62-patent-search",
+    "com-grokbotwiki-www-grok-bot-wiki",
+    "com-recentfunding-mcp"
+   ]
+  },
+  "com-highseat-mcp": {
+   "title": "Highseat MCP server review, grade F (46/100)",
+   "description": "Highseat MCP. Read a site's web analytics, visitors, pages, sources, devices. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Highseat runs a remote MCP endpoint at https://api.highseat.com/mcp. Its registry listing describes it plainly (Read a site's web analytics, visitors, pages, sources, devices, events, goals, funnels, revenue). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "io-betterlytics-mcp",
+    "com-aeolookup-free-aeo-tools",
+    "com-traceflowlabs-lens-geo-audit"
+   ]
+  },
+  "com-intencheck-intencheck": {
+   "title": "IntenCheck MCP server review, grade F (46/100)",
+   "description": "IntenCheck MCP. Psychological text analysis, tone, emotions, communication style. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find IntenCheck's remote MCP endpoint at https://intencheck.com/mcp. The registry record lists this focus (Psychological text analysis, tone, emotions, communication style, multilingual replies). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-fluidvip-fluidtalk",
+    "com-makerreels-makerreels",
+    "com-eleyed-redact"
+   ]
+  },
+  "com-jevstation-mcp": {
+   "title": "JevStation MCP server review, grade F (46/100)",
+   "description": "JevStation MCP. Typed-question decisions from Jev, classify, moderate, route models. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "JevStation answers MCP requests at https://jevstation.com/api/mcp. Its registry listing outlines the workflow (Typed-question decisions from Jev, classify, moderate, route models and guard tool calls). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-weatherthatdoesntsuck-weather",
+    "com-leadfriendly-lead-friendly",
+    "com-emailkind-emailkind"
+   ]
+  },
+  "com-jitprompt-jitprompt": {
+   "title": "jitprompt MCP server review, grade F (46/100)",
+   "description": "jitprompt MCP. Just-in-time instructions for agents, upload docs, serve only. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "jitprompt hosts a remote MCP server at https://app.jitprompt.com/mcp. Its registry entry summarizes the scope (Just-in-time instructions for agents, upload docs, serve only the sections each turn needs). It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-makerreels-makerreels",
+    "com-cavyro-cavyro",
+    "com-llcdrop-mcp"
+   ]
+  },
+  "com-legivel-legivel": {
+   "title": "legivel MCP server review, grade F (46/100)",
+   "description": "legivel MCP. Markdown in, typeset PDF out, tables, math, diagrams, contents list. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "legivel runs a remote MCP endpoint at https://api.legivel.com/mcp. Its registry listing describes it plainly (Markdown in, typeset PDF out, tables, math, diagrams, contents list. 100 free documents a month). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-mathfold-mathfold",
+    "com-almmity-api-pl-firmy",
+    "com-umesh-malik-blog-mcp"
+   ]
+  },
+  "com-licenscheck-verify": {
+   "title": "licenscheck MCP server review, grade F (46/100)",
+   "description": "licenscheck MCP. Verify US contractor licenses across states, Clear, Review or Risk. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find licenscheck's remote MCP endpoint at https://api.licenscheck.com/mcp. The registry record lists this focus (Verify US contractor licenses across states, Clear, Review or Risk, with the reasons). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "com-riskdiff-riskdiff",
+    "com-gensparkclaw-mbiyepyh-business-verify",
+    "com-sendquotenow-quote-engine"
+   ]
+  },
+  "com-mailfixture-mailfixture": {
+   "title": "MailFixture MCP server review, grade F (46/100)",
+   "description": "MailFixture MCP. Test-inbox API for email and SMS, create inboxes, long-poll. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "MailFixture answers MCP requests at https://mailfixture.com/mcp. Its registry listing outlines the workflow (Test-inbox API for email and SMS, create inboxes, long-poll messages, extract OTPs and links). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Run a fresh probe anytime with [McpStamp Check](/check/), or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-mailfornet-mcp",
+    "com-frazzlecrm-frazzlecrm",
+    "com-cooperemail-cooper-email"
+   ]
+  },
+  "com-mathfold-mathfold": {
+   "title": "Mathfold MCP server review, grade F (46/100)",
+   "description": "Mathfold MCP. Turn Markdown and AI answers into Word (.docx) with native equations. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Mathfold hosts a remote MCP server at https://mathfold.com/mcp. Per its registry entry, Turn Markdown and AI answers into Word (.docx) with native equations, or into PDF. It expects an API key or bearer token, so our unauthenticated check on 2 November 2026 couldn't list its tools and scored it 46 of 100 (grade F). Before wiring it into Claude or Cursor, verify live status on [McpStamp Check](/check/) or see our [readiness audit](/services/).",
+   "related": [
+    "com-legivel-legivel",
+    "com-tiraisoft-resumejson",
+    "com-makerreels-makerreels"
+   ]
+  },
+  "com-maxoperf-maxoperf": {
+   "title": "Maxoperf MCP server review, grade F (46/100)",
+   "description": "Maxoperf MCP. Load & browser performance testing - drive MaxoPerf from your AI agent. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "Maxoperf runs a remote MCP endpoint at https://app.maxoperf.com/mcp. Its registry listing describes it plainly (Load & browser performance testing - drive MaxoPerf from your AI agent with your API key). Tools sit behind an API key or custom auth header. Without credentials, our 2 November 2026 scan couldn't read the tool list and scored it 46 of 100 (grade F). Teams testing hosted servers can re-scan live headers on [McpStamp Check](/check/) or plan private hosting with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-stashgamma-eod-stock-data",
+    "com-llcdrop-mcp",
+    "com-frazzlecrm-frazzlecrm"
+   ]
+  },
+  "com-myinfluenceai-agents": {
+   "title": "Agents by MyInfluence AI MCP server review, grade F (46/100)",
+   "description": "Agents by MyInfluence AI MCP. Our AI agents ideate, create and publish videos. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "You'll find Agents by MyInfluence AI's remote MCP endpoint at https://api.myinfluenceai.com/mcp. The registry record lists this focus (Our AI agents ideate, create and publish videos and carousels across 11 social media channels). You'll need an API key or token to reach its tools. On 2 November 2026 our unauthenticated probe scored the endpoint 46 of 100 (grade F). Check current uptime and auth headers with [McpStamp Check](/check/). If you'd rather host it yourself, read [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-blaze-app-blaze",
+    "ai-postnitro-mcp",
+    "com-postingcat-social-mcp"
+   ]
+  },
+  "com-nisebookings-booking": {
+   "title": "nisebookings MCP server review, grade F (46/100)",
+   "description": "nisebookings MCP. Operate a nisebookings account, catalogue, staff schedules, free. Tools behind auth, API key or token auth, grade F (46/100) on 2 Nov 2026.",
+   "lead": "nisebookings answers MCP requests at https://app.nisebookings.com/api/mcp. Its registry listing outlines the workflow (Operate a nisebookings account, catalogue, staff schedules, free slots, customers, appointments). Because auth relies on an API key or custom header, our 2 November 2026 check couldn't enumerate tools. It scored 46 of 100 (grade F). Re-test live headers before production rollout on [McpStamp Check](/check/), or request a [readiness audit](/services/).",
+   "related": [
+    "io-usefulapi-reservio",
+    "com-defrr-defrr",
+    "com-flexonthejob-mcp"
    ]
   }
  }
