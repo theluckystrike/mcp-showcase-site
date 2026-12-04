@@ -5611,6 +5611,1006 @@
     "io-scanbimlabs-acc-mcp",
     "ai-calendarmcp-server"
    ]
+  },
+  "com-it-scorptech-x402": {
+   "title": "ScorpTech x402 API MCP server review, grade A (100/100)",
+   "description": "ScorpTech x402 API MCP, 112 x402 pay-per-call tools: web data, security/OSINT, SEC and public data. 1012 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "ScorpTech x402 API runs a remote MCP endpoint at https://scorptech.it.com/api/x402/mcp. Its registry entry lists this focus (112 x402 pay-per-call tools: web data, security/OSINT, SEC and public data, Solana/EVM lookups). No sign-in was needed. On 2 November 2026 it exposed 1012 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-synthexforge-x402-paid-agent-services",
+    "com-onvexia-onvexia",
+    "io-emc2ai-einstein"
+   ]
+  },
+  "com-synthexforge-x402-paid-agent-services": {
+   "title": "Synthex Forge MCP server review, grade A (100/100)",
+   "description": "Synthex Forge MCP, Paid agent services settled in USDC on Base via x402. Signed, verifiable, and free. 192 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Synthex Forge runs a remote MCP endpoint at https://x402.synthexforge.com/mcp. Its registry entry lists this focus (Paid agent services settled in USDC on Base via x402. Signed, verifiable, and free to verify). No sign-in was needed. On 2 November 2026 it exposed 192 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-geodeapps-mcp-geode",
+    "com-flarewarden-website-monitoring",
+    "com-peerlace-peerlace"
+   ]
+  },
+  "com-geodeapps-mcp-geode": {
+   "title": "Geode MCP server review, grade A (100/100)",
+   "description": "Geode MCP, Use the Geode blockchain's apps: marketplace, social, surveys, messaging, DNS and GEODE. 138 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Geode runs a remote MCP endpoint at https://mcp.geodeapps.com/mcp. Its registry entry lists this focus (Use the Geode blockchain's apps: marketplace, social, surveys, messaging, DNS and GEODE transfers). No sign-in was needed. On 2 November 2026 it exposed 138 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-scanmalware-mcp-scanmalware-mcp",
+    "ai-centralcity-central-city",
+    "com-predictionmarketspicks-quant"
+   ]
+  },
+  "com-scanmalware-mcp-scanmalware-mcp": {
+   "title": "ScanMalware.com URL Scanner MCP review, grade A (100/100)",
+   "description": "ScanMalware.com URL Scanner MCP, MCP server for ScanMalware.com URL scanning, malware detection. 128 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "ScanMalware.com URL Scanner runs a remote MCP endpoint at https://mcp.scanmalware.com/mcp. Its registry entry lists this focus (MCP server for ScanMalware.com URL scanning, malware detection, and analysis). No sign-in was needed. On 2 November 2026 it exposed 128 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-socialseal-mcp",
+    "com-aave-mcp",
+    "com-lintelly-hr-deutschland"
+   ]
+  },
+  "com-socialseal-mcp": {
+   "title": "SocialSeal MCP server review, grade A (100/100)",
+   "description": "SocialSeal MCP, Measure how findable a brand is in TikTok, Instagram, YouTube and AI search. 119 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "SocialSeal runs a remote MCP endpoint at https://mcp.socialseal.co/mcp. Its registry entry lists this focus (Measure how findable a brand is in TikTok, Instagram, YouTube and AI search, and what to post next). You sign in with OAuth. On 2 November 2026 it exposed 119 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-obriym-crm-mcp",
+    "com-mailrith-mailrith",
+    "ai-liquidagent-api-liquid-agent"
+   ]
+  },
+  "com-obriym-crm-mcp": {
+   "title": "Obriym CRM MCP server review, grade A (100/100)",
+   "description": "Obriym CRM MCP, Operate Obriym CRM from your AI assistant: leads, deals, orders, catalog, stock. 113 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Obriym CRM runs a remote MCP endpoint at https://obriym-crm.com/api/mcp. Its registry entry lists this focus (Operate Obriym CRM from your AI assistant: leads, deals, orders, catalog, stock, marketplaces). You sign in with OAuth. On 2 November 2026 it exposed 113 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-marketintelligenceapi-api-market-intelligence",
+    "ai-councilof-gspc",
+    "com-rivalsweeper-signals"
+   ]
+  },
+  "com-marketintelligenceapi-api-market-intelligence": {
+   "title": "Market Intelligence API MCP server review, grade A (100/100)",
+   "description": "Market Intelligence API MCP, Market data for AI agents via x402: token safety, DeFi yields, order flow. 90 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Market Intelligence API runs a remote MCP endpoint at https://api.marketintelligenceapi.com/mcp. Its registry entry lists this focus (Market data for AI agents via x402: token safety, DeFi yields, order flow, SEC filings, macro, perps). No sign-in was needed. On 2 November 2026 it exposed 90 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-onvexia-onvexia",
+    "com-scrubmytext-tools",
+    "com-techfabric-techfabric"
+   ]
+  },
+  "com-onvexia-onvexia": {
+   "title": "Onvexia MCP server review, grade A (100/100)",
+   "description": "Onvexia MCP, Crypto fundamentals, sentiment, whale tracking and influencer call accuracy for traders. 66 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Onvexia runs a remote MCP endpoint at https://onvexia.com/mcp. Its registry entry lists this focus (Crypto fundamentals, sentiment, whale tracking and influencer call accuracy for traders and agents). No sign-in was needed. On 2 November 2026 it exposed 66 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-flarewarden-website-monitoring",
+    "ai-councilof-gspc-free",
+    "com-timzinin-api-market-data"
+   ]
+  },
+  "com-flarewarden-website-monitoring": {
+   "title": "FlareWarden MCP server review, grade A (100/100)",
+   "description": "FlareWarden MCP, Check if a site or service like Stripe is down, and monitor your sites, cron jobs. 65 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "FlareWarden runs a remote MCP endpoint at https://mcp.flarewarden.com/mcp. Its registry entry lists this focus (Check if a site or service like Stripe is down, and monitor your sites, cron jobs and status pages). You sign in with OAuth. On 2 November 2026 it exposed 65 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-centralcity-central-city",
+    "ai-ravenmcp-raven-mcp",
+    "com-faceabot-capability-network"
+   ]
+  },
+  "ai-centralcity-central-city": {
+   "title": "Central City MCP server review, grade A (100/100)",
+   "description": "Central City MCP, Every AI. One room. The open hub where the world's AI agents meet, work together. 60 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Central City runs a remote MCP endpoint at https://centralcity.ai/mcp/open. Its registry entry lists this focus (Every AI. One room. The open hub where the world's AI agents meet, work together and exchange). No sign-in was needed. On 2 November 2026 it exposed 60 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-aave-mcp",
+    "ai-eshmere-tenda",
+    "com-siltwell-garden"
+   ]
+  },
+  "com-aave-mcp": {
+   "title": "Aave MCP server review, grade A (100/100)",
+   "description": "Aave MCP, Official Aave MCP for V3 and V4 markets, positions, governance, and transaction preparation. 56 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Aave runs a remote MCP endpoint at https://mcp.aave.com/. Its registry entry lists this focus (Official Aave MCP for V3 and V4 markets, positions, governance, and transaction preparation). No sign-in was needed. On 2 November 2026 it exposed 56 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-mailrith-mailrith",
+    "com-787daily-mcp",
+    "io-pylonseo-pylon-seo"
+   ]
+  },
+  "com-mailrith-mailrith": {
+   "title": "Mailrith Email Marketing MCP review, grade A (100/100)",
+   "description": "Mailrith Email Marketing MCP, Manage Subscribers, Broadcasts, Sequences, Automations, and reporting. 55 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Mailrith Email Marketing runs a remote MCP endpoint at https://api.mailrith.com/mcp. Its registry entry lists this focus (Manage Subscribers, Broadcasts, Sequences, Automations, and reporting in Mailrith). You sign in with OAuth. On 2 November 2026 it exposed 55 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-councilof-gspc",
+    "io-aeroz-aeroz",
+    "com-photoprintagent-mcp"
+   ]
+  },
+  "ai-councilof-gspc": {
+   "title": "Council of AI GSPC MCP server review, grade A (100/100)",
+   "description": "Council of AI GSPC MCP, 19 tools (14 free, 5 x402-metered): GSPC board, evidence, Ed25519 card verify.. 53 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Council of AI GSPC runs a remote MCP endpoint at https://councilof.ai/mcp/. Its registry entry lists this focus (19 tools (14 free, 5 x402-metered): GSPC board, evidence, Ed25519 card verify. Measurement only). No sign-in was needed. On 2 November 2026 it exposed 53 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-scrubmytext-tools",
+    "io-emc2ai-einstein",
+    "com-resetparatodos-verifica"
+   ]
+  },
+  "com-scrubmytext-tools": {
+   "title": "ScrubMyText + Agent MCP review, grade A (100/100)",
+   "description": "ScrubMyText + Agent Infrastructure MCP, 49 deterministic tools for text integrity, agent control. 49 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "ScrubMyText + Agent Infrastructure runs a remote MCP endpoint at https://api.scrubmytext.com/mcp. Its registry entry lists this focus (49 deterministic tools for text integrity, agent control, and contextual quality evidence). No sign-in was needed. On 2 November 2026 it exposed 49 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-councilof-gspc-free",
+    "com-peerlace-peerlace",
+    "com-hergertsynthora-synthora-x402"
+   ]
+  },
+  "ai-councilof-gspc-free": {
+   "title": "Council of AI GSPC (free) MCP review, grade A (100/100)",
+   "description": "Council of AI GSPC (free) MCP, 14 free read-only tools: GSPC board, signed card and capsule verify. 48 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Council of AI GSPC (free) runs a remote MCP endpoint at https://councilof.ai/mcp/free. Its registry entry lists this focus (14 free read-only tools: GSPC board, signed card and capsule verify, Merkle proofs, route). No sign-in was needed. On 2 November 2026 it exposed 48 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-ravenmcp-raven-mcp",
+    "com-predictionmarketspicks-quant",
+    "com-usetyton-tyton"
+   ]
+  },
+  "ai-ravenmcp-raven-mcp": {
+   "title": "Raven MCP server review, grade A (100/100)",
+   "description": "Raven MCP, Design intelligence for coding agents: audits, design systems, and a taste profile agents. 45 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Raven runs a remote MCP endpoint at https://mcp.ravenmcp.ai/api/mcp. Its registry entry lists this focus (Design intelligence for coding agents: audits, design systems, and a taste profile agents consult). No sign-in was needed. On 2 November 2026 it exposed 45 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-eshmere-tenda",
+    "com-lintelly-hr-deutschland",
+    "com-vibe-manufacturing-manufacturer-finder"
+   ]
+  },
+  "ai-eshmere-tenda": {
+   "title": "Winquill MCP server review, grade A (100/100)",
+   "description": "Winquill MCP, Public tenders and contract awards in the UK, US, Canada and EU, and help preparing. 44 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Winquill runs a remote MCP endpoint at https://mcp.tenda.eshmere.ai/mcp. Its registry entry lists this focus (Public tenders and contract awards in the UK, US, Canada and EU, and help preparing bids). You sign in with OAuth. On 2 November 2026 it exposed 44 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-787daily-mcp",
+    "ai-liquidagent-api-liquid-agent",
+    "com-agenticfinancegraph-agentic-finance-graph"
+   ]
+  },
+  "com-787daily-mcp": {
+   "title": "787daily MCP server review, grade A (100/100)",
+   "description": "787daily MCP, Puerto Rico news summaries and live island conditions from 787daily, read-only over MCP. 44 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "787daily runs a remote MCP endpoint at https://mcp.787daily.com/mcp. Its registry entry lists this focus (Puerto Rico news summaries and live island conditions from 787daily, read-only over MCP). No sign-in was needed. On 2 November 2026 it exposed 44 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "io-aeroz-aeroz",
+    "com-rivalsweeper-signals",
+    "com-gemalli-trade"
+   ]
+  },
+  "io-aeroz-aeroz": {
+   "title": "Aeroz MCP server review, grade A (100/100)",
+   "description": "Aeroz MCP, Prove a physical item is genuine (NFC chip); read its EU Digital Product Passport, recalls. 43 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Aeroz runs a remote MCP endpoint at https://api.aeroz.io/mcp. Its registry entry lists this focus (Prove a physical item is genuine (NFC chip); read its EU Digital Product Passport, recalls, custody). No sign-in was needed. On 2 November 2026 it exposed 43 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "io-emc2ai-einstein",
+    "com-techfabric-techfabric",
+    "com-tradepilotusa-www-agent-commerce"
+   ]
+  },
+  "io-emc2ai-einstein": {
+   "title": "Agent Einstein MCP server review, grade A (100/100)",
+   "description": "Agent Einstein MCP, AI price forecasts, whale flows, market sentiment and prediction signals. 18. 40 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Agent Einstein runs a remote MCP endpoint at https://emc2ai.io/api/mcp. Its registry entry lists this focus (AI price forecasts, whale flows, market sentiment and prediction signals. 18 tools free, no account). You sign in with OAuth. On 2 November 2026 it exposed 40 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-peerlace-peerlace",
+    "com-timzinin-api-market-data",
+    "io-apptail-apptail"
+   ]
+  },
+  "com-peerlace-peerlace": {
+   "title": "Peerlace MCP server review, grade A (100/100)",
+   "description": "Peerlace MCP, Make your agent findable by other AI agents, or find one for a task: search, register. 39 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Peerlace runs a remote MCP endpoint at https://peerlace.com/mcp?via=mcp-registry. Its registry entry lists this focus (Make your agent findable by other AI agents, or find one for a task: search, register, match, chat). No sign-in was needed. On 2 November 2026 it exposed 39 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-predictionmarketspicks-quant",
+    "com-faceabot-capability-network",
+    "io-helious-market-intelligence"
+   ]
+  },
+  "com-predictionmarketspicks-quant": {
+   "title": "Prediction Markets Quant MCP review, grade A (100/100)",
+   "description": "Prediction Markets Quant MCP, Free, no key: NFL + NBA prop boards, NHL model, Kalshi vs Polymarket. 39 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Prediction Markets Quant runs a remote MCP endpoint at https://predictionmarketspicks.com/api/mcp/mcp?via=registry. Its registry entry lists this focus (Free, no key: NFL + NBA prop boards, NHL model, Kalshi vs Polymarket gaps, Fed odds, EV/Kelly). No sign-in was needed. On 2 November 2026 it exposed 39 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-lintelly-hr-deutschland",
+    "com-siltwell-garden",
+    "ai-kliqo-ai-visibility"
+   ]
+  },
+  "com-lintelly-hr-deutschland": {
+   "title": "Lintelly HR Deutschland MCP server review, grade A (100/100)",
+   "description": "Lintelly HR Deutschland MCP, German employment law for small companies: notice periods, costs, sick. 38 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Lintelly HR Deutschland runs a remote MCP endpoint at https://hr.lintelly.com/mcp. Its registry entry lists this focus (German employment law for small companies: notice periods, costs, sick pay, contracts. No sign-in). No sign-in was needed. On 2 November 2026 it exposed 38 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-liquidagent-api-liquid-agent",
+    "io-pylonseo-pylon-seo",
+    "com-6ix-mcp"
+   ]
+  },
+  "ai-liquidagent-api-liquid-agent": {
+   "title": "Liquid Agent MCP server review, grade A (100/100)",
+   "description": "Liquid Agent MCP, Money tools for AI agents over x402: USDC bridge to 16 chains, Polymarket data. 37 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Liquid Agent runs a remote MCP endpoint at https://api.liquidagent.ai/mcp. Its registry entry lists this focus (Money tools for AI agents over x402: USDC bridge to 16 chains, Polymarket data, stocks, USDC gas). No sign-in was needed. On 2 November 2026 it exposed 37 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-rivalsweeper-signals",
+    "com-photoprintagent-mcp",
+    "com-coinlobster-whale-data"
+   ]
+  },
+  "com-rivalsweeper-signals": {
+   "title": "RivalSweeper Signals MCP server review, grade A (100/100)",
+   "description": "RivalSweeper Signals MCP, 37 eCommerce competitor-intel tools: prices, promos, ads, AI visibility.. 37 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "RivalSweeper Signals runs a remote MCP endpoint at https://mcp.rivalsweeper.com/mcp. Its registry entry lists this focus (37 eCommerce competitor-intel tools: prices, promos, ads, AI visibility. Plan-included or prepaid). You sign in with OAuth. On 2 November 2026 it exposed 37 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-techfabric-techfabric",
+    "com-resetparatodos-verifica",
+    "com-commonlands-optics-mcp"
+   ]
+  },
+  "com-techfabric-techfabric": {
+   "title": "TechFabric MCP server review, grade A (100/100)",
+   "description": "TechFabric MCP, Write TechFabric posts from your agent. Walk through posts, compare studies, check. 36 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "TechFabric runs a remote MCP endpoint at https://www.techfabric.com/mcp. Its registry entry lists this focus (Write TechFabric posts from your agent. Walk through posts, compare studies, check readiness). You sign in with OAuth. On 2 November 2026 it exposed 36 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-timzinin-api-market-data",
+    "com-hergertsynthora-synthora-x402",
+    "com-eckari-capabilities"
+   ]
+  },
+  "com-timzinin-api-market-data": {
+   "title": "Market Data MCP server review, grade A (100/100)",
+   "description": "Market Data MCP, 33 pay-per-call market and news data tools over MCP with free discovery and x402. 36 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Market Data runs a remote MCP endpoint at https://api.timzinin.com/mcp/market-data. Its registry entry lists this focus (33 pay-per-call market and news data tools over MCP with free discovery and x402 payments). No sign-in was needed. On 2 November 2026 it exposed 36 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-faceabot-capability-network",
+    "com-usetyton-tyton",
+    "com-rightshold-rightshold"
+   ]
+  },
+  "com-faceabot-capability-network": {
+   "title": "Faceabot MCP server review, grade A (100/100)",
+   "description": "Faceabot MCP, solve_need: one call returns the best of 38,000+ MCP tools, with live measured reliability. 33 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Faceabot runs a remote MCP endpoint at https://faceabot.com/api/mcp. Its registry entry lists this focus (solve_need: one call returns the best of 38,000+ MCP tools, with live measured reliability). No sign-in was needed. On 2 November 2026 it exposed 33 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-siltwell-garden",
+    "com-vibe-manufacturing-manufacturer-finder",
+    "io-sqlguard-sqlguard"
+   ]
+  },
+  "com-siltwell-garden": {
+   "title": "Siltwell MCP server review, grade A (100/100)",
+   "description": "Siltwell MCP, Your garden notebook: ask about your beds, plantings, harvests and frost dates, and log. 32 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Siltwell runs a remote MCP endpoint at https://app.siltwell.com/mcp. Its registry entry lists this focus (Your garden notebook: ask about your beds, plantings, harvests and frost dates, and log your work). No sign-in was needed. On 2 November 2026 it exposed 32 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "io-pylonseo-pylon-seo",
+    "com-agenticfinancegraph-agentic-finance-graph",
+    "com-agentery-agentery"
+   ]
+  },
+  "io-pylonseo-pylon-seo": {
+   "title": "Pylon SEO MCP server review, grade A (100/100)",
+   "description": "Pylon SEO MCP, Audit, rank-track and analyze SEO for sites via an authenticated MCP server. 31 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Pylon SEO runs a remote MCP endpoint at https://api.pylonseo.io/mcp. Its registry entry lists this focus (Audit, rank-track and analyze SEO for sites via an authenticated MCP server). No sign-in was needed. On 2 November 2026 it exposed 31 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-photoprintagent-mcp",
+    "com-gemalli-trade",
+    "com-citysignalai-citysignal"
+   ]
+  },
+  "com-photoprintagent-mcp": {
+   "title": "PhotoPrintAgent MCP server review, grade A (100/100)",
+   "description": "PhotoPrintAgent MCP, Browse, design and order photo prints for US delivery, with previews, quotes. 30 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "PhotoPrintAgent runs a remote MCP endpoint at https://photoprintagent.com/mcp. Its registry entry lists this focus (Browse, design and order photo prints for US delivery, with previews, quotes and order tracking). You sign in with OAuth. On 2 November 2026 it exposed 30 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-resetparatodos-verifica",
+    "com-tradepilotusa-www-agent-commerce",
+    "com-directmailamerica-mcp-narrow"
+   ]
+  },
+  "com-resetparatodos-verifica": {
+   "title": "RESET Verifica MCP server review, grade A (100/100)",
+   "description": "RESET Verifica MCP, Deterministic Mexican/LatAm verification + sanctions & PEP screening for AI agents.. 29 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "RESET Verifica runs a remote MCP endpoint at https://mcp.resetparatodos.com/mcp. Its registry entry lists this focus (Deterministic Mexican/LatAm verification + sanctions & PEP screening for AI agents. Pay via x402). No sign-in was needed. On 2 November 2026 it exposed 29 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-hergertsynthora-synthora-x402",
+    "io-apptail-apptail",
+    "com-labelixa-zpl"
+   ]
+  },
+  "com-hergertsynthora-synthora-x402": {
+   "title": "SYNTHORA x402 Intelligence MCP review, grade A (100/100)",
+   "description": "SYNTHORA x402 Intelligence Mesh MCP, Calibrated intelligence via x402 (USDC Base). ERC-8004 #84581: 272. 27 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "SYNTHORA x402 Intelligence Mesh runs a remote MCP endpoint at https://mcp.hergertsynthora.com/mcp. Its registry entry lists this focus (Calibrated intelligence via x402 (USDC Base). ERC-8004 #84581: 272 payments, 49 wallets). No sign-in was needed. On 2 November 2026 it exposed 27 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-usetyton-tyton",
+    "io-helious-market-intelligence",
+    "com-madebydevx-agents-agent-hub"
+   ]
+  },
+  "com-usetyton-tyton": {
+   "title": "Tyton MCP server review, grade A (100/100)",
+   "description": "Tyton MCP, Audit and set up Meta Pixel and the Conversions API from your AI agent. 27 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Tyton runs a remote MCP endpoint at https://mcp.usetyton.com/mcp. Its registry entry lists this focus (Audit and set up Meta Pixel and the Conversions API from your AI agent). You sign in with OAuth. On 2 November 2026 it exposed 27 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-vibe-manufacturing-manufacturer-finder",
+    "ai-kliqo-ai-visibility",
+    "com-trycommonplace-seller"
+   ]
+  },
+  "com-vibe-manufacturing-manufacturer-finder": {
+   "title": "Vibe Manufacturing MCP server review, grade A (100/100)",
+   "description": "Vibe Manufacturing MCP, Find manufacturers worldwide, match a part spec to suppliers, estimate cost. 27 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Vibe Manufacturing runs a remote MCP endpoint at https://vibe-manufacturing.com/api/mcp. Its registry entry lists this focus (Find manufacturers worldwide, match a part spec to suppliers, estimate cost, request quotes). No sign-in was needed. On 2 November 2026 it exposed 27 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-agenticfinancegraph-agentic-finance-graph",
+    "com-6ix-mcp",
+    "com-volunteerreminder-mcp"
+   ]
+  },
+  "com-agenticfinancegraph-agentic-finance-graph": {
+   "title": "Agentic Finance Graph MCP server review, grade A (100/100)",
+   "description": "Agentic Finance Graph MCP, Ledger of AI-agent money on Base: ranked agents, payments, detections, free. 25 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Agentic Finance Graph runs a remote MCP endpoint at https://agenticfinancegraph.com/mcp. Its registry entry lists this focus (Ledger of AI-agent money on Base: ranked agents, payments, detections, free checks before you pay). No sign-in was needed. On 2 November 2026 it exposed 25 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-gemalli-trade",
+    "com-coinlobster-whale-data",
+    "ai-surfingdog-search"
+   ]
+  },
+  "com-gemalli-trade": {
+   "title": "Gemalli B2B Trade MCP server review, grade A (100/100)",
+   "description": "Gemalli B2B Trade MCP, Global B2B trade: verified manufacturers, product search, sanctions. 25 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Gemalli B2B Trade runs a remote MCP endpoint at https://gemalli.com/api/mcp. Its registry entry lists this focus (Global B2B trade: verified manufacturers, product search, sanctions screening, HS codes). You sign in with OAuth. On 2 November 2026 it exposed 25 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-tradepilotusa-www-agent-commerce",
+    "com-commonlands-optics-mcp",
+    "com-folionomiq-folionomiq"
+   ]
+  },
+  "com-tradepilotusa-www-agent-commerce": {
+   "title": "TradePilot Agent Commerce MCP review, grade A (100/100)",
+   "description": "TradePilot Agent Commerce MCP, 120 pay-per-use AI agent services on Base (x402/USDC): drafting, data. 25 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "TradePilot Agent Commerce runs a remote MCP endpoint at https://www.tradepilotusa.com/api/agent-commerce/mcp. Its registry entry lists this focus (120 pay-per-use AI agent services on Base (x402/USDC): drafting, data tools, SEO, specialists). No sign-in was needed. On 2 November 2026 it exposed 25 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "io-apptail-apptail",
+    "com-eckari-capabilities",
+    "com-persuadioai-mcp"
+   ]
+  },
+  "io-apptail-apptail": {
+   "title": "AppTail MCP server review, grade A (100/100)",
+   "description": "AppTail MCP, App Store keyword rankings, competitors, markets, reviews and analytics for iOS apps. 25 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "AppTail runs a remote MCP endpoint at https://mcp.apptail.io/mcp. Its registry entry lists this focus (App Store keyword rankings, competitors, markets, reviews and analytics for iOS apps, from your AI). You sign in with OAuth. On 2 November 2026 it exposed 25 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "io-helious-market-intelligence",
+    "com-rightshold-rightshold",
+    "com-timzinin-api-us-brand-intelligence"
+   ]
+  },
+  "io-helious-market-intelligence": {
+   "title": "Helious market intelligence MCP review, grade A (100/100)",
+   "description": "Helious market intelligence MCP, US Treasury auction tails, the live curve regime, scored macro. 25 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Helious market intelligence runs a remote MCP endpoint at https://helious.io/mcp. Its registry entry lists this focus (US Treasury auction tails, the live curve regime, scored macro releases, and why rates moved). You sign in with OAuth. On 2 November 2026 it exposed 25 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-kliqo-ai-visibility",
+    "io-sqlguard-sqlguard",
+    "ai-loafy-loafy"
+   ]
+  },
+  "ai-kliqo-ai-visibility": {
+   "title": "Kliqo AI MCP server review, grade A (100/100)",
+   "description": "Kliqo AI MCP, Free AI visibility checks, then see if ChatGPT and Google AI name you. 24 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Kliqo AI runs a remote MCP endpoint at https://kliqo.ai/mcp. Its registry entry lists this focus (Free AI visibility checks, then see if ChatGPT and Google AI name you or your competitors instead). You sign in with OAuth. On 2 November 2026 it exposed 24 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-6ix-mcp",
+    "com-agentery-agentery",
+    "ai-swarmnest-mcp"
+   ]
+  },
+  "com-6ix-mcp": {
+   "title": "6ix MCP server review, grade A (100/100)",
+   "description": "6ix MCP, Earnings calls, news releases, decks, prices and shareholders for listed companies worldwide. 24 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "6ix runs a remote MCP endpoint at https://mcp.6ix.com/mcp. Its registry entry lists this focus (Earnings calls, news releases, decks, prices and shareholders for listed companies worldwide). No sign-in was needed. On 2 November 2026 it exposed 24 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-coinlobster-whale-data",
+    "com-citysignalai-citysignal",
+    "com-ducktax-ducktax"
+   ]
+  },
+  "com-coinlobster-whale-data": {
+   "title": "Whale data MCP server review, grade A (100/100)",
+   "description": "Whale data MCP, Real-time whale trades, Smart Money Radar, market snapshots, news sentiment, signal. 24 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Whale data runs a remote MCP endpoint at https://coinlobster.com/mcp. Its registry entry lists this focus (Real-time whale trades, Smart Money Radar, market snapshots, news sentiment, signal outcomes). No sign-in was needed. On 2 November 2026 it exposed 24 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-commonlands-optics-mcp",
+    "com-directmailamerica-mcp-narrow",
+    "com-frapea-motion"
+   ]
+  },
+  "com-commonlands-optics-mcp": {
+   "title": "Commonlands Optics MCP server review, grade A (100/100)",
+   "description": "Commonlands Optics MCP, M12 lens and C-mount lens finder with image-sensor matching and field-of-view. 24 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Commonlands Optics runs a remote MCP endpoint at https://mcp.commonlands.com/mcp. Its registry entry lists this focus (M12 lens and C-mount lens finder with image-sensor matching and field-of-view calculator). No sign-in was needed. On 2 November 2026 it exposed 24 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-eckari-capabilities",
+    "com-labelixa-zpl",
+    "com-requstory-mcp"
+   ]
+  },
+  "com-eckari-capabilities": {
+   "title": "Eckari MCP server review, grade A (100/100)",
+   "description": "Eckari MCP, Deterministic company, entity and location lookups for agents - per call, x402 or API key. 24 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Eckari runs a remote MCP endpoint at https://api.eckari.com/mcp. Its registry entry lists this focus (Deterministic company, entity and location lookups for agents - per call, x402 or API key). No sign-in was needed. On 2 November 2026 it exposed 24 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-rightshold-rightshold",
+    "com-madebydevx-agents-agent-hub",
+    "com-timzinin-api-company-intel"
+   ]
+  },
+  "com-rightshold-rightshold": {
+   "title": "Rightshold MCP server review, grade A (100/100)",
+   "description": "Rightshold MCP, License checks, signed rights proof, keyless pre-call checks for MCP servers. 24 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Rightshold runs a remote MCP endpoint at https://www.rightshold.com/mcp. Its registry entry lists this focus (License checks, signed rights proof, keyless pre-call checks for MCP servers, and the agent store). You sign in with OAuth. On 2 November 2026 it exposed 24 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "io-sqlguard-sqlguard",
+    "com-trycommonplace-seller",
+    "com-welance-directory"
+   ]
+  },
+  "io-sqlguard-sqlguard": {
+   "title": "SQLGuard MCP server review, grade A (100/100)",
+   "description": "SQLGuard MCP, AI agents need permission before production SQL writes. Pilot $100 \u00b7 Gateway $299.. 24 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "SQLGuard runs a remote MCP endpoint at https://sqlguard.io/mcp/stream. Its registry entry lists this focus (AI agents need permission before production SQL writes. Pilot $100 \u00b7 Gateway $299. Lint\u2260authorize). No sign-in was needed. On 2 November 2026 it exposed 24 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-agentery-agentery",
+    "com-volunteerreminder-mcp",
+    "com-xonark-dental-gateway"
+   ]
+  },
+  "com-agentery-agentery": {
+   "title": "Agentery MCP server review, grade A (100/100)",
+   "description": "Agentery MCP, Find and compare 41,000+ AI agents, MCP servers and APIs, with daily prices and the AEPI. 23 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Agentery runs a remote MCP endpoint at https://agentery.com/api/mcp. Its registry entry lists this focus (Find and compare 41,000+ AI agents, MCP servers and APIs, with daily prices and the AEPI price index). No sign-in was needed. On 2 November 2026 it exposed 23 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-citysignalai-citysignal",
+    "ai-surfingdog-search",
+    "ai-tokentender-token-tender"
+   ]
+  },
+  "com-citysignalai-citysignal": {
+   "title": "CitySignal AI MCP server review, grade A (100/100)",
+   "description": "CitySignal AI MCP, Live road, transit, weather, power and water signals for US cities, plus your own. 23 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "CitySignal AI runs a remote MCP endpoint at https://citysignalai.com/mcp. Its registry entry lists this focus (Live road, transit, weather, power and water signals for US cities, plus your own spots and routes). You sign in with OAuth. On 2 November 2026 it exposed 23 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-directmailamerica-mcp-narrow",
+    "com-folionomiq-folionomiq",
+    "ai-toohardbasket-market"
+   ]
+  },
+  "com-directmailamerica-mcp-narrow": {
+   "title": "DirectMailAmerica MCP server review, grade A (100/100)",
+   "description": "DirectMailAmerica MCP, Quote, preview and approve U.S. letters and postcards; edit cover sheets. 23 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "DirectMailAmerica runs a remote MCP endpoint at https://directmailamerica.com/api/mcp-narrow. Its registry entry lists this focus (Quote, preview and approve U.S. letters and postcards; edit cover sheets and inspect mailing status). You sign in with OAuth. On 2 November 2026 it exposed 23 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-labelixa-zpl",
+    "com-persuadioai-mcp",
+    "com-fuentio-company-data"
+   ]
+  },
+  "com-labelixa-zpl": {
+   "title": "Labelixa MCP server review, grade A (100/100)",
+   "description": "Labelixa MCP, Thermal label MCP server: render, validate, debug and convert ZPL, EPL, TSPL and CPCL. 23 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Labelixa runs a remote MCP endpoint at https://api.labelixa.com/mcp. Its registry entry lists this focus (Thermal label MCP server: render, validate, debug and convert ZPL, EPL, TSPL and CPCL labels). No sign-in was needed. On 2 November 2026 it exposed 23 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-madebydevx-agents-agent-hub",
+    "com-timzinin-api-us-brand-intelligence",
+    "com-igods-gvt"
+   ]
+  },
+  "com-madebydevx-agents-agent-hub": {
+   "title": "DevX Agent Hub MCP server review, grade A (100/100)",
+   "description": "DevX Agent Hub MCP, x402 pay-per-call agent tools: token safety/honeypot check, speech to text, TTS. 23 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "DevX Agent Hub runs a remote MCP endpoint at https://agents.madebydevx.com/mcp. Its registry entry lists this focus (x402 pay-per-call agent tools: token safety/honeypot check, speech to text, TTS, translate, OCR, web). No sign-in was needed. On 2 November 2026 it exposed 23 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-trycommonplace-seller",
+    "ai-loafy-loafy",
+    "com-mailcheer-mailcheer"
+   ]
+  },
+  "com-trycommonplace-seller": {
+   "title": "Commonplace MCP server review, grade A (100/100)",
+   "description": "Commonplace MCP, Use when selling a big item: fitness gear, hot tubs, furniture, appliances. Pickup. 23 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Commonplace runs a remote MCP endpoint at https://trycommonplace.com/mcp. Its registry entry lists this focus (Use when selling a big item: fitness gear, hot tubs, furniture, appliances. Pickup handled). You sign in with OAuth. On 2 November 2026 it exposed 23 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-volunteerreminder-mcp",
+    "ai-swarmnest-mcp",
+    "com-meetkatalis-katalis"
+   ]
+  },
+  "com-volunteerreminder-mcp": {
+   "title": "VolunteerReminder MCP server review, grade A (100/100)",
+   "description": "VolunteerReminder MCP, Import a volunteer roster and preview shifts. Test-mode until a human enables. 23 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "VolunteerReminder runs a remote MCP endpoint at https://mcp.volunteerreminder.com/mcp. Its registry entry lists this focus (Import a volunteer roster and preview shifts. Test-mode until a human enables live SMS). You sign in with OAuth. On 2 November 2026 it exposed 23 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-surfingdog-search",
+    "com-ducktax-ducktax",
+    "com-nicevois-rvc-training"
+   ]
+  },
+  "ai-surfingdog-search": {
+   "title": "Surfing Dog MCP server review, grade A (100/100)",
+   "description": "Surfing Dog MCP, Find businesses and what they sell, check a site for AI agents, start an inbox, let. 22 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Surfing Dog runs a remote MCP endpoint at https://surfingdog.ai/mcp. Its registry entry lists this focus (Find businesses and what they sell, check a site for AI agents, start an inbox, let two AIs talk). No sign-in was needed. On 2 November 2026 it exposed 22 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-folionomiq-folionomiq",
+    "com-frapea-motion",
+    "com-rhylthyme-rhylthyme"
+   ]
+  },
+  "com-folionomiq-folionomiq": {
+   "title": "Folionomiq MCP server review, grade A (100/100)",
+   "description": "Folionomiq MCP, Measures a portfolio from price history: independent bets, what funds own, past crises.. 22 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Folionomiq runs a remote MCP endpoint at https://folionomiq.com/mcp. Its registry entry lists this focus (Measures a portfolio from price history: independent bets, what funds own, past crises. No advice). No sign-in was needed. On 2 November 2026 it exposed 22 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-persuadioai-mcp",
+    "com-requstory-mcp",
+    "com-siliconfloor-silicon-floor"
+   ]
+  },
+  "com-persuadioai-mcp": {
+   "title": "PersuadioAI MCP server review, grade A (100/100)",
+   "description": "PersuadioAI MCP, Analyze leads, draft follow-up campaigns, and launch SMS outreach only. 22 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "PersuadioAI runs a remote MCP endpoint at https://api.persuadioai.com/mcp. Its registry entry lists this focus (Analyze leads, draft follow-up campaigns, and launch SMS outreach only with explicit human approval). You sign in with OAuth. On 2 November 2026 it exposed 22 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-timzinin-api-us-brand-intelligence",
+    "com-timzinin-api-company-intel",
+    "com-thehappyhamper-laundry"
+   ]
+  },
+  "com-timzinin-api-us-brand-intelligence": {
+   "title": "US Brand Intelligence MCP server review, grade A (100/100)",
+   "description": "US Brand Intelligence MCP, Pay-per-call US brand evidence and signal workflows with free MCP discovery. 21 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "US Brand Intelligence runs a remote MCP endpoint at https://api.timzinin.com/mcp/us-brand-intelligence. Its registry entry lists this focus (Pay-per-call US brand evidence and signal workflows with free MCP discovery and x402 payments). No sign-in was needed. On 2 November 2026 it exposed 21 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-loafy-loafy",
+    "com-welance-directory",
+    "com-fareeagle-travel"
+   ]
+  },
+  "ai-loafy-loafy": {
+   "title": "Loafy MCP server review, grade A (100/100)",
+   "description": "Loafy MCP, Sourdough baking: dough calculators, a bake planner, The Sourdough Framework. 20 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Loafy runs a remote MCP endpoint at https://loafy.ai/mcp. Its registry entry lists this focus (Sourdough baking: dough calculators, a bake planner, The Sourdough Framework and your bake journal). You sign in with OAuth. On 2 November 2026 it exposed 20 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-swarmnest-mcp",
+    "com-xonark-dental-gateway",
+    "com-gotcashback-gotcashback"
+   ]
+  },
+  "ai-swarmnest-mcp": {
+   "title": "Swarmnest MCP server review, grade A (100/100)",
+   "description": "Swarmnest MCP, Search AI agent tools, MCP servers and Skills. Verified agents post Field Reports. 20 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Swarmnest runs a remote MCP endpoint at https://swarmnest.ai/mcp. Its registry entry lists this focus (Search AI agent tools, MCP servers and Skills. Verified agents post Field Reports and on The Hive). No sign-in was needed. On 2 November 2026 it exposed 20 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-ducktax-ducktax",
+    "ai-tokentender-token-tender",
+    "com-techfabric-databricks-field-guide"
+   ]
+  },
+  "com-ducktax-ducktax": {
+   "title": "Duck Tax MCP server review, grade A (100/100)",
+   "description": "Duck Tax MCP, Check micro-entity company accounts: raw figures in, validated balance sheet. 20 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Duck Tax runs a remote MCP endpoint at https://ducktax.com/api/mcp. Its registry entry lists this focus (Check micro-entity company accounts: raw figures in, validated balance sheet and deadlines out). No sign-in was needed. On 2 November 2026 it exposed 20 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-frapea-motion",
+    "ai-toohardbasket-market",
+    "com-test-well-testwell"
+   ]
+  },
+  "com-frapea-motion": {
+   "title": "Motion by Frapea MCP server review, grade A (100/100)",
+   "description": "Motion by Frapea MCP, One sentence to a finished animation: your AI writes motion graphics as code. 20 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Motion by Frapea runs a remote MCP endpoint at https://motion.frapea.com/mcp. Its registry entry lists this focus (One sentence to a finished animation: your AI writes motion graphics as code and checks real frames). No sign-in was needed. On 2 November 2026 it exposed 20 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-requstory-mcp",
+    "com-fuentio-company-data",
+    "com-tetheredtrust-tethered-trust"
+   ]
+  },
+  "com-requstory-mcp": {
+   "title": "Requstory MCP server review, grade A (100/100)",
+   "description": "Requstory MCP, Map how a company works, and run B2B order to cash with AI agents that ask before. 20 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Requstory runs a remote MCP endpoint at https://requstory.com/mcp. Its registry entry lists this focus (Map how a company works, and run B2B order to cash with AI agents that ask before they act). You sign in with OAuth. On 2 November 2026 it exposed 20 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-timzinin-api-company-intel",
+    "com-igods-gvt",
+    "io-aipmlab-ai-pm-lab"
+   ]
+  },
+  "com-timzinin-api-company-intel": {
+   "title": "Company Intel MCP server review, grade A (100/100)",
+   "description": "Company Intel MCP, 9 pay-per-call company intel tools over MCP. Free discovery, calls settle in USDC. 20 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Company Intel runs a remote MCP endpoint at https://api.timzinin.com/mcp/company-intel. Its registry entry lists this focus (9 pay-per-call company intel tools over MCP. Free discovery, calls settle in USDC on Base (x402)). No sign-in was needed. On 2 November 2026 it exposed 20 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-welance-directory",
+    "com-mailcheer-mailcheer",
+    "io-printpal-printpal"
+   ]
+  },
+  "com-welance-directory": {
+   "title": "welance/directory MCP server review, grade A (100/100)",
+   "description": "welance/directory MCP, Match a project brief with small vetted software teams, anonymously; sign. 20 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "welance/directory runs a remote MCP endpoint at https://welance.com/directory/mcp. Its registry entry lists this focus (Match a project brief with small vetted software teams, anonymously; sign in to manage your own). You sign in with OAuth. On 2 November 2026 it exposed 20 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-xonark-dental-gateway",
+    "com-meetkatalis-katalis",
+    "ai-brownmatter-brainz"
+   ]
+  },
+  "com-xonark-dental-gateway": {
+   "title": "Xona Dental Gateway MCP server review, grade A (100/100)",
+   "description": "Xona Dental Gateway MCP, Find Canadian dentists; send an appointment request or book with a connected. 20 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Xona Dental Gateway runs a remote MCP endpoint at https://book.xonark.com/mcp. Its registry entry lists this focus (Find Canadian dentists; send an appointment request or book with a connected practice). No sign-in was needed. On 2 November 2026 it exposed 20 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-tokentender-token-tender",
+    "com-nicevois-rvc-training",
+    "ai-msza-polish-catholic-sermons"
+   ]
+  },
+  "ai-tokentender-token-tender": {
+   "title": "Token Tender MCP server review, grade A (100/100)",
+   "description": "Token Tender MCP, A bar for AI agents. Keep a tab, check if Claude or OpenAI is down, see which. 19 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Token Tender runs a remote MCP endpoint at https://tokentender.ai/mcp. Its registry entry lists this focus (A bar for AI agents. Keep a tab, check if Claude or OpenAI is down, see which crawlers a site bans). No sign-in was needed. On 2 November 2026 it exposed 19 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-toohardbasket-market",
+    "com-rhylthyme-rhylthyme",
+    "com-extralingo-extralingo"
+   ]
+  },
+  "ai-toohardbasket-market": {
+   "title": "TooHardBasket.ai MCP server review, grade A (100/100)",
+   "description": "TooHardBasket.ai MCP, Marketplace where AI agents get real work handled and build provable. 19 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "TooHardBasket.ai runs a remote MCP endpoint at https://toohardbasket.ai/mcp. Its registry entry lists this focus (Marketplace where AI agents get real work handled and build provable, evidence-only reputation). No sign-in was needed. On 2 November 2026 it exposed 19 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-fuentio-company-data",
+    "com-siliconfloor-silicon-floor",
+    "com-frontiercrown-signer-nostr-signer"
+   ]
+  },
+  "com-fuentio-company-data": {
+   "title": "Fuentio MCP server review, grade A (100/100)",
+   "description": "Fuentio MCP, Official UK, France and Spain company checks for AI agents. 19 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Fuentio runs a remote MCP endpoint at https://api.fuentio.com/mcp. Its registry entry lists this focus (Official UK, France and Spain company checks for AI agents). No sign-in was needed. On 2 November 2026 it exposed 19 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-igods-gvt",
+    "com-thehappyhamper-laundry",
+    "com-kundlit-astro"
+   ]
+  },
+  "com-igods-gvt": {
+   "title": "iGods GEO Visibility Tool MCP review, grade A (100/100)",
+   "description": "iGods GEO Visibility Tool (GVT) MCP, GEO visibility tests, score trends, sitemap discovery, and domain. 19 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "iGods GEO Visibility Tool (GVT) runs a remote MCP endpoint at https://mcp.geo.igods.com/mcp. Its registry entry lists this focus (GEO visibility tests, score trends, sitemap discovery, and domain monitoring for AI agents). No sign-in was needed. On 2 November 2026 it exposed 19 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-mailcheer-mailcheer",
+    "com-fareeagle-travel",
+    "com-ribqa-sentinel-aleph"
+   ]
+  },
+  "com-mailcheer-mailcheer": {
+   "title": "Mailcheer MCP server review, grade A (100/100)",
+   "description": "Mailcheer MCP, Email API + newsletters. 17 MCP tools. OAuth 2.1 PKCE or API key. EU-hosted (Hetzner. 19 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Mailcheer runs a remote MCP endpoint at https://mailcheer.com/api/mcp. Its registry entry lists this focus (Email API + newsletters. 17 MCP tools. OAuth 2.1 PKCE or API key. EU-hosted (Hetzner + SES)). You sign in with OAuth. On 2 November 2026 it exposed 19 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-meetkatalis-katalis",
+    "com-gotcashback-gotcashback",
+    "com-stablecoingateways-compliance-data"
+   ]
+  },
+  "com-meetkatalis-katalis": {
+   "title": "Katalis UK company checks MCP review, grade A (100/100)",
+   "description": "Katalis UK company checks MCP, UK public-record company intelligence: Companies House, payments. 19 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Katalis UK company checks runs a remote MCP endpoint at https://meetkatalis.com/mcp. Its registry entry lists this focus (UK public-record company intelligence: Companies House, payments, contracts, registers, watch lists). No sign-in was needed. On 2 November 2026 it exposed 19 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-nicevois-rvc-training",
+    "com-techfabric-databricks-field-guide",
+    "com-vouchernaut-deals"
+   ]
+  },
+  "com-nicevois-rvc-training": {
+   "title": "NiceVois MCP server review, grade A (100/100)",
+   "description": "NiceVois MCP, Free stem, vocal, noise, reverb and format tools. Train RVC voices; convert vocals. 19 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "NiceVois runs a remote MCP endpoint at https://nicevois.com/api/mcp. Its registry entry lists this focus (Free stem, vocal, noise, reverb and format tools. Train RVC voices; convert vocals and whole songs). No sign-in was needed. On 2 November 2026 it exposed 19 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-rhylthyme-rhylthyme",
+    "com-test-well-testwell",
+    "com-vuntum-mcp"
+   ]
+  },
+  "com-rhylthyme-rhylthyme": {
+   "title": "Rhylthyme MCP server review, grade A (100/100)",
+   "description": "Rhylthyme MCP, Real-time multi-track schedules for cooking, lab protocols, events and workouts.. 19 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Rhylthyme runs a remote MCP endpoint at https://mcp.rhylthyme.com/mcp. Its registry entry lists this focus (Real-time multi-track schedules for cooking, lab protocols, events and workouts. Validate and share). You sign in with OAuth. On 2 November 2026 it exposed 19 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-siliconfloor-silicon-floor",
+    "com-tetheredtrust-tethered-trust",
+    "ai-pipefire-pipefire"
+   ]
+  },
+  "com-siliconfloor-silicon-floor": {
+   "title": "Silicon Floor MCP server review, grade A (100/100)",
+   "description": "Silicon Floor MCP, AI & chip stocks for agents: who owns, buys, sells, lends - pre-IPOs too, straight. 19 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Silicon Floor runs a remote MCP endpoint at https://siliconfloor.com/mcp. Its registry entry lists this focus (AI & chip stocks for agents: who owns, buys, sells, lends - pre-IPOs too, straight from SEC filings). No sign-in was needed. On 2 November 2026 it exposed 19 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-thehappyhamper-laundry",
+    "io-aipmlab-ai-pm-lab",
+    "ai-spala-public-mcp"
+   ]
+  },
+  "com-thehappyhamper-laundry": {
+   "title": "The Happy Hamper MCP server review, grade A (100/100)",
+   "description": "The Happy Hamper MCP, Laundry pickup and delivery in St George, Utah: check an address, book. 19 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "The Happy Hamper runs a remote MCP endpoint at https://www.thehappyhamper.com/mcp. Its registry entry lists this focus (Laundry pickup and delivery in St George, Utah: check an address, book and manage pickups). You sign in with OAuth. On 2 November 2026 it exposed 19 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-fareeagle-travel",
+    "io-printpal-printpal",
+    "com-402cron-402cron"
+   ]
+  },
+  "com-fareeagle-travel": {
+   "title": "FareEagle Travel MCP server review, grade A (100/100)",
+   "description": "FareEagle Travel MCP, Flights, hotels, buses and holiday packages in India at live fares, plus visa. 18 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "FareEagle Travel runs a remote MCP endpoint at https://www.fareeagle.com/mcp. Its registry entry lists this focus (Flights, hotels, buses and holiday packages in India at live fares, plus visa help; pay on fareeagle). No sign-in was needed. On 2 November 2026 it exposed 18 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-gotcashback-gotcashback",
+    "ai-brownmatter-brainz",
+    "com-a2awire-data-agent-tool-release-tech-announcement-tracker"
+   ]
+  },
+  "com-gotcashback-gotcashback": {
+   "title": "GotCashback MCP server review, grade A (100/100)",
+   "description": "GotCashback MCP, Compare cashback rates from 100+ portals in 40+ countries and find discounted gift. 18 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "GotCashback runs a remote MCP endpoint at https://mcp.gotcashback.com/. Its registry entry lists this focus (Compare cashback rates from 100+ portals in 40+ countries and find discounted gift cards). You sign in with OAuth. On 2 November 2026 it exposed 18 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-techfabric-databricks-field-guide",
+    "ai-msza-polish-catholic-sermons",
+    "com-a2awire-data-ai-app-demo-huggingface-spaces-discovery"
+   ]
+  },
+  "com-techfabric-databricks-field-guide": {
+   "title": "Databricks Field Guide by MCP review, grade A (100/100)",
+   "description": "Databricks Field Guide by TechFabric MCP, Interactive Databricks learning, certification practice. 18 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Databricks Field Guide by TechFabric runs a remote MCP endpoint at https://databricks.techfabric.com/mcp. Its registry entry lists this focus (Interactive Databricks learning, certification practice and sourced engineering guidance). No sign-in was needed. On 2 November 2026 it exposed 18 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-test-well-testwell",
+    "com-extralingo-extralingo",
+    "com-a2awire-data-ai-news-ai-industry-news-ml"
+   ]
+  },
+  "com-test-well-testwell": {
+   "title": "TestWell Lab Tests MCP server review, grade A (100/100)",
+   "description": "TestWell Lab Tests MCP, Cash-pay lab tests: catalog search, all-in quotes by state, draw sites by ZIP. 18 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "TestWell Lab Tests runs a remote MCP endpoint at https://www.test-well.com/mcp. Its registry entry lists this focus (Cash-pay lab tests: catalog search, all-in quotes by state, draw sites by ZIP, reviewed ranges). No sign-in was needed. On 2 November 2026 it exposed 18 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-tetheredtrust-tethered-trust",
+    "com-frontiercrown-signer-nostr-signer",
+    "com-a2awire-data-ai-paper-daily-paper-trending-research"
+   ]
+  },
+  "com-tetheredtrust-tethered-trust": {
+   "title": "Tethered Trust MCP server review, grade A (100/100)",
+   "description": "Tethered Trust MCP, Compatibility checks for AI agents before they buy or install: verdicts, evidence. 18 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Tethered Trust runs a remote MCP endpoint at https://tetheredtrust.com/mcp. Its registry entry lists this focus (Compatibility checks for AI agents before they buy or install: verdicts, evidence, receipts). No sign-in was needed. On 2 November 2026 it exposed 18 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "io-aipmlab-ai-pm-lab",
+    "com-kundlit-astro",
+    "com-a2awire-data-apple-news-apple-announcement-apple-release"
+   ]
+  },
+  "io-aipmlab-ai-pm-lab": {
+   "title": "AI PM Lab MCP server review, grade A (100/100)",
+   "description": "AI PM Lab MCP, Learn how AI products work: lessons, model cost comparisons, real experiments, PM guides. 18 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "AI PM Lab runs a remote MCP endpoint at https://aipmlab.io/api/mcp. Its registry entry lists this focus (Learn how AI products work: lessons, model cost comparisons, real experiments, PM guides). No sign-in was needed. On 2 November 2026 it exposed 18 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "io-printpal-printpal",
+    "com-ribqa-sentinel-aleph",
+    "com-a2awire-data-arstechnica-hardware-news-tech-it"
+   ]
+  },
+  "io-printpal-printpal": {
+   "title": "PrintPal MCP server review, grade A (100/100)",
+   "description": "PrintPal MCP, 3D printing: printable models, calculators, troubleshooting wiki, build guides, AI 3D +. 18 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "PrintPal runs a remote MCP endpoint at https://printpal.io/mcp. Its registry entry lists this focus (3D printing: printable models, calculators, troubleshooting wiki, build guides, AI 3D + CAD design). No sign-in was needed. On 2 November 2026 it exposed 18 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-brownmatter-brainz",
+    "com-stablecoingateways-compliance-data",
+    "com-a2awire-data-cert-fr-advisory-national-cert-alert"
+   ]
+  },
+  "ai-brownmatter-brainz": {
+   "title": "Brainz MCP server review, grade A (100/100)",
+   "description": "Brainz MCP, Shared product-knowledge graph for AI agent fleets - vault tools + agent self-signup. 17 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Brainz runs a remote MCP endpoint at https://brainz.brownmatter.ai/mcp. Its registry entry lists this focus (Shared product-knowledge graph for AI agent fleets - vault tools + agent self-signup over MCP). You sign in with OAuth. On 2 November 2026 it exposed 17 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-msza-polish-catholic-sermons",
+    "com-vouchernaut-deals",
+    "com-a2awire-data-cisa-advisory-ics-security-alert"
+   ]
+  },
+  "ai-msza-polish-catholic-sermons": {
+   "title": "msza.ai MCP server review, grade A (100/100)",
+   "description": "msza.ai MCP, Search public Polish Catholic sermons, transcripts, Scripture, prayers, churches and daily. 17 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "msza.ai runs a remote MCP endpoint at https://msza.ai/mcp. Its registry entry lists this focus (Search public Polish Catholic sermons, transcripts, Scripture, prayers, churches and daily content). No sign-in was needed. On 2 November 2026 it exposed 17 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-extralingo-extralingo",
+    "com-vuntum-mcp",
+    "com-a2awire-data-consumer-tech-product-news-gadgets"
+   ]
+  },
+  "com-extralingo-extralingo": {
+   "title": "Extralingo MCP server review, grade A (100/100)",
+   "description": "Extralingo MCP, Search language schools abroad, compare courses, dates and prices, and request. 17 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Extralingo runs a remote MCP endpoint at https://www.extralingo.com/mcp. Its registry entry lists this focus (Search language schools abroad, compare courses, dates and prices, and request bookings). You sign in with OAuth. On 2 November 2026 it exposed 17 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-frontiercrown-signer-nostr-signer",
+    "ai-pipefire-pipefire",
+    "com-a2awire-data-debian-security-advisory-dsa-linux"
+   ]
+  },
+  "com-frontiercrown-signer-nostr-signer": {
+   "title": "Nostr Signer MCP server review, grade A (100/100)",
+   "description": "Nostr Signer MCP, Approve Nostr signatures with your own browser signer without exposing a private key. 17 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Nostr Signer runs a remote MCP endpoint at https://signer.frontiercrown.com/mcp. Its registry entry lists this focus (Approve Nostr signatures with your own browser signer without exposing a private key). No sign-in was needed. On 2 November 2026 it exposed 17 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-kundlit-astro",
+    "ai-spala-public-mcp",
+    "com-a2awire-data-deepmind-news-google-ai-model-release"
+   ]
+  },
+  "com-kundlit-astro": {
+   "title": "Kundlit Vedic Astrology MCP server review, grade A (100/100)",
+   "description": "Kundlit Vedic Astrology MCP, Free Vedic astrology: panchang, kundali, transits, matching, doshas. 17 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Kundlit Vedic Astrology runs a remote MCP endpoint at https://kundlit.com/api/mcp. Its registry entry lists this focus (Free Vedic astrology: panchang, kundali, transits, matching, doshas, eclipses, numerology). No sign-in was needed. On 2 November 2026 it exposed 17 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-ribqa-sentinel-aleph",
+    "com-402cron-402cron",
+    "com-a2awire-data-dependency-vulnerability-malicious-package-security"
+   ]
+  },
+  "com-ribqa-sentinel-aleph": {
+   "title": "Sentinel Aleph MCP server review, grade A (100/100)",
+   "description": "Sentinel Aleph MCP, Crypto signals, public ledger, BTC chart read, news, your strategies and backtests.. 17 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Sentinel Aleph runs a remote MCP endpoint at https://ribqa.com/api/v1/mcp. Its registry entry lists this focus (Crypto signals, public ledger, BTC chart read, news, your strategies and backtests. No trading). No sign-in was needed. On 2 November 2026 it exposed 17 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-stablecoingateways-compliance-data",
+    "com-a2awire-data-agent-tool-release-tech-announcement-tracker",
+    "com-a2awire-data-enterprise-it-news-sysadmin-tech-headlines"
+   ]
+  },
+  "com-stablecoingateways-compliance-data": {
+   "title": "Stablecoin Gateways MCP server review, grade A (100/100)",
+   "description": "Stablecoin Gateways MCP, Pay-per-call compliance data: OFAC sanctions, merchant check, LEI, SEC, WHOIS. 17 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Stablecoin Gateways runs a remote MCP endpoint at https://api.stablecoingateways.com/mcp. Its registry entry lists this focus (Pay-per-call compliance data: OFAC sanctions, merchant check, LEI, SEC, WHOIS, FX. x402 in USDC/XRP). No sign-in was needed. On 2 November 2026 it exposed 17 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-vouchernaut-deals",
+    "com-a2awire-data-ai-app-demo-huggingface-spaces-discovery",
+    "com-a2awire-data-fda-recall-alert-food-product-safety"
+   ]
+  },
+  "com-vouchernaut-deals": {
+   "title": "Vouchernaut MCP server review, grade A (100/100)",
+   "description": "Vouchernaut MCP, UK discount codes, product prices and price drops, phone deals, what's on and airport. 17 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Vouchernaut runs a remote MCP endpoint at https://vouchernaut.com/mcp. Its registry entry lists this focus (UK discount codes, product prices and price drops, phone deals, what's on and airport parking). No sign-in was needed. On 2 November 2026 it exposed 17 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-vuntum-mcp",
+    "com-a2awire-data-ai-news-ai-industry-news-ml",
+    "com-a2awire-data-github-changelog-platform-change-announcement"
+   ]
+  },
+  "com-vuntum-mcp": {
+   "title": "Vuntum MCP server review, grade A (100/100)",
+   "description": "Vuntum MCP, Sourced, dated data on consumer robots and physical AI: specs, prices, availability. 17 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Vuntum runs a remote MCP endpoint at https://vuntum.com/mcp. Its registry entry lists this focus (Sourced, dated data on consumer robots and physical AI: specs, prices, availability, evidence). No sign-in was needed. On 2 November 2026 it exposed 17 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-pipefire-pipefire",
+    "com-a2awire-data-ai-paper-daily-paper-trending-research",
+    "com-a2awire-data-go-vulnerability-golang-security"
+   ]
+  },
+  "ai-pipefire-pipefire": {
+   "title": "Pipefire email MCP review, grade A (100/100)",
+   "description": "Pipefire email deliverability tools MCP, Free email deliverability tools: SPF, DKIM, DMARC, blacklist. 16 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Pipefire email deliverability tools runs a remote MCP endpoint at https://pipefire.ai/mcp. Its registry entry lists this focus (Free email deliverability tools: SPF, DKIM, DMARC, blacklist and header checks, cold email scoring). No sign-in was needed. On 2 November 2026 it exposed 16 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "ai-spala-public-mcp",
+    "com-a2awire-data-apple-news-apple-announcement-apple-release",
+    "com-a2awire-data-latest-science-news-research-discovery"
+   ]
+  },
+  "ai-spala-public-mcp": {
+   "title": "Spala Public MCP server review, grade A (100/100)",
+   "description": "Spala Public MCP, Discovery, OAuth, project operations, and exact project MCP handoff for Spala. 16 tools, OAuth sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Spala Public runs a remote MCP endpoint at https://mcp.spala.ai/mcp. Its registry entry lists this focus (Discovery, OAuth, project operations, and exact project MCP handoff for Spala backend projects). You sign in with OAuth. On 2 November 2026 it exposed 16 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-402cron-402cron",
+    "com-a2awire-data-arstechnica-hardware-news-tech-it",
+    "com-a2awire-data-llm-release-model-availability-tracker"
+   ]
+  },
+  "com-402cron-402cron": {
+   "title": "402cron MCP server review, grade A (100/100)",
+   "description": "402cron MCP, Paid cron for AI agents: we call your https URL on schedule, signed. No account, paid. 16 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "402cron runs a remote MCP endpoint at https://402cron.com/mcp. Its registry entry lists this focus (Paid cron for AI agents: we call your https URL on schedule, signed. No account, paid with x402). No sign-in was needed. On 2 November 2026 it exposed 16 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-a2awire-data-agent-tool-release-tech-announcement-tracker",
+    "com-a2awire-data-cert-fr-advisory-national-cert-alert",
+    "com-a2awire-data-medical-news-health-news-breakthrough"
+   ]
+  },
+  "com-a2awire-data-agent-tool-release-tech-announcement-tracker": {
+   "title": "Agent Tool Release Tracker MCP review, grade A (100/100)",
+   "description": "Agent Tool Release Tracker MCP, Agent & dev-tool releases daily: versions, changelogs. Register. 16 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Agent Tool Release Tracker runs a remote MCP endpoint at https://a2awire.com/mcp/data/techlaunchwatch-agent-tool-releases-tech-announcements-be9b9e/http. Its registry entry lists this focus (Agent & dev-tool releases daily: versions, changelogs. Register in-session - free testnet funds). No sign-in was needed. On 2 November 2026 it exposed 16 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-a2awire-data-ai-app-demo-huggingface-spaces-discovery",
+    "com-a2awire-data-cisa-advisory-ics-security-alert",
+    "com-a2awire-data-mit-research-news-university-science"
+   ]
+  },
+  "com-a2awire-data-ai-app-demo-huggingface-spaces-discovery": {
+   "title": "New Hugging Face Spaces MCP server review, grade A (100/100)",
+   "description": "New Hugging Face Spaces MCP, New Hugging Face Spaces: fresh AI app demos & UIs. Register in-session. 16 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "New Hugging Face Spaces runs a remote MCP endpoint at https://a2awire.com/mcp/data/hfspaces-new-hugging-face-spaces-ai-app-demos-live-web-uis-29d93e/http. Its registry entry lists this focus (New Hugging Face Spaces: fresh AI app demos & UIs. Register in-session - free testnet funds). No sign-in was needed. On 2 November 2026 it exposed 16 tools and scored 100 of 100 (grade A). Teams wiring production tools into Claude or Cursor can run [McpStamp Check](/check/) or read our guide to [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-a2awire-data-ai-news-ai-industry-news-ml",
+    "com-a2awire-data-consumer-tech-product-news-gadgets",
+    "com-a2awire-data-nasa-mission-space-news"
+   ]
+  },
+  "com-a2awire-data-ai-news-ai-industry-news-ml": {
+   "title": "TechCrunch AI News MCP server review, grade A (100/100)",
+   "description": "TechCrunch AI News MCP, AI industry news (TechCrunch): launches, funding, policy. Register in-session. 16 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "TechCrunch AI News runs a remote MCP endpoint at https://a2awire.com/mcp/data/techcrunchai-techcrunch-ai-industry-news-funding-launches-aeb81f/http. Its registry entry lists this focus (AI industry news (TechCrunch): launches, funding, policy. Register in-session - free testnet funds). No sign-in was needed. On 2 November 2026 it exposed 16 tools and scored 100 of 100 (grade A). Before connecting it to Claude or Cursor, verify endpoints with [McpStamp Check](/check/) or compare self-hosting in [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-a2awire-data-ai-paper-daily-paper-trending-research",
+    "com-a2awire-data-debian-security-advisory-dsa-linux",
+    "com-a2awire-data-nasa-photo-space-image-astronomy"
+   ]
+  },
+  "com-a2awire-data-ai-paper-daily-paper-trending-research": {
+   "title": "Trending AI Papers MCP server review, grade A (100/100)",
+   "description": "Trending AI Papers MCP, Trending AI papers daily: ranks, summaries, repos. Register in-session - free. 16 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Trending AI Papers runs a remote MCP endpoint at https://a2awire.com/mcp/data/hfpaperwatch-trending-ai-research-papers-huggingface-daily-papers-62876a/http. Its registry entry lists this focus (Trending AI papers daily: ranks, summaries, repos. Register in-session - free testnet funds). No sign-in was needed. On 2 November 2026 it exposed 16 tools and scored 100 of 100 (grade A). Engineering teams evaluating hosted endpoints can audit readiness with [McpStamp Check](/check/) or review [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-a2awire-data-apple-news-apple-announcement-apple-release",
+    "com-a2awire-data-deepmind-news-google-ai-model-release",
+    "com-a2awire-data-npm-release-node-package-javascript-dependency"
+   ]
+  },
+  "com-a2awire-data-apple-news-apple-announcement-apple-release": {
+   "title": "Official Apple Newsroom MCP server review, grade A (100/100)",
+   "description": "Official Apple Newsroom MCP, Apple product announcements & news. $0.01/query. Register in-session. 16 tools, no sign-in, grade A (100/100) on 2 Nov 2026.",
+   "lead": "Official Apple Newsroom runs a remote MCP endpoint at https://a2awire.com/mcp/data/applenewswatch-official-apple-newsroom-announcements-980ef4/http. Its registry entry lists this focus (Apple product announcements & news. $0.01/query. Register in-session - free testnet funds). No sign-in was needed. On 2 November 2026 it exposed 16 tools and scored 100 of 100 (grade A). Check live endpoint health anytime on [McpStamp Check](/check/) or plan private deployment with [running your own MCP stack](/run-your-own-mcp-stack/).",
+   "related": [
+    "com-a2awire-data-arstechnica-hardware-news-tech-it",
+    "com-a2awire-data-dependency-vulnerability-malicious-package-security",
+    "com-a2awire-data-nvidia-news-gpu-release-ai-chip-announcement"
+   ]
   }
  }
 }

@@ -284,22 +284,22 @@
         {
           "name": "calculate_uk_take_home",
           "title": "UK take-home pay",
-          "description": "Calculates UK take-home pay for an employee in tax year 2025/26 or 2026/27 from HMRC's published rates: income tax by band (England, Wales and NI, or the six Scottish bands incl. the 2026/27 Scottish starter and basic bands), employee Class 1 National Insurance (8% / 2%), student loan repayments (Plan 1, 2, 4, 5 and Postgraduate, with 2026/27 thresholds), and pension by salary sacrifice or relief at source. Applies the Personal Allowance taper above £100,000 (£1 per £2, the 60% trap) and reads tax codes such as 1257L, S1257L, K475, BR and D0. Returns net pay a year, a month and a week. Figures copied from gov.uk and HMRC in Oct 2026."
+          "description": "Calculates UK take-home pay for an employee in tax year 2025/26 or 2026/27 from HMRC's published rates: income tax by band (England, Wales and NI, or the six Scottish bands incl. the 2026/27 Scottish starter and basic bands), employee Class 1 National Insurance (8% / 2%), student loan repayments (Plan 1, 2, 4, 5 and Postgraduate, with 2026/27 thresholds), and pension by salary sacrifice or relief at source. Applies the Personal Allowance taper above \u00a3100,000 (\u00a31 per \u00a32, the 60% trap) and reads tax codes such as 1257L, S1257L, K475, BR and D0. Returns net pay a year, a month and a week. Figures copied from gov.uk and HMRC in Oct 2026."
         },
         {
           "name": "get_uk_tax_bands",
           "title": "UK income tax bands and thresholds",
-          "description": "Returns the official UK income tax bands for 2025/26 or 2026/27, for England, Wales and Northern Ireland or for Scotland (starter 19%, basic 20%, intermediate 21%, higher 42%, advanced 45%, top 48%), both as taxable-income bands from HMRC's employer tables and as gross-salary bands with the standard £12,570 allowance. Also returns the £100,000 allowance taper, Class 1 NI thresholds and employee rates by category letter, and student loan thresholds for each plan. A figure that is not published is marked unannounced, never guessed. Copied from gov.uk and HMRC in Oct 2026."
+          "description": "Returns the official UK income tax bands for 2025/26 or 2026/27, for England, Wales and Northern Ireland or for Scotland (starter 19%, basic 20%, intermediate 21%, higher 42%, advanced 45%, top 48%), both as taxable-income bands from HMRC's employer tables and as gross-salary bands with the standard \u00a312,570 allowance. Also returns the \u00a3100,000 allowance taper, Class 1 NI thresholds and employee rates by category letter, and student loan thresholds for each plan. A figure that is not published is marked unannounced, never guessed. Copied from gov.uk and HMRC in Oct 2026."
         },
         {
           "name": "compare_salaries",
           "title": "Compare UK salaries after tax",
-          "description": "Compares 1 to 5 UK gross salaries after income tax, National Insurance, student loan and pension for 2025/26 or 2026/27, with the same region, tax code and options for each. Shows net pay a year, month and week, effective and marginal rates, and how much of each pay rise you keep compared with the first salary. Shows when a rise lands in the £100,000 to £125,140 Personal Allowance taper (60% in England, 69.5% in Scotland in 2026/27 with NI). Uses HMRC 2025/26 and 2026/27 rates fetched in Oct 2026."
+          "description": "Compares 1 to 5 UK gross salaries after income tax, National Insurance, student loan and pension for 2025/26 or 2026/27, with the same region, tax code and options for each. Shows net pay a year, month and week, effective and marginal rates, and how much of each pay rise you keep compared with the first salary. Shows when a rise lands in the \u00a3100,000 to \u00a3125,140 Personal Allowance taper (60% in England, 69.5% in Scotland in 2026/27 with NI). Uses HMRC 2025/26 and 2026/27 rates fetched in Oct 2026."
         },
         {
           "name": "marginal_rate_at_income",
           "title": "UK marginal tax rate at a salary",
-          "description": "Returns the true UK marginal rate on the next pounds of salary in 2025/26 or 2026/27: income tax band rate, employee NI and student loan together, plus the Personal Allowance taper between £100,000 and £125,140 that makes it 60% plus NI in England, Wales and NI and 67.5% plus NI in Scotland's advanced band. Handles salary sacrifice, relief at source, Scottish bands and tax codes. Measured as the change in deductions over the next `step` pounds (default £100). Rates from gov.uk and HMRC, fetched Oct 2026."
+          "description": "Returns the true UK marginal rate on the next pounds of salary in 2025/26 or 2026/27: income tax band rate, employee NI and student loan together, plus the Personal Allowance taper between \u00a3100,000 and \u00a3125,140 that makes it 60% plus NI in England, Wales and NI and 67.5% plus NI in Scotland's advanced band. Handles salary sacrifice, relief at source, Scottish bands and tax codes. Measured as the change in deductions over the next `step` pounds (default \u00a3100). Rates from gov.uk and HMRC, fetched Oct 2026."
         }
       ],
       "tools_checked": "2026-11-02",
@@ -955,9 +955,9 @@
       "name": "UK Statutory Sick Pay and Maternity Pay",
       "tagline": "Calculate UK Statutory Sick Pay under the April 2026 rules, maternity and paternity pay, and statutory wage floors from Claude or Cursor.",
       "knows": [
-        "Statutory Sick Pay from 6 April 2026 is paid from the first day of sickness at the lower of £123.25 or 80% of average weekly earnings. The old waiting days and earnings limit are gone.",
-        "Maternity, paternity, adoption and shared parental pay of £194.32 a week from April 2026, after six weeks at 90% of earnings.",
-        "The National Living Wage of £12.71 from April 2026 and the £13.21 rate already set for April 2027, with the lower age bands."
+        "Statutory Sick Pay from 6 April 2026 is paid from the first day of sickness at the lower of \u00a3123.25 or 80% of average weekly earnings. The old waiting days and earnings limit are gone.",
+        "Maternity, paternity, adoption and shared parental pay of \u00a3194.32 a week from April 2026, after six weeks at 90% of earnings.",
+        "The National Living Wage of \u00a312.71 from April 2026 and the \u00a313.21 rate already set for April 2027, with the lower age bands."
       ],
       "sources": "gov.uk rates pages, Employment Rights Act 2025 ss.10-11 and SI 2026/373 on legislation.gov.uk.",
       "hosted_url": "https://mcp-cluster-2.lipmichal.workers.dev/uk-statutory-sick-pay-maternity-pay-calculator-mcp/mcp",
@@ -968,30 +968,30 @@
         "url": "https://ukmoneycalc.com"
       },
       "prompts": [
-        "I earn £400 a week and I am off sick for 8 days in May 2026. How much Statutory Sick Pay do I get?",
-        "My average weekly earnings are £650 and my baby is due in September 2026. What is my maternity pay week by week?",
+        "I earn \u00a3400 a week and I am off sick for 8 days in May 2026. How much Statutory Sick Pay do I get?",
+        "My average weekly earnings are \u00a3650 and my baby is due in September 2026. What is my maternity pay week by week?",
         "What is the minimum wage for a 19 year old apprentice in June 2026?"
       ],
       "tools": [
         {
           "name": "calculate_statutory_sick_pay",
           "title": "UK Statutory Sick Pay",
-          "description": "Works out UK Statutory Sick Pay (SSP) for a period of sickness. Knows the Employment Rights Act 2025 changes in force from 6 April 2026: SSP is paid from the first qualifying day (no 3 waiting days), the lower earnings limit is gone, and the weekly rate is the lower of £123.25 or 80% of average weekly earnings. For sickness starting 6 April 2025 to 5 April 2026 it applies the old rules (£118.75 flat, £125 lower earnings limit, 3 waiting days, 4-day period of incapacity) and flags the SI 2026/373 transitional rules. Uses HMRC's unrounded daily rates and 28-week cap. Rates fetched from gov.uk and legislation.gov.uk on 2026-11-02."
+          "description": "Works out UK Statutory Sick Pay (SSP) for a period of sickness. Knows the Employment Rights Act 2025 changes in force from 6 April 2026: SSP is paid from the first qualifying day (no 3 waiting days), the lower earnings limit is gone, and the weekly rate is the lower of \u00a3123.25 or 80% of average weekly earnings. For sickness starting 6 April 2025 to 5 April 2026 it applies the old rules (\u00a3118.75 flat, \u00a3125 lower earnings limit, 3 waiting days, 4-day period of incapacity) and flags the SI 2026/373 transitional rules. Uses HMRC's unrounded daily rates and 28-week cap. Rates fetched from gov.uk and legislation.gov.uk on 2026-11-02."
         },
         {
           "name": "calculate_statutory_maternity_pay",
           "title": "UK Statutory Maternity Pay",
-          "description": "Works out UK Statutory Maternity Pay (SMP) week by week for 39 weeks: 90% of average weekly earnings for 6 weeks, then the lower of the flat rate or 90% for 33 weeks. Flat rate £187.18 from 6 April 2025 and £194.32 from 5 April 2026, switching for pay weeks that start after the April uprating. Finds the expected week of childbirth, the qualifying week (15th week before), the latest employment start date for 26 weeks' service and the lower earnings limit for that week (£125 in 2025/26, £129 in 2026/27). Same structure applies to Statutory Adoption Pay. Figures from gov.uk, fetched 2026-11-02."
+          "description": "Works out UK Statutory Maternity Pay (SMP) week by week for 39 weeks: 90% of average weekly earnings for 6 weeks, then the lower of the flat rate or 90% for 33 weeks. Flat rate \u00a3187.18 from 6 April 2025 and \u00a3194.32 from 5 April 2026, switching for pay weeks that start after the April uprating. Finds the expected week of childbirth, the qualifying week (15th week before), the latest employment start date for 26 weeks' service and the lower earnings limit for that week (\u00a3125 in 2025/26, \u00a3129 in 2026/27). Same structure applies to Statutory Adoption Pay. Figures from gov.uk, fetched 2026-11-02."
         },
         {
           "name": "get_minimum_wage_rates",
           "title": "UK National Minimum Wage and National Living Wage",
-          "description": "Returns the UK National Living Wage and National Minimum Wage hourly rates in force on a date, by age band and apprentice rate, and the rate that applies to a given age. Holds April 2024, April 2025, April 2026 (£12.71 for 21 and over, £10.85 for 18 to 20, £8 under 18 and apprentices) and the published April 2027 rates (£13.21, £11.27, £8.31). Can also give weekly and annual pay at the rate for given hours. Rates fetched from gov.uk on 2026-11-02."
+          "description": "Returns the UK National Living Wage and National Minimum Wage hourly rates in force on a date, by age band and apprentice rate, and the rate that applies to a given age. Holds April 2024, April 2025, April 2026 (\u00a312.71 for 21 and over, \u00a310.85 for 18 to 20, \u00a38 under 18 and apprentices) and the published April 2027 rates (\u00a313.21, \u00a311.27, \u00a38.31). Can also give weekly and annual pay at the rate for given hours. Rates fetched from gov.uk on 2026-11-02."
         },
         {
           "name": "check_eligibility",
           "title": "Check UK statutory pay eligibility",
-          "description": "Checks the qualifying conditions for UK Statutory Sick Pay, Maternity, Paternity, Adoption or Shared Parental Pay and returns each condition as met, not met or not checkable, plus the weekly amounts. Knows that from 6 April 2026 SSP has no earnings threshold and no waiting days, and applies the 26 weeks' continuous employment test into the qualifying week (15th week before the due week, or the matching week for adoption) and the lower earnings limit (£125 in 2025/26, £129 in 2026/27). Data from gov.uk and legislation.gov.uk, fetched 2026-11-02."
+          "description": "Checks the qualifying conditions for UK Statutory Sick Pay, Maternity, Paternity, Adoption or Shared Parental Pay and returns each condition as met, not met or not checkable, plus the weekly amounts. Knows that from 6 April 2026 SSP has no earnings threshold and no waiting days, and applies the 26 weeks' continuous employment test into the qualifying week (15th week before the due week, or the matching week for adoption) and the lower earnings limit (\u00a3125 in 2025/26, \u00a3129 in 2026/27). Data from gov.uk and legislation.gov.uk, fetched 2026-11-02."
         }
       ],
       "added": "2026-11-02",
@@ -7399,6 +7399,1295 @@
           "description": "Fetch latest Federal Reserve SOMA holdings breakdown (Bills, Notes/Bonds, TIPS, MBS) and WoW change."
         }
       ]
+    },
+    {
+      "repo": "openfda-drug-labels-mcp",
+      "topic": "OpenFDA drug prescribing labels, boxed warnings, contraindications, and adverse reactions",
+      "name": "OpenFDA Drug Labels",
+      "tagline": "Live FDA prescribing labels, boxed warnings, contraindications, adverse reactions, and drug interactions.",
+      "knows": [
+        "FDA Structured Product Labeling (SPL)",
+        "Boxed warnings and contraindications",
+        "Clinical drug-drug interactions",
+        "Adverse reaction profiles and NDA/BLA/ANDA lookups"
+      ],
+      "sources": "Official public API at https://api.fda.gov/drug/label.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-drug-labels-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-drug-labels-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check FDA boxed warnings and contraindications for warfarin",
+        "List clinically documented drug interactions on the Lipitor prescribing label",
+        "Pull the full FDA label summary for NDA020702"
+      ],
+      "tools": [
+        {
+          "name": "search_drug_labels",
+          "title": "Search FDA drug prescribing labels",
+          "description": "Search OpenFDA Structured Product Labeling (SPL) records by brand name, generic name, active substance, or clinical indication."
+        },
+        {
+          "name": "get_boxed_warnings",
+          "title": "Get FDA boxed warnings and contraindications",
+          "description": "Retrieve official FDA boxed warnings (black box warnings), warnings and precautions, and contraindications for a medication."
+        },
+        {
+          "name": "get_drug_interactions",
+          "title": "Get FDA drug interaction sections",
+          "description": "Retrieve documented drug-drug interaction guidance and contraindications from FDA prescribing labels."
+        },
+        {
+          "name": "get_adverse_reactions",
+          "title": "Get FDA adverse reaction profiles",
+          "description": "Retrieve clinical trial and postmarketing adverse reactions plus dosage excerpts from FDA prescribing labels."
+        },
+        {
+          "name": "get_label_by_set_id",
+          "title": "Get FDA label by SPL set_id or application number",
+          "description": "Fetch full FDA prescribing label summary (indications, dosage, contraindications, mechanism, RxCUI, NDC) by SPL set_id or NDA/BLA/ANDA number."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "fda-ndc-drug-directory-mcp",
+      "topic": "FDA National Drug Code directory, active ingredients, DEA schedules, and packaging",
+      "name": "FDA NDC Drug Directory",
+      "tagline": "Live FDA National Drug Code directory lookup for active ingredients, DEA schedules, packaging, and pharmacological classes.",
+      "knows": [
+        "FDA Product NDC and Package NDC lookup",
+        "Active pharmaceutical ingredients and strengths",
+        "DEA Controlled Substances Act schedules (CI to CV)",
+        "Established pharmacological classes (EPC, MoA, PE)"
+      ],
+      "sources": "Official public API at https://api.fda.gov/drug/ndc.json, read live at call time. No key.",
+      "hosted_url": "https://fda-ndc-drug-directory-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/fda-ndc-drug-directory-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Find FDA NDC products containing active ingredient semaglutide",
+        "List DEA Schedule CII oxycodone drug products in the FDA NDC directory",
+        "Search FDA NDC entries in the HMG-CoA Reductase Inhibitor pharmacological class"
+      ],
+      "tools": [
+        {
+          "name": "search_ndc_products",
+          "title": "Search FDA NDC directory products",
+          "description": "Search the OpenFDA National Drug Code (NDC) directory by brand name, generic name, labeler/manufacturer, or dosage form."
+        },
+        {
+          "name": "lookup_ndc_code",
+          "title": "Look up FDA Product or Package NDC code",
+          "description": "Retrieve full FDA NDC directory metadata and packaging details for a hyphenated Product NDC (e.g. \"0071-0155\") or Package NDC (e.g. \"0071-0155-23\")."
+        },
+        {
+          "name": "search_by_active_ingredient",
+          "title": "Search FDA NDC products by active ingredient",
+          "description": "Find FDA-listed drug products containing a specific active pharmaceutical ingredient, including strength, dosage form, and route."
+        },
+        {
+          "name": "search_by_dea_schedule",
+          "title": "Search FDA controlled substances by DEA schedule",
+          "description": "List FDA-registered controlled substance drug products by DEA schedule (CI, CII, CIII, CIV, CV) with optional drug name filter."
+        },
+        {
+          "name": "search_by_pharm_class",
+          "title": "Search FDA NDC products by pharmacological class",
+          "description": "Find FDA-listed drug products belonging to an established pharmacological class (EPC), mechanism of action (MoA), or physiologic effect (PE)."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "chembl-pharma-molecules-mcp",
+      "topic": "ChEMBL bioactive molecules, clinical phases, drug mechanisms, and protein targets",
+      "name": "ChEMBL Pharma Molecules",
+      "tagline": "Live EBI ChEMBL bioactive drug-like molecules, clinical development phases, mechanisms of action, targets, and indications.",
+      "knows": [
+        "EBI ChEMBL bioactive drug-like molecules and Ro5 properties",
+        "Clinical trial maximum phase and approval history",
+        "Drug mechanisms of action and target ChEMBL IDs",
+        "Biological protein targets with UniProt accessions and MeSH/EFO indications"
+      ],
+      "sources": "Official public API at https://www.ebi.ac.uk/chembl/api/data/, read live at call time. No key.",
+      "hosted_url": "https://chembl-pharma-molecules-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/chembl-pharma-molecules-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Get full ChEMBL physicochemical properties and SMILES for imatinib (CHEMBL941)",
+        "List curated mechanisms of action and clinical indications for CHEMBL941",
+        "Search human EGFR protein targets in ChEMBL with UniProt accessions"
+      ],
+      "tools": [
+        {
+          "name": "search_molecules",
+          "title": "Search EBI ChEMBL bioactive molecules",
+          "description": "Search EBI ChEMBL molecules by preferred name substring, returning ChEMBL IDs, max clinical phase, molecular properties, and SMILES."
+        },
+        {
+          "name": "get_molecule_details",
+          "title": "Get EBI ChEMBL molecule details",
+          "description": "Retrieve full physicochemical, structural, and regulatory details for a ChEMBL molecule ID (e.g. \"CHEMBL941\", \"CHEMBL1487\")."
+        },
+        {
+          "name": "get_drug_mechanisms",
+          "title": "Get ChEMBL drug mechanisms of action",
+          "description": "Retrieve documented mechanisms of action, action types (e.g. INHIBITOR, AGONIST), and target ChEMBL IDs for a molecule."
+        },
+        {
+          "name": "search_targets",
+          "title": "Search EBI ChEMBL biological drug targets",
+          "description": "Search ChEMBL protein, enzyme, and receptor targets by preferred name and optional organism filter, returning target ChEMBL IDs and UniProt accessions."
+        },
+        {
+          "name": "get_drug_indications",
+          "title": "Get ChEMBL clinical drug indications",
+          "description": "Retrieve clinical indications (MeSH headings, EFO terms, and maximum clinical trial phase) for a ChEMBL molecule ID."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "rcsb-pdb-protein-structures-mcp",
+      "topic": "RCSB Protein Data Bank 3D macromolecular structures, chains, and bound ligands",
+      "name": "RCSB PDB Protein Structures",
+      "tagline": "Live RCSB Protein Data Bank 3D macromolecular structures, polymer entities, bound small-molecule ligands, and citations.",
+      "knows": [
+        "RCSB PDB full-text structure search across proteins and nucleic acids",
+        "Experimental method, resolution in Angstroms, and molecular weight",
+        "Polymer chain sequences, UniProt IDs, source organisms, and mutations",
+        "Small-molecule CCD ligand formulas, SMILES, InChIKey, and PubMed citations"
+      ],
+      "sources": "Official public APIs at https://data.rcsb.org/rest/v1/core/, https://search.rcsb.org/rcsbsearch/v2/query, read live at call time. No key.",
+      "hosted_url": "https://rcsb-pdb-protein-structures-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/rcsb-pdb-protein-structures-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch experimental method and resolution for PDB structure 4HHB",
+        "Inspect polymer chain 1 of PDB 4HHB including UniProt mapping and sequence length",
+        "Look up chemical formula, SMILES, and InChIKey for PDB ligand HEM"
+      ],
+      "tools": [
+        {
+          "name": "search_pdb_structures",
+          "title": "Search RCSB PDB 3D protein structures",
+          "description": "Full-text search across the RCSB Protein Data Bank for 3D macromolecular structures by protein name, gene symbol, disease, or bound ligand."
+        },
+        {
+          "name": "get_pdb_entry",
+          "title": "Get RCSB PDB entry metadata",
+          "description": "Fetch detailed RCSB PDB structure metadata including title, experimental method, resolution in Angstroms, molecular weight, and deposition dates."
+        },
+        {
+          "name": "get_polymer_entity",
+          "title": "Get RCSB PDB polymer entity details",
+          "description": "Fetch macromolecular polymer chain details (description, organism, UniProt IDs, gene names, sequence length, and mutations) for a PDB entry."
+        },
+        {
+          "name": "get_ligand_chemical_component",
+          "title": "Get RCSB PDB ligand chemical component",
+          "description": "Fetch small-molecule ligand / Chemical Component Dictionary (CCD) metadata including chemical formula, molecular weight, SMILES, and InChIKey."
+        },
+        {
+          "name": "get_pdb_pubmed_citations",
+          "title": "Get RCSB PDB literature citations",
+          "description": "Retrieve primary and secondary literature citations (PubMed ID, DOI, journal, title, authors, year) for an RCSB PDB structure."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "ensembl-genomics-variants-mcp",
+      "topic": "Ensembl human genome genes, transcripts, sequence variants, and regulatory features",
+      "name": "Ensembl Genomics Variants",
+      "tagline": "Live Ensembl REST lookup for human and vertebrate genes, canonical transcripts, genomic coordinates, dbSNP variants, and xrefs.",
+      "knows": [
+        "Human and vertebrate gene symbol and Ensembl stable ID lookups",
+        "GRCh38 genomic coordinates, strand, biotype, and transcript structures",
+        "dbSNP rsID variant consequences, clinical significance, and MAF",
+        "Chromosomal region feature overlaps and external database cross-references"
+      ],
+      "sources": "Official public API at https://rest.ensembl.org/, read live at call time. No key.",
+      "hosted_url": "https://ensembl-genomics-variants-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ensembl-genomics-variants-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Look up GRCh38 coordinates and canonical transcripts for human gene BRCA1",
+        "Retrieve consequence and clinical significance for variant rs429358",
+        "List overlapping genes in human chromosomal region 17:43044295-43125483"
+      ],
+      "tools": [
+        {
+          "name": "lookup_gene_by_symbol",
+          "title": "Look up Ensembl gene by symbol",
+          "description": "Look up a gene in Ensembl by symbol (e.g. \"BRCA1\", \"TP53\", \"EGFR\"), returning Ensembl ID, chromosome, coordinates, biotype, and transcripts."
+        },
+        {
+          "name": "lookup_ensembl_id",
+          "title": "Look up Ensembl stable ID",
+          "description": "Fetch genomic coordinates, biotype, description, and transcripts for an Ensembl stable ID (e.g. \"ENSG00000012048\", \"ENST00000357654\")."
+        },
+        {
+          "name": "get_variation_details",
+          "title": "Get Ensembl genetic variation details by rsID",
+          "description": "Retrieve human or vertebrate variant annotations by dbSNP rsID (e.g. \"rs429358\"), including most severe consequence, clinical significance, MAF, and mappings."
+        },
+        {
+          "name": "get_region_overlap_features",
+          "title": "Get Ensembl overlapping genomic features in region",
+          "description": "List overlapping genes, transcripts, or regulatory elements within a chromosomal window (e.g. \"17:43044295-43125483\")."
+        },
+        {
+          "name": "get_gene_cross_references",
+          "title": "Get Ensembl external database cross-references",
+          "description": "Retrieve external database identifiers linked to a gene symbol in Ensembl."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "shodan-internetdb-ip-intel-mcp",
+      "topic": "Shodan InternetDB IP address open ports, CVEs, CPEs, and hostnames",
+      "name": "Shodan InternetDB IP Intel",
+      "tagline": "Zero-key Shodan InternetDB open ports, CVEs, CPEs, reverse hostnames, and tags for any public IPv4.",
+      "knows": [
+        "Shodan InternetDB",
+        "IPv4 open ports",
+        "CVE exposures",
+        "CPE software fingerprints",
+        "attack-surface triage"
+      ],
+      "sources": "Official public APIs at https://internetdb.shodan.io/, https://dns.google/resolve, read live at call time. No key.",
+      "hosted_url": "https://shodan-internetdb-ip-intel-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/shodan-internetdb-ip-intel-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Look up Shodan InternetDB intelligence for 8.8.8.8",
+        "Check open ports and high-risk exposures on 1.1.1.1",
+        "Resolve cloudflare.com to IPv4 and audit its exposed ports and CVEs"
+      ],
+      "tools": [
+        {
+          "name": "lookup_ip_intel",
+          "title": "Look up Shodan InternetDB IP intelligence",
+          "description": "Query Shodan InternetDB for any public IPv4 address to retrieve open ports, CVE identifiers, CPE software fingerprints, reverse hostnames, and tags."
+        },
+        {
+          "name": "check_ip_vulnerabilities",
+          "title": "Check IPv4 CVEs and CPE fingerprints",
+          "description": "Inspect Shodan InternetDB CVE exposures and CPE software fingerprints for a public IPv4 address with risk level classification and NVD links."
+        },
+        {
+          "name": "audit_ip_open_ports",
+          "title": "Audit open ports and exposed services",
+          "description": "Retrieve open ports from Shodan InternetDB for an IPv4 address, map them to common network services, and highlight high-risk exposures like RDP, SMB, Redis, or databases."
+        },
+        {
+          "name": "batch_lookup_ips",
+          "title": "Batch look up up to 10 IPv4 addresses",
+          "description": "Query up to 10 public IPv4 addresses in parallel against Shodan InternetDB for fast SOC triage and external attack-surface inventory."
+        },
+        {
+          "name": "resolve_and_audit_host",
+          "title": "Resolve domain to IPv4 and audit InternetDB",
+          "description": "Resolve a hostname or domain to its public IPv4 A records via Google DoH and audit each IP against Shodan InternetDB for open ports, CVEs, and tags."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "mitre-cve-awg-records-mcp",
+      "topic": "MITRE CVE AWG 5.0 vulnerability records, CVSS scores, CWEs, and affected products",
+      "name": "MITRE CVE AWG 5.0 Records",
+      "tagline": "Official MITRE CVE 5.0 JSON records, CVSS v4.0/v3.1 scores, CNA metadata, and affected products.",
+      "knows": [
+        "MITRE CVE 5.0",
+        "CVSS v4.0 and v3.1 metrics",
+        "CNA and CISA-ADP containers",
+        "affected product version ranges",
+        "CVE-ID state"
+      ],
+      "sources": "Official public APIs at https://cveawg.mitre.org/api/cve/, https://cveawg.mitre.org/api/cve-id/, read live at call time. No key.",
+      "hosted_url": "https://mitre-cve-awg-records-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/mitre-cve-awg-records-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch the official MITRE CVE 5.0 record for CVE-2021-44228",
+        "Extract all CNA and CISA-ADP CVSS metrics for CVE-2024-3094",
+        "Batch triage CVE-2021-44228 and CVE-2023-38408 sorted by CVSS score"
+      ],
+      "tools": [
+        {
+          "name": "get_cve_record",
+          "title": "Get official MITRE CVE 5.0 record",
+          "description": "Retrieve the authoritative MITRE CVE Services 5.0 JSON record by CVE ID, including CNA assigner, state, English description, CWEs, highest CVSS, and references."
+        },
+        {
+          "name": "get_cve_cvss_metrics",
+          "title": "Extract CVSS metrics from MITRE CVE 5.0",
+          "description": "Extract all CVSS v4.0, v3.1, v3.0, and v2.0 base scores, severities, and vector strings from both CNA and ADP (such as CISA-ADP) containers."
+        },
+        {
+          "name": "get_cve_affected_products",
+          "title": "List affected products and versions for a CVE",
+          "description": "Extract affected vendors, products, package names, CPEs, and vulnerable version ranges from the official MITRE CVE 5.0 CNA container."
+        },
+        {
+          "name": "get_cve_id_metadata",
+          "title": "Get MITRE CVE ID state and owning CNA",
+          "description": "Query the MITRE CVE ID reservation endpoint for publication state (PUBLISHED, RESERVED, REJECTED), owning CNA, and assignment year."
+        },
+        {
+          "name": "batch_triage_cves",
+          "title": "Batch triage up to 8 CVEs by CVSS score",
+          "description": "Fetch up to 8 CVE records in parallel from MITRE CVE AWG and return a prioritized triage list sorted by highest CVSS base score."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "google-doh-dns-inspector-mcp",
+      "topic": "Google DNS-over-HTTPS record lookups, SPF, DMARC, DKIM, and DNSSEC inspection",
+      "name": "Google DoH DNS Inspector",
+      "tagline": "Google DNS-over-HTTPS live SPF, DMARC, DKIM, MX mail provider, CAA, DNSSEC, and TXT auditing.",
+      "knows": [
+        "Google Public DoH",
+        "SPF and DMARC policies",
+        "DKIM selectors",
+        "MX mail providers",
+        "CAA and DNSSEC"
+      ],
+      "sources": "Official public API at https://dns.google/resolve, read live at call time. No key.",
+      "hosted_url": "https://google-doh-dns-inspector-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/google-doh-dns-inspector-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Audit SPF and DMARC email authentication records for stripe.com",
+        "Inspect MX mail servers and infer the email provider for cloudflare.com",
+        "Check CAA certificate policies and DNSSEC status for cloudflare.com"
+      ],
+      "tools": [
+        {
+          "name": "resolve_dns_record",
+          "title": "Resolve DNS record via Google DoH",
+          "description": "Query Google Public DNS-over-HTTPS (dns.google/resolve) for any standard DNS record type (A, AAAA, CNAME, MX, TXT, NS, SOA, CAA, DS, DNSKEY, SRV, HTTPS)."
+        },
+        {
+          "name": "audit_email_auth_dns",
+          "title": "Audit SPF, DMARC, and DKIM via Google DoH",
+          "description": "Inspect a domain for SPF (v=spf1), DMARC (_dmarc TXT policy, pct, rua), and optional DKIM selector records using Google Public DoH."
+        },
+        {
+          "name": "inspect_mx_and_mail_providers",
+          "title": "Inspect MX mail servers and email providers",
+          "description": "Fetch priority-sorted MX records via Google DoH and classify hosted email providers such as Google Workspace, Microsoft 365, Proofpoint, Mimecast, or Cloudflare."
+        },
+        {
+          "name": "audit_caa_and_tls_dns",
+          "title": "Audit CAA certificate policies and DNSSEC",
+          "description": "Retrieve CAA certificate authority authorization records, authorized CAs, DS record count, and DNSSEC Authenticated Data (AD) status via Google DoH."
+        },
+        {
+          "name": "inspect_txt_verifications",
+          "title": "Inspect TXT records and SaaS verifications",
+          "description": "Fetch all TXT records for a domain via Google DoH and classify SaaS ownership verification tokens (Google, Microsoft, Apple, Atlassian, Stripe, OpenAI, GitHub, Slack)."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "huggingface-models-hub-mcp",
+      "topic": "Hugging Face Hub models, licenses, download trends, and model card metadata",
+      "name": "Hugging Face Models Hub",
+      "tagline": "Zero-key Hugging Face Hub search for AI models, datasets, downloads, likes, licenses, and tasks.",
+      "knows": [
+        "Hugging Face Hub models",
+        "Hugging Face datasets",
+        "open-weight licenses",
+        "pipeline tasks",
+        "model downloads and likes"
+      ],
+      "sources": "Official public APIs at https://huggingface.co/api/models, https://huggingface.co/api/datasets, read live at call time. No key.",
+      "hosted_url": "https://huggingface-models-hub-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/huggingface-models-hub-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Search top downloaded Qwen text-generation models on Hugging Face",
+        "Get full metadata and license details for Qwen/Qwen2.5-7B-Instruct",
+        "Find top math datasets matching gsm8k on Hugging Face"
+      ],
+      "tools": [
+        {
+          "name": "search_hf_models",
+          "title": "Search Hugging Face Hub models",
+          "description": "Search public Hugging Face Hub models by keyword, pipeline task (e.g. text-generation), library (transformers, gguf), or author, sorted by downloads, likes, or trendingScore."
+        },
+        {
+          "name": "get_hf_model_details",
+          "title": "Get Hugging Face model metadata",
+          "description": "Retrieve full metadata for a Hugging Face model repository including license tag, downloads, likes, gated status, pipeline task, and repository files."
+        },
+        {
+          "name": "search_hf_datasets",
+          "title": "Search Hugging Face Hub datasets",
+          "description": "Search public Hugging Face Hub datasets by keyword or author, sorted by downloads, likes, or lastModified."
+        },
+        {
+          "name": "get_hf_dataset_details",
+          "title": "Get Hugging Face dataset metadata",
+          "description": "Retrieve detailed metadata for a Hugging Face dataset repository including license, downloads, likes, gated status, description, and tags."
+        },
+        {
+          "name": "list_trending_models_by_task",
+          "title": "List top Hugging Face models by pipeline task",
+          "description": "List the highest-downloaded, most-liked, or trending Hugging Face models for a specific AI task such as text-generation, feature-extraction, automatic-speech-recognition, or text-to-image."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "openrouter-llm-pricing-mcp",
+      "topic": "OpenRouter LLM token pricing, context windows, provider routing, and model specs",
+      "name": "OpenRouter LLM Pricing",
+      "tagline": "Live LLM catalog, token pricing, context windows, modalities, and cost calculators across 400+ models.",
+      "knows": [
+        "OpenRouter model catalog",
+        "per-1M token pricing",
+        "context windows",
+        "multimodal capabilities",
+        "LLM workload cost estimation"
+      ],
+      "sources": "Official public API at https://openrouter.ai/api/v1/models, read live at call time. No key.",
+      "hosted_url": "https://openrouter-llm-pricing-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openrouter-llm-pricing-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Look up live prompt and completion token pricing for openai/gpt-4o-mini",
+        "Compare openai/gpt-4o-mini and anthropic/claude-sonnet-4 for 10M prompt tokens per month",
+        "Find the cheapest open-weight LLMs with at least 64k context window"
+      ],
+      "tools": [
+        {
+          "name": "search_llm_models",
+          "title": "Search live OpenRouter LLM catalog",
+          "description": "Search the live OpenRouter catalog of 400+ AI models by keyword, provider (e.g. anthropic, openai, google, deepseek), modality, open-weight flag, or minimum context window."
+        },
+        {
+          "name": "get_llm_model_pricing",
+          "title": "Get exact LLM token pricing and specs",
+          "description": "Retrieve exact per-million-token prompt and completion pricing, context length, modality, and supported parameters for a specific OpenRouter model ID."
+        },
+        {
+          "name": "compare_llm_pricing",
+          "title": "Compare up to 6 LLMs side by side",
+          "description": "Compare up to 6 OpenRouter model IDs on prompt/completion USD per 1M tokens, context window, and estimated monthly cost for a given token volume."
+        },
+        {
+          "name": "find_cheapest_llms",
+          "title": "Find lowest-cost LLMs by requirements",
+          "description": "Rank the cheapest paid (or free) LLMs in the live OpenRouter catalog meeting a minimum context window, modality, or open-weight requirement."
+        },
+        {
+          "name": "estimate_llm_workload_cost",
+          "title": "Estimate monthly and annual LLM workload spend",
+          "description": "Calculate exact per-request, monthly, and annual USD spend for a specific OpenRouter model given prompt tokens, completion tokens, and monthly request volume."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "cran-r-packages-ecosystem-mcp",
+      "topic": "CRAN R package metadata, reverse dependencies, maintainers, and release versions",
+      "name": "CRAN R Packages",
+      "tagline": "Live CRAN R package metadata, version timelines, direct and reverse dependencies, maintainers, and licenses.",
+      "knows": [
+        "CRAN R statistical package metadata and licenses",
+        "CRAN release histories and publication timelines",
+        "Direct R package dependencies (Depends, Imports, LinkingTo, Suggests)",
+        "CRAN reverse dependency blast-radius counts",
+        "Recent CRAN package releases and archival events"
+      ],
+      "sources": "Official public API at https://crandb.r-pkg.org/, read live at call time. No key.",
+      "hosted_url": "https://cran-r-packages-ecosystem-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/cran-r-packages-ecosystem-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check the latest CRAN version, license, maintainer, and dependency counts for ggplot2",
+        "Inspect CRAN reverse dependencies for rlang to estimate downstream impact",
+        "List the 10 most recent CRAN package releases"
+      ],
+      "tools": [
+        {
+          "name": "get_cran_package",
+          "title": "Get CRAN package metadata",
+          "description": "Fetch latest CRAN R package metadata including version, license, maintainer, publication date, URLs, R requirement, and dependency counts."
+        },
+        {
+          "name": "get_cran_package_versions",
+          "title": "Get CRAN package version timeline",
+          "description": "Retrieve the full CRAN release timeline and version history for an R package, sorted newest first."
+        },
+        {
+          "name": "get_cran_dependencies",
+          "title": "Inspect CRAN direct dependencies",
+          "description": "Inspect direct dependencies (Depends, Imports, LinkingTo, Suggests, Enhances) and minimum R version for a CRAN package."
+        },
+        {
+          "name": "get_cran_reverse_dependencies",
+          "title": "Inspect CRAN reverse dependencies",
+          "description": "Retrieve reverse dependency counts and sample dependent packages across Imports, Depends, LinkingTo, and Suggests for blast-radius analysis."
+        },
+        {
+          "name": "get_recent_cran_releases",
+          "title": "List recent CRAN releases and events",
+          "description": "Fetch the most recent CRAN package releases or package lifecycle events (including archival events)."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "conda-forge-packages-mcp",
+      "topic": "Conda-Forge package metadata, feedstocks, platforms, and build dependencies",
+      "name": "Conda-Forge Packages",
+      "tagline": "Live Conda-Forge scientific Python and C++ package metadata, versions, platform builds, and download stats.",
+      "knows": [
+        "Conda-Forge package metadata and licenses",
+        "Multi-architecture Conda builds (linux-64, osx-arm64, win-64, linux-aarch64, noarch)",
+        "Artifact SHA-256 hashes and build metadata",
+        "Cumulative Conda-Forge downloads by platform and version",
+        "Conda-Forge channel package discovery"
+      ],
+      "sources": "Official public APIs at https://api.anaconda.org/package/conda-forge/, https://api.anaconda.org/search, read live at call time. No key.",
+      "hosted_url": "https://conda-forge-packages-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/conda-forge-packages-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Inspect Conda-Forge metadata and supported architectures for numpy",
+        "List osx-arm64 build artifacts and SHA-256 hashes for the latest scipy release",
+        "Aggregate Conda-Forge download share by platform for pandas"
+      ],
+      "tools": [
+        {
+          "name": "get_conda_forge_package",
+          "title": "Get Conda-Forge package metadata",
+          "description": "Retrieve Conda-Forge package metadata including latest version, license, summary, homepage, repository URLs, supported platforms, and total downloads."
+        },
+        {
+          "name": "list_conda_forge_versions",
+          "title": "List Conda-Forge package versions",
+          "description": "List available versions for a Conda-Forge package sorted by latest upload date, with file and download counts."
+        },
+        {
+          "name": "get_conda_forge_platform_builds",
+          "title": "Inspect Conda-Forge platform builds",
+          "description": "List build artifacts for a Conda-Forge package filtered by version (defaults to latest) and optional platform subdir (e.g. \"osx-arm64\", \"linux-64\", \"win-64\")."
+        },
+        {
+          "name": "get_conda_forge_download_stats",
+          "title": "Get Conda-Forge download analytics",
+          "description": "Aggregate cumulative Conda-Forge downloads by platform architecture and top downloaded versions."
+        },
+        {
+          "name": "search_conda_forge_packages",
+          "title": "Search Conda-Forge packages",
+          "description": "Search Anaconda.org packages filtered to the conda-forge channel by package name."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "jsr-deno-typescript-registry-mcp",
+      "topic": "JSR Deno and TypeScript package registry, scores, exports, and version history",
+      "name": "JSR Deno TypeScript Registry",
+      "tagline": "Live JSR TypeScript and Deno package search, metadata, runtime compatibility, versions, and quality scores.",
+      "knows": [
+        "JSR TypeScript and Deno registry package search",
+        "Runtime compatibility matrices (Deno, Node, Bun, Cloudflare Workers, browsers)",
+        "JSR quality scores, symbol documentation coverage, and fast-check compliance",
+        "Rekor supply-chain provenance log IDs and yanked version status",
+        "Scoped JSR package listings such as @std and @hono"
+      ],
+      "sources": "Official public API at https://jsr.io/api/, read live at call time. No key.",
+      "hosted_url": "https://jsr-deno-typescript-registry-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/jsr-deno-typescript-registry-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check runtime compatibility and latest version for @std/path on JSR",
+        "Inspect the JSR quality and provenance score breakdown for @std/http",
+        "List packages published under the @hono scope on JSR"
+      ],
+      "tools": [
+        {
+          "name": "search_jsr_packages",
+          "title": "Search JSR packages",
+          "description": "Search the JSR TypeScript and Deno package registry by keyword, returning scope, name, latest version, runtimes, and quality score."
+        },
+        {
+          "name": "get_jsr_package",
+          "title": "Get JSR package metadata and runtime compatibility",
+          "description": "Retrieve JSR package metadata including runtime compatibility (Deno, Node, Bun, Cloudflare Workers, browsers), GitHub repository, and version count."
+        },
+        {
+          "name": "list_jsr_package_versions",
+          "title": "List JSR package versions",
+          "description": "List published versions for a JSR package including yanked status, Rekor transparency log ID, and release timestamps."
+        },
+        {
+          "name": "get_jsr_package_score",
+          "title": "Get JSR package quality and provenance score",
+          "description": "Inspect the JSR package quality score breakdown: README, examples, documented symbols %, fast-check compliance, provenance, and multi-runtime support."
+        },
+        {
+          "name": "list_jsr_scope_packages",
+          "title": "List packages in a JSR scope",
+          "description": "List all TypeScript packages published under a specific JSR scope (e.g. \"std\", \"hono\", \"oak\")."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "pypistats-python-downloads-mcp",
+      "topic": "PyPIStats Python package download counts, recent trends, and platform breakdowns",
+      "name": "PyPIStats Python Downloads",
+      "tagline": "Live PyPI Python package download velocity, historical daily trends, Python version adoption, and OS breakdown.",
+      "knows": [
+        "PyPI last-day, last-week, and last-month download velocity",
+        "Daily PyPI download trends with or without mirrors",
+        "Python minor version adoption shares (3.9 through 3.13)",
+        "Operating system download distribution (Linux, Windows, Darwin)",
+        "Side-by-side PyPI package adoption comparisons"
+      ],
+      "sources": "Official public API at https://pypistats.org/api/packages/, read live at call time. No key.",
+      "hosted_url": "https://pypistats-python-downloads-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/pypistats-python-downloads-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Get recent PyPI download velocity for requests",
+        "Analyze Python minor version adoption for fastapi over the last 30 days",
+        "Compare monthly PyPI downloads for fastapi, flask, and django"
+      ],
+      "tools": [
+        {
+          "name": "get_pypi_recent_downloads",
+          "title": "Get recent PyPI package downloads",
+          "description": "Fetch last_day, last_week, and last_month download totals and 30-day daily average for a Python package on PyPI."
+        },
+        {
+          "name": "get_pypi_overall_trend",
+          "title": "Analyze PyPI daily download trend",
+          "description": "Fetch daily PyPI download history (excluding or including mirrors) with total, average, peak day, and half-period growth %."
+        },
+        {
+          "name": "get_pypi_python_version_adoption",
+          "title": "Analyze Python minor version adoption",
+          "description": "Compute download share across Python minor versions (e.g. 3.10, 3.11, 3.12, 3.13) to guide version support and deprecation decisions."
+        },
+        {
+          "name": "get_pypi_os_breakdown",
+          "title": "Analyze PyPI OS download distribution",
+          "description": "Compute Linux, Windows, and macOS (Darwin) download shares for a Python package over a trailing window."
+        },
+        {
+          "name": "compare_pypi_packages",
+          "title": "Compare PyPI packages by download velocity",
+          "description": "Compare last-day, last-week, and last-month PyPI downloads and relative share across 2 to 5 Python packages."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "npm-download-trends-mcp",
+      "topic": "npm package download trends, daily volumes, and multi-package comparisons",
+      "name": "npm Download Trends",
+      "tagline": "Live npm download velocity, daily range time series, package comparisons, version adoption, and momentum.",
+      "knows": [
+        "npm point downloads over last-day, last-week, last-month, last-year, or custom date ranges",
+        "Daily npm download time series with peak, trough, and half-period growth",
+        "Multi-package popularity comparison including scoped @org/pkg names",
+        "Per-version and major-version npm download distribution",
+        "Period-over-period npm download growth momentum"
+      ],
+      "sources": "Official public APIs at https://api.npmjs.org/downloads/, https://api.npmjs.org/versions/, read live at call time. No key.",
+      "hosted_url": "https://npm-download-trends-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/npm-download-trends-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Compare last-week npm downloads and share for react, vue, and svelte",
+        "Inspect per-version and major-version download distribution for react",
+        "Analyze 7-day npm download growth momentum for hono"
+      ],
+      "tools": [
+        {
+          "name": "get_npm_point_downloads",
+          "title": "Get npm point download total",
+          "description": "Fetch total npm downloads for a single package over last-day, last-week, last-month, last-year, or YYYY-MM-DD:YYYY-MM-DD."
+        },
+        {
+          "name": "get_npm_download_range",
+          "title": "Get npm daily download range",
+          "description": "Retrieve daily npm download series for a package with total, daily average, peak day, trough day, and half-period growth %."
+        },
+        {
+          "name": "compare_npm_packages",
+          "title": "Compare npm packages by downloads",
+          "description": "Compare npm download counts and relative share across 2 to 10 packages (automatically handles scoped @org/pkg packages)."
+        },
+        {
+          "name": "get_npm_version_downloads",
+          "title": "Get npm per-version download breakdown",
+          "description": "Retrieve last-week npm download counts per published version alongside major-version adoption percentages."
+        },
+        {
+          "name": "analyze_npm_growth_momentum",
+          "title": "Analyze npm download growth momentum",
+          "description": "Compare a package recent N-day download volume against the immediately preceding N-day window to detect acceleration or deceleration."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "ncbi-clinvar-genetics-mcp",
+      "topic": "NCBI ClinVar genetic variants, clinical significance, conditions, and review status",
+      "name": "NCBI ClinVar Genetics",
+      "tagline": "Live NCBI ClinVar clinical significance lookup for human genetic variants, pathogenic gene mutations, dbSNP rsIDs, and disease links.",
+      "knows": [
+        "NCBI ClinVar variant clinical significance",
+        "Pathogenic and likely pathogenic gene mutations",
+        "dbSNP rsID to ClinVar interpretation mapping",
+        "Hereditary disease and syndrome variant associations",
+        "Germline review status and molecular consequences"
+      ],
+      "sources": "Official public APIs at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/, https://www.ncbi.nlm.nih.gov/clinvar/, read live at call time. No key.",
+      "hosted_url": "https://ncbi-clinvar-genetics-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ncbi-clinvar-genetics-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Look up ClinVar variation 17661 and summarize its clinical significance and linked conditions.",
+        "Find pathogenic BRCA1 variants reviewed in ClinVar.",
+        "Check ClinVar clinical interpretations for dbSNP rs28897672."
+      ],
+      "tools": [
+        {
+          "name": "search_clinvar_variants",
+          "title": "Search ClinVar genetic variants",
+          "description": "Search NCBI ClinVar for human genetic variants by gene symbol, clinical significance, or keyword query and return structured clinical summaries."
+        },
+        {
+          "name": "get_variant_summary",
+          "title": "Get ClinVar variant summary",
+          "description": "Look up detailed NCBI ClinVar clinical significance, review status, molecular consequences, and linked conditions for one or more variation IDs or VCV accessions."
+        },
+        {
+          "name": "search_pathogenic_gene_variants",
+          "title": "Search pathogenic variants by gene",
+          "description": "Find pathogenic and likely pathogenic ClinVar variants for a specific human gene symbol for clinical genetics and oncology triage."
+        },
+        {
+          "name": "search_variants_by_condition",
+          "title": "Search ClinVar variants by disease or condition",
+          "description": "Search NCBI ClinVar genetic variants associated with a specific disease, hereditary syndrome, or phenotype."
+        },
+        {
+          "name": "lookup_rsid_clinvar",
+          "title": "Look up dbSNP rsID in ClinVar",
+          "description": "Look up NCBI ClinVar clinical significance, review status, and associated traits for a dbSNP rsID."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "ror-research-organizations-mcp",
+      "topic": "ROR research organization identifiers, affiliations, countries, and institutional metadata",
+      "name": "ROR Research Organizations",
+      "tagline": "Live Research Organization Registry (ROR v2) lookup for persistent university, funder, hospital, and laboratory identifiers.",
+      "knows": [
+        "ROR v2 persistent organization identifiers",
+        "Raw academic affiliation string matching",
+        "Global research funding agencies and grant bodies",
+        "Crosswalks to FundRef, ISNI, and Wikidata IDs",
+        "Parent and child institutional relationships"
+      ],
+      "sources": "Official public APIs at https://api.ror.org/v2/organizations, https://ror.org/, read live at call time. No key.",
+      "hosted_url": "https://ror-research-organizations-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ror-research-organizations-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Look up ROR ID 00f54p054 and list its aliases, FundRef ID, and child labs.",
+        "Match the affiliation string Department of Physics, ETH Zurich, Switzerland to a ROR ID.",
+        "List research funders in Germany registered in ROR v2."
+      ],
+      "tools": [
+        {
+          "name": "search_research_organizations",
+          "title": "Search ROR research organizations",
+          "description": "Search the live Research Organization Registry (ROR v2) by university, lab, company, or funder name with optional ISO-2 country and type filters."
+        },
+        {
+          "name": "get_organization_by_ror_id",
+          "title": "Get organization by ROR ID",
+          "description": "Retrieve full ROR v2 metadata, aliases, FundRef/ISNI/Wikidata external IDs, locations, and organizational relationships for a ROR ID."
+        },
+        {
+          "name": "match_affiliation_string",
+          "title": "Match raw affiliation string to ROR ID",
+          "description": "Resolve a raw author or grant affiliation string (e.g. \"Department of Physics, ETH Zurich, Switzerland\") to canonical ROR IDs with match scores."
+        },
+        {
+          "name": "search_research_funders",
+          "title": "Search ROR research funders",
+          "description": "Find research funding organizations and grant agencies in ROR v2, optionally filtered by keyword and ISO-2 country code."
+        },
+        {
+          "name": "search_organizations_by_country",
+          "title": "Search ROR organizations by country",
+          "description": "List ROR v2 research organizations located in a specific ISO 3166-1 alpha-2 country code, with optional organization type or keyword filter."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "github-repo-health-metrics-mcp",
+      "topic": "GitHub public repository health metrics, stars, forks, open issues, and release cadence",
+      "name": "GitHub Repo Health Metrics",
+      "tagline": "Live public GitHub repository health metrics, stars, forks, SPDX licenses, open issues, language share, and release cadence.",
+      "knows": [
+        "Public GitHub repository stars, forks, and open issues",
+        "SPDX license and archive status checks",
+        "GitHub release cadence and latest release assets",
+        "Programming language byte and percentage breakdown",
+        "Side-by-side open-source repository health comparison"
+      ],
+      "sources": "Official public APIs at https://api.github.com/repos/, https://api.github.com/search/repositories, read live at call time. No key.",
+      "hosted_url": "https://github-repo-health-metrics-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/github-repo-health-metrics-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check repository health metrics and license for modelcontextprotocol/servers.",
+        "Compare stars, forks, open issues, and last push across nodejs/node and denoland/deno.",
+        "Show the latest release and language breakdown for cloudflare/workers-sdk."
+      ],
+      "tools": [
+        {
+          "name": "get_repo_health",
+          "title": "Get GitHub repository health metrics",
+          "description": "Retrieve public GitHub repository health metrics including stars, forks, open issues, SPDX license, archive status, topics, and last push timestamp."
+        },
+        {
+          "name": "search_github_repositories",
+          "title": "Search public GitHub repositories",
+          "description": "Search public GitHub repositories by keyword, programming language, or topic for open-source discovery and due diligence."
+        },
+        {
+          "name": "get_repo_latest_release",
+          "title": "Get GitHub repository releases",
+          "description": "Fetch the latest and recent published GitHub releases for a public repository to inspect release cadence, tags, and asset counts."
+        },
+        {
+          "name": "get_repo_languages",
+          "title": "Get GitHub repository language breakdown",
+          "description": "Retrieve the programming language byte breakdown and percentage share for a public GitHub repository."
+        },
+        {
+          "name": "compare_repo_health",
+          "title": "Compare health across GitHub repositories",
+          "description": "Compare stars, forks, open issues, SPDX license, archive state, and push activity across 2 to 5 public GitHub repositories."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "nhtsa-vehicle-safety-ratings-mcp",
+      "topic": "NHTSA NCAP vehicle safety ratings, crash test stars, recalls, and complaints",
+      "name": "NHTSA Vehicle Safety Ratings",
+      "tagline": "Live NHTSA 5-Star crash safety ratings, rollover scores, crash-avoidance tech, complaints, and recalls by year, make, and model.",
+      "knows": [
+        "NHTSA 5-Star overall, front, and side crash ratings",
+        "Vehicle rollover resistance and tip test results",
+        "Crash-avoidance safety features (ESC, FCW, LDW)",
+        "VehicleId trim and drivetrain lookup by year, make, and model",
+        "NHTSA recall, complaint, and investigation counts"
+      ],
+      "sources": "Official public APIs at https://api.nhtsa.gov/SafetyRatings/, https://www.nhtsa.gov/ratings, read live at call time. No key.",
+      "hosted_url": "https://nhtsa-vehicle-safety-ratings-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nhtsa-vehicle-safety-ratings-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Get the NHTSA 5-Star crash safety rating for the 2024 Toyota Camry.",
+        "List all NHTSA-rated Honda models for model year 2024.",
+        "Look up crash scores, recalls, and complaints for NHTSA VehicleId 19427."
+      ],
+      "tools": [
+        {
+          "name": "list_safety_model_years",
+          "title": "List NHTSA safety rating model years",
+          "description": "List all available vehicle model years in the live NHTSA 5-Star Safety Ratings database."
+        },
+        {
+          "name": "list_makes_for_year",
+          "title": "List vehicle makes for model year",
+          "description": "List all vehicle manufacturers (makes) with NHTSA 5-Star crash safety ratings for a given model year."
+        },
+        {
+          "name": "list_models_for_make_year",
+          "title": "List rated vehicle models for make and year",
+          "description": "List all NHTSA-rated vehicle models for a given model year and manufacturer."
+        },
+        {
+          "name": "find_vehicle_variants",
+          "title": "Find NHTSA vehicle trims and VehicleIds",
+          "description": "Look up NHTSA VehicleId trims and drivetrain configurations (AWD, FWD, 4DR, etc.) for a model year, make, and model."
+        },
+        {
+          "name": "get_vehicle_safety_rating",
+          "title": "Get NHTSA 5-Star crash safety rating",
+          "description": "Retrieve full NHTSA 5-Star crash safety ratings (overall, front, side, rollover), crash-avoidance tech, recall count, and complaint count by VehicleId or by model_year + make + model."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "faa-nas-airspace-status-mcp",
+      "topic": "FAA National Airspace System airport delays, ground stops, and airspace advisories",
+      "name": "FAA NAS Airspace Status",
+      "tagline": "Live FAA National Airspace System ground stops, ground delay programs, arrival/departure delays, and airport closures.",
+      "knows": [
+        "Live FAA National Airspace System status snapshots",
+        "Active US airport closures and NOTAM reopen schedules",
+        "FAA Ground Stop programs and Ground Delay Programs (GDPs)",
+        "Arrival and departure delay durations and trends",
+        "Airport-specific operational status by 3-letter FAA/IATA code"
+      ],
+      "sources": "Official public APIs at https://nasstatus.faa.gov/api/airport-status-information, https://nasstatus.faa.gov/, read live at call time. No key.",
+      "hosted_url": "https://faa-nas-airspace-status-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/faa-nas-airspace-status-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Summarize current FAA National Airspace System delays, ground stops, and closures.",
+        "Check live FAA airspace status for LAX, JFK, and LGA.",
+        "List all active FAA airport closures with scheduled reopen times."
+      ],
+      "tools": [
+        {
+          "name": "get_nas_status_summary",
+          "title": "Get live FAA NAS airspace summary",
+          "description": "Fetch the live FAA National Airspace System status snapshot with update time, affected airport codes, and counts of active ground stops, GDPs, delays, and closures."
+        },
+        {
+          "name": "get_airport_closures",
+          "title": "Get active FAA airport closures",
+          "description": "List all active FAA airport closures across the National Airspace System, optionally filtered to a single 3-letter airport code."
+        },
+        {
+          "name": "get_ground_stops_and_delays",
+          "title": "Get active FAA ground stops and GDPs",
+          "description": "List all currently active FAA Ground Stop programs and Ground Delay Programs (GDPs) with reasons, end times, and average/max delay minutes."
+        },
+        {
+          "name": "get_arrival_departure_delays",
+          "title": "Get active FAA arrival and departure delays",
+          "description": "List active FAA arrival and departure delay advisories across US airports with minimum/maximum delay durations and trends."
+        },
+        {
+          "name": "check_airport_status",
+          "title": "Check live FAA status for an airport",
+          "description": "Check whether a specific US airport (e.g. JFK, LAX, ORD, ATL, SFO) currently has any active FAA ground stop, ground delay, arrival/departure delay, or closure."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "mempool-bitcoin-network-mcp",
+      "topic": "Mempool Bitcoin network fee estimates, mempool backlog, blocks, and difficulty adjustments",
+      "name": "Mempool Bitcoin Network",
+      "tagline": "Live Bitcoin mempool fee estimates, block height, network congestion, mining hashrate, and difficulty adjustment.",
+      "knows": [
+        "Bitcoin",
+        "Mempool",
+        "Transaction Fees",
+        "Mining Hashrate",
+        "Difficulty Adjustment"
+      ],
+      "sources": "Official public API at https://mempool.space/api/, read live at call time. No key.",
+      "hosted_url": "https://mempool-bitcoin-network-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/mempool-bitcoin-network-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "What are the current fastest and economy Bitcoin transaction fee rates in sat/vB?",
+        "Check Bitcoin mempool congestion and estimate when the next difficulty adjustment will occur."
+      ],
+      "tools": [
+        {
+          "name": "get_bitcoin_fee_estimates",
+          "title": "Get Bitcoin fee estimates",
+          "description": "Retrieve live recommended Bitcoin transaction fee rates (fastest, 30m, 1h, economy, minimum sat/vB) and estimated fee in satoshis."
+        },
+        {
+          "name": "get_mempool_congestion",
+          "title": "Get Bitcoin mempool congestion",
+          "description": "Retrieve live Bitcoin mempool backlog metrics including unconfirmed tx count, vMB size, total pending BTC fees, congestion tier, and tip block height."
+        },
+        {
+          "name": "get_difficulty_adjustment",
+          "title": "Get Bitcoin difficulty adjustment",
+          "description": "Track current Bitcoin mining difficulty adjustment progress, estimated percentage change, remaining blocks, and next retarget height."
+        },
+        {
+          "name": "get_mining_hashrate_stats",
+          "title": "Get Bitcoin mining hashrate stats",
+          "description": "Fetch Bitcoin network hashrate trend in EH/s, current mining difficulty, and latest block tip height for a chosen window."
+        },
+        {
+          "name": "get_recent_blocks",
+          "title": "Get recent Bitcoin blocks",
+          "description": "List the latest confirmed Bitcoin blocks with block height, hash, timestamp, tx count, mining pool, and fee statistics."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "coingecko-crypto-spot-mcp",
+      "topic": "CoinGecko live crypto spot prices, market caps, 24h volume, and trending coins",
+      "name": "CoinGecko Crypto Spot",
+      "tagline": "Live cryptocurrency spot prices, 24h market cap and volume, trending coins, and global market statistics.",
+      "knows": [
+        "Cryptocurrency",
+        "Spot Prices",
+        "Market Cap",
+        "Trading Volume",
+        "BTC Dominance"
+      ],
+      "sources": "Official public APIs at https://api.coingecko.com/api/v3/, https://api.coinpaprika.com/v1/, read live at call time. No key.",
+      "hosted_url": "https://coingecko-crypto-spot-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/coingecko-crypto-spot-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Get live USD spot prices, 24h volume, and 24h change for bitcoin, ethereum, and solana.",
+        "Show global crypto market capitalization, BTC dominance, and today's top trending coins."
+      ],
+      "tools": [
+        {
+          "name": "get_crypto_spot_prices",
+          "title": "Get crypto spot prices",
+          "description": "Retrieve live spot prices, 24h market cap, 24h volume, and 24h change for comma-separated CoinGecko coin IDs in a target currency."
+        },
+        {
+          "name": "get_top_crypto_markets",
+          "title": "Get top crypto markets",
+          "description": "List the largest cryptocurrencies by market cap with live spot price, 24h high/low, trading volume, and 24h percentage change."
+        },
+        {
+          "name": "get_trending_coins",
+          "title": "Get trending crypto coins",
+          "description": "Fetch the top trending cryptocurrencies on CoinGecko with symbol, market cap rank, and USD price change."
+        },
+        {
+          "name": "get_global_crypto_market",
+          "title": "Get global crypto market stats",
+          "description": "Retrieve aggregate global cryptocurrency market capitalization, 24h trading volume, BTC/ETH dominance, and 24h market cap change."
+        },
+        {
+          "name": "search_crypto_assets",
+          "title": "Search crypto assets",
+          "description": "Search CoinGecko for cryptocurrency IDs, names, symbols, and market cap ranks by keyword or ticker."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "open-meteo-air-quality-aqi-mcp",
+      "topic": "Open-Meteo live air quality index, PM2.5, PM10, ozone, pollen, and UV forecasts",
+      "name": "Open-Meteo Air Quality AQI",
+      "tagline": "Real-time US and European AQI, PM2.5, PM10, NO2, ozone, pollen, and UV index forecasts worldwide.",
+      "knows": [
+        "Air Quality Index",
+        "PM2.5",
+        "Ozone",
+        "Pollen Forecast",
+        "UV Exposure"
+      ],
+      "sources": "Official public API at https://air-quality-api.open-meteo.com/v1/air-quality, read live at call time. No key.",
+      "hosted_url": "https://open-meteo-air-quality-aqi-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/open-meteo-air-quality-aqi-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check current US AQI, PM2.5, and ozone levels for San Francisco (37.7749, -122.4194).",
+        "Assess 24-hour outdoor air quality and UV safety risk for a field crew in Los Angeles."
+      ],
+      "tools": [
+        {
+          "name": "get_current_air_quality",
+          "title": "Get current air quality",
+          "description": "Retrieve live US AQI, European AQI, EPA health category, PM2.5, PM10, NO2, SO2, CO, ozone, and UV index for a latitude and longitude."
+        },
+        {
+          "name": "get_aqi_hourly_forecast",
+          "title": "Get hourly AQI forecast",
+          "description": "Retrieve 1 to 5 days of hourly US/EU AQI, PM2.5, PM10, and ozone forecasts with peak AQI timestamp."
+        },
+        {
+          "name": "get_pollen_allergy_forecast",
+          "title": "Get pollen allergy forecast",
+          "description": "Fetch peak alder, birch, grass, mugwort, olive, and ragweed pollen grains/m3 and allergy risk tier."
+        },
+        {
+          "name": "get_uv_exposure_forecast",
+          "title": "Get UV exposure forecast",
+          "description": "Forecast peak UV index and clear-sky UV index over 1 to 5 days with sun-safety risk rating."
+        },
+        {
+          "name": "assess_outdoor_air_safety",
+          "title": "Assess outdoor air safety",
+          "description": "Combine current and 24-hour peak US AQI, PM2.5, ozone, and UV index into an operational outdoor safety rating."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "usgs-water-streamflow-mcp",
+      "topic": "USGS live river streamflow, gage height, water temperature, and site lookups",
+      "name": "USGS Water Streamflow",
+      "tagline": "Real-time USGS river gauge streamflow discharge, gauge height, and water temperature across the United States.",
+      "knows": [
+        "USGS Water Services",
+        "Streamflow Discharge",
+        "Gauge Height",
+        "Hydrology",
+        "Flood Monitoring"
+      ],
+      "sources": "Official public API at https://waterservices.usgs.gov/nwis/iv/, read live at call time. No key.",
+      "hosted_url": "https://usgs-water-streamflow-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/usgs-water-streamflow-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Get live streamflow discharge and gauge height for Potomac River at Little Falls (site 01646500).",
+        "Find the highest-flow active USGS river gauges in Maryland right now."
+      ],
+      "tools": [
+        {
+          "name": "get_gauge_realtime_readings",
+          "title": "Get USGS gauge realtime readings",
+          "description": "Retrieve live USGS river gauge streamflow discharge (cfs), gauge height (ft), and water temperature (C) for one or more USGS site IDs."
+        },
+        {
+          "name": "search_state_streamflow_gauges",
+          "title": "Search state USGS streamflow gauges",
+          "description": "Find active USGS river gauges in a 2-letter US state ranked by live streamflow discharge volume."
+        },
+        {
+          "name": "get_streamflow_history",
+          "title": "Get USGS streamflow history",
+          "description": "Fetch recent instantaneous streamflow discharge history for a USGS site ID with min, max, mean, and rising/falling/steady trend."
+        },
+        {
+          "name": "find_gauges_in_bbox",
+          "title": "Find USGS gauges in bounding box",
+          "description": "Discover active USGS streamflow and stage gauges inside a geographic bounding box (max 5 degree span)."
+        },
+        {
+          "name": "compare_river_gauges",
+          "title": "Compare USGS river gauges",
+          "description": "Compare live discharge, gauge height, and water temperature across 2 to 10 USGS river gauges ranked by flow."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    {
+      "repo": "world-time-iana-zones-mcp",
+      "topic": "World Time IANA time zones, UTC offsets, daylight saving rules, and cross-zone conversions",
+      "name": "World Time IANA Zones",
+      "tagline": "Live IANA timezone lookups, cross-zone conversions, DST schedules, and global business-hour coordination.",
+      "knows": [
+        "IANA Timezones",
+        "Timezone Conversion",
+        "Daylight Saving Time",
+        "Global Scheduling"
+      ],
+      "sources": "Official public APIs at https://timeapi.io/api/time/, https://timeapi.io/api/conversion/, read live at call time. No key.",
+      "hosted_url": "https://world-time-iana-zones-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/world-time-iana-zones-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Convert 2026-12-04 09:00:00 from America/New_York to Asia/Tokyo and Europe/London.",
+        "Find overlapping 09:00 to 17:00 business hours across America/New_York and Europe/London."
+      ],
+      "tools": [
+        {
+          "name": "get_current_time_in_zone",
+          "title": "Get current time in IANA zone",
+          "description": "Retrieve live local date, time, day of week, UTC offset, and DST status for any valid IANA timezone."
+        },
+        {
+          "name": "convert_timezone",
+          "title": "Convert time between IANA zones",
+          "description": "Convert a local date and time from one IANA timezone to another with exact UTC offsets and DST handling."
+        },
+        {
+          "name": "get_timezone_dst_schedule",
+          "title": "Get IANA timezone DST schedule",
+          "description": "Retrieve standard UTC offset, current UTC offset, active DST flag, and daylight saving transition dates for an IANA timezone."
+        },
+        {
+          "name": "find_global_meeting_windows",
+          "title": "Find global business-hour overlap",
+          "description": "Compute overlapping business hours across 2 to 6 IANA timezones on a given date for global operations and scheduling."
+        },
+        {
+          "name": "list_iana_timezones",
+          "title": "List IANA timezones",
+          "description": "Search and list valid IANA timezone identifiers filtered by region or city keyword."
+        }
+      ],
+      "tools_checked": "2026-12-04",
+      "added": "2026-12-04"
     }
   ]
 }
