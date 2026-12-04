@@ -49,7 +49,35 @@ const jsonLd = [
     <div class="wrap pb-8 pt-12 sm:pt-16">
       <h1 class="display max-w-4xl">Free live-data MCP servers. <span class="mark">Paste a URL.</span></h1>
       <p class="lead mt-5 max-w-2xl">{list.length} servers, {tools} tools. Each one reads data a model can't know from training: today's prices, this week's levels, rules passed after the cutoff, exact calendar math. No token, no account.</p>
-      <p class="mt-4 text-[.95rem]"><span class="muted">Built an MCP server? </span><a href="/developers/submit/" class="link font-semibold">List it on McpStamp ($15 once)</a> <span class="text-faint">·</span> <a href="/developers/submit/#tiers" class="link">Book a Spotlight slot ($149/mo)</a></p>
+
+      <div class="mt-7 grid gap-4 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]" data-cro="s1211-free-hero-strip">
+        <div class="card flex flex-col justify-between gap-4 p-5 sm:p-6" data-cro="s1211-free-one-click-connect">
+          <div>
+            <span class="eyebrow">One-click connect</span>
+            <h2 class="mt-2 font-display text-[1.2rem] font-bold leading-snug">Connect hosted MCP tools in one URL</h2>
+            <p class="muted mt-1.5 text-[.93rem]">Paste the universal connect endpoint into Claude, Cursor, or VS Code to wire live tools fast. No token and no account required.</p>
+          </div>
+          <div class="space-y-3">
+            <CopyCode code="https://mcp.zovo.one/mcp/connect" label="Streamable HTTP connect URL" cta="copy_connect_url" slot="free_servers_hero" />
+            <div class="flex flex-wrap items-center gap-3">
+              <a href="https://mcp.zovo.one/mcp/connect" rel="noopener" class="btn btn-primary" data-cta="one_click_connect" data-cta-slot="free_servers_hero">Open one-click connect</a>
+              <a href="#how-to-connect" class="link text-[.92rem]">Setup steps</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card flex flex-col justify-between gap-4 border-2 border-stamp bg-surface-2 p-5 sm:p-6" data-cro="s1211-free-submit-cta">
+          <div>
+            <span class="eyebrow">Directory listing</span>
+            <h2 class="mt-2 font-display text-[1.2rem] font-bold leading-snug">List your MCP server for $15</h2>
+            <p class="muted mt-1.5 text-[.93rem]">Built an MCP server? Put your endpoint in front of developers using Claude, Cursor, and enterprise agents. Pay $15 once for a permanent listing, or reserve a $49/mo Featured slot or $149/mo Spotlight.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="/developers/submit/" class="btn btn-primary" data-cta="submit_listing" data-cta-slot="free_servers_hero">List your MCP server for $15</a>
+            <a href="/developers/submit/#tiers" class="link text-[.92rem]">Book a Spotlight slot ($149/mo)</a>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -66,7 +94,7 @@ const jsonLd = [
     <FreeServerList headingLevel="h2" />
   </section>
 
-  <section class="wrap py-12">
+  <section id="how-to-connect" class="wrap py-12">
     <div class="grid gap-8 border-y border-line py-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:gap-12">
       <div>
         <span class="eyebrow">How to connect</span>
@@ -81,7 +109,7 @@ const jsonLd = [
     <p class="muted max-w-3xl">All servers are open source on GitHub and listed in the official MCP Registry. For invoices, quotes, PDFs and other back-office files, see the <a href="/servers/" class="link">{brand.name} servers</a>. Shipping your own MCP server to Claude, ChatGPT, or Gemini? See our <a href="/services/" class="link">Readiness Audit and Store Launch services</a>.</p>
   </section>
   <section class="wrap pb-10" aria-labelledby="fs-faq-h">
-    <h2 id="fs-faq-h" class="text-xl font-bold">Frequently asked questions</h2>
+    <h2 id="fs-faq-h" class="text-xl font-bold">Common questions</h2>
     <dl class="mt-4 grid gap-4 max-w-3xl">
       {freeFaq.map((f) => (
         <div class="border-b border-line pb-4">
