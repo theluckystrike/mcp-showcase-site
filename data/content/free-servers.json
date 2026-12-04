@@ -3361,7 +3361,7 @@
         "Federal agency budget comparisons, top prime contractor and grantee rankings, and 6-digit NAICS sector spending totals for GovCon market sizing."
       ],
       "sources": "Official USAspending.gov API v2 on api.usaspending.gov, served live over an E2B Node 22 sandbox endpoint at call time. No key.",
-      "hosted_url": "https://3000-iu3xc6ch261ss8tm2gp0r.e2b.app/mcp",
+      "hosted_url": "https://3000-ic9zwcls7ejqj0qpp7usi.e2b.app/mcp",
       "repo_url": "https://github.com/theluckystrike/usaspending-federal-contracts-grants-mcp",
       "npm": null,
       "tools_checked": "2026-12-02",
@@ -8701,7 +8701,7 @@
         "MedWatch MDR event descriptions and manufacturer evaluation narratives"
       ],
       "sources": "Official public API at https://api.fda.gov/device/event.json, read live at call time. No key.",
-      "hosted_url": "https://openfda-device-events-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/openfda-device-events-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/openfda-device-events-mcp",
       "npm": null,
       "money_site": null,
@@ -8752,7 +8752,7 @@
         "Recalling firm, status, and state-level enforcement statistics"
       ],
       "sources": "Official public API at https://api.fda.gov/food/enforcement.json, read live at call time. No key.",
-      "hosted_url": "https://openfda-food-recalls-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/openfda-food-recalls-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/openfda-food-recalls-mcp",
       "npm": null,
       "money_site": null,
@@ -8803,7 +8803,7 @@
         "Veterinary brand, active ingredient, manufacturer, and route statistics"
       ],
       "sources": "Official public API at https://api.fda.gov/animalandveterinary/event.json, read live at call time. No key.",
-      "hosted_url": "https://openfda-veterinary-events-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/openfda-veterinary-events-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/openfda-veterinary-events-mcp",
       "npm": null,
       "money_site": null,
@@ -8854,7 +8854,7 @@
         "Simple somatic mutations (SSMs) with amino acid changes, COSMIC IDs, and VEP impact"
       ],
       "sources": "Official public API at https://api.gdc.cancer.gov/, read live at call time. No key.",
-      "hosted_url": "https://nci-gdc-cancer-genomics-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/nci-gdc-cancer-genomics-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/nci-gdc-cancer-genomics-mcp",
       "npm": null,
       "money_site": null,
@@ -8905,7 +8905,7 @@
         "Ontology catalog discovery, release versions, and term counts"
       ],
       "sources": "Official public API at https://www.ebi.ac.uk/ols4/api/, read live at call time. No key.",
-      "hosted_url": "https://ebi-ols-biomedical-ontologies-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/ebi-ols-biomedical-ontologies-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/ebi-ols-biomedical-ontologies-mcp",
       "npm": null,
       "money_site": null,
@@ -8957,7 +8957,7 @@
         "PDB 3D structures"
       ],
       "sources": "Official public API at https://www.ebi.ac.uk/interpro/api/, read live at call time. No key.",
-      "hosted_url": "https://ebi-interpro-protein-domains-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/ebi-interpro-protein-domains-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/ebi-interpro-protein-domains-mcp",
       "npm": null,
       "money_site": null,
@@ -9009,7 +9009,7 @@
         "molecular participants"
       ],
       "sources": "Official public API at https://reactome.org/ContentService/, read live at call time. No key.",
-      "hosted_url": "https://reactome-biological-pathways-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/reactome-biological-pathways-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/reactome-biological-pathways-mcp",
       "npm": null,
       "money_site": null,
@@ -9061,7 +9061,7 @@
         "Gene Ontology annotations"
       ],
       "sources": "Official public API at https://mygene.info/v3/, read live at call time. No key.",
-      "hosted_url": "https://mygene-human-genomics-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/mygene-human-genomics-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/mygene-human-genomics-mcp",
       "npm": null,
       "money_site": null,
@@ -9113,7 +9113,7 @@
         "gnomAD allele frequencies"
       ],
       "sources": "Official public API at https://myvariant.info/v1/, read live at call time. No key.",
-      "hosted_url": "https://myvariant-genomic-variants-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/myvariant-genomic-variants-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/myvariant-genomic-variants-mcp",
       "npm": null,
       "money_site": null,
@@ -9165,7 +9165,7 @@
         "PubChem Lipinski properties"
       ],
       "sources": "Official public API at https://mychem.info/v1/, read live at call time. No key.",
-      "hosted_url": "https://mychem-drug-compounds-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/mychem-drug-compounds-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/mychem-drug-compounds-mcp",
       "npm": null,
       "money_site": null,
@@ -9217,7 +9217,7 @@
         "AWS ip-ranges.json syncToken and publication freshness tracking"
       ],
       "sources": "Official public API at https://ip-ranges.amazonaws.com/ip-ranges.json, read live at call time. No key.",
-      "hosted_url": "https://aws-ip-ranges-cloud-security-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/aws-ip-ranges-cloud-security-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/aws-ip-ranges-cloud-security-mcp",
       "npm": null,
       "money_site": null,
@@ -9269,7 +9269,7 @@
         "Google Cloud cloud.json syncToken and creation timestamp monitoring"
       ],
       "sources": "Official public API at https://www.gstatic.com/ipranges/cloud.json, read live at call time. No key.",
-      "hosted_url": "https://gcp-cloud-ip-ranges-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/gcp-cloud-ip-ranges-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/gcp-cloud-ip-ranges-mcp",
       "npm": null,
       "money_site": null,
@@ -9321,7 +9321,7 @@
         "Upcoming, active, and recent GitHub scheduled maintenance windows"
       ],
       "sources": "Official public API at https://www.githubstatus.com/api/v2/, read live at call time. No key.",
-      "hosted_url": "https://github-platform-status-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/github-platform-status-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/github-platform-status-mcp",
       "npm": null,
       "money_site": null,
@@ -9373,7 +9373,7 @@
         "Upcoming and in-progress Cloudflare datacenter scheduled maintenance windows"
       ],
       "sources": "Official public API at https://www.cloudflarestatus.com/api/v2/, read live at call time. No key.",
-      "hosted_url": "https://cloudflare-network-status-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/cloudflare-network-status-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/cloudflare-network-status-mcp",
       "npm": null,
       "money_site": null,
@@ -9425,7 +9425,7 @@
         "Live statuspage freshness timestamps and degraded component diagnostics"
       ],
       "sources": "Official public APIs at https://status.openai.com/api/v2/, https://status.anthropic.com/api/v2/, https://www.vercel-status.com/api/v2/, read live at call time. No key.",
-      "hosted_url": "https://ai-cloud-status-monitor-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/ai-cloud-status-monitor-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/ai-cloud-status-monitor-mcp",
       "npm": null,
       "money_site": null,
@@ -9477,7 +9477,7 @@
         "Scheduled maintenance windows across core DevOps platforms"
       ],
       "sources": "Official public APIs at https://status.npmjs.org/api/v2/, https://status.python.org/api/v2/, https://jira-software.status.atlassian.com/api/v2/, read live at call time. No key.",
-      "hosted_url": "https://devops-registry-status-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/devops-registry-status-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/devops-registry-status-mcp",
       "npm": null,
       "money_site": null,
@@ -9529,7 +9529,7 @@
         "Side-by-side spot price comparison across up to 6 pairs"
       ],
       "sources": "Official public API at https://api.coinbase.com/v2/, read live at call time. No key.",
-      "hosted_url": "https://coinbase-spot-exchange-rates-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/coinbase-spot-exchange-rates-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/coinbase-spot-exchange-rates-mcp",
       "npm": null,
       "money_site": null,
@@ -9581,7 +9581,7 @@
         "Recent executed market and limit trades with buy/sell side"
       ],
       "sources": "Official public API at https://api.kraken.com/0/public/, read live at call time. No key.",
-      "hosted_url": "https://kraken-crypto-orderbook-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/kraken-crypto-orderbook-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/kraken-crypto-orderbook-mcp",
       "npm": null,
       "money_site": null,
@@ -9633,7 +9633,7 @@
         "Full Bitcoin transaction vsize, fee rate, inputs, and output breakdown"
       ],
       "sources": "Official public API at https://blockstream.info/api/, read live at call time. No key.",
-      "hosted_url": "https://blockstream-bitcoin-explorer-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/blockstream-bitcoin-explorer-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/blockstream-bitcoin-explorer-mcp",
       "npm": null,
       "money_site": null,
@@ -9685,7 +9685,7 @@
         "Side-by-side multi-currency payout comparison for treasury and billing"
       ],
       "sources": "Official public API at https://open.er-api.com/v6/latest/, read live at call time. No key.",
-      "hosted_url": "https://open-fx-exchange-rates-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/open-fx-exchange-rates-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/open-fx-exchange-rates-mcp",
       "npm": null,
       "money_site": null,
@@ -9737,7 +9737,7 @@
         "Precipitation History"
       ],
       "sources": "Official public API at https://archive-api.open-meteo.com/v1/archive, read live at call time. No key.",
-      "hosted_url": "https://open-meteo-historical-climate-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/open-meteo-historical-climate-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/open-meteo-historical-climate-mcp",
       "npm": null,
       "money_site": null,
@@ -9788,7 +9788,7 @@
         "Energy Meteorology"
       ],
       "sources": "Official public API at https://ensemble-api.open-meteo.com/v1/ensemble, read live at call time. No key.",
-      "hosted_url": "https://open-meteo-ensemble-forecast-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/open-meteo-ensemble-forecast-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/open-meteo-ensemble-forecast-mcp",
       "npm": null,
       "money_site": null,
@@ -9839,7 +9839,7 @@
         "Spaceflight Schedules"
       ],
       "sources": "Official public APIs at https://ll.thespacedevs.com/2.2.0/, https://lldev.thespacedevs.com/2.2.0/, read live at call time. No key.",
-      "hosted_url": "https://launch-library-spaceflight-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/launch-library-spaceflight-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/launch-library-spaceflight-mcp",
       "npm": null,
       "money_site": null,
@@ -9890,7 +9890,7 @@
         "Featured Content"
       ],
       "sources": "Official public APIs at https://en.wikipedia.org/api/rest_v1/, https://en.wikipedia.org/w/rest.php/v1/, read live at call time. No key.",
-      "hosted_url": "https://wikipedia-rest-knowledge-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/wikipedia-rest-knowledge-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/wikipedia-rest-knowledge-mcp",
       "npm": null,
       "money_site": null,
@@ -9941,7 +9941,7 @@
         "Lexical Analysis"
       ],
       "sources": "Official public API at https://api.dictionaryapi.dev/api/v2/entries/en/, read live at call time. No key.",
-      "hosted_url": "https://dictionary-lexicon-definitions-mcp.lipmichal.workers.dev/mcp",
+      "hosted_url": "https://mcp-cluster-9.lipmichal.workers.dev/dictionary-lexicon-definitions-mcp/mcp",
       "repo_url": "https://github.com/theluckystrike/dictionary-lexicon-definitions-mcp",
       "npm": null,
       "money_site": null,
