@@ -14,3 +14,6 @@
 # window (2,934) has a live report; those 404s came from 13 Nov 10:00 to 14:59 UTC only. List in mcp-servers/data/s1118/site/.
 /r/your-server/          /r/                       301
 /r/github/               /r/                       301
+# Plug live /buy/* 404 checkout leak (44+ weekly GA4 visits on /buy/bundle, /buy/bank-statement, etc.)
+/buy                     https://mcp.zovo.one/pricing        302
+/buy/*                   https://mcp.zovo.one/buy/:splat     302

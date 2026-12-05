@@ -3361,7 +3361,7 @@
         "Federal agency budget comparisons, top prime contractor and grantee rankings, and 6-digit NAICS sector spending totals for GovCon market sizing."
       ],
       "sources": "Official USAspending.gov API v2 on api.usaspending.gov, served live over an E2B Node 22 sandbox endpoint at call time. No key.",
-      "hosted_url": "https://3000-ic9zwcls7ejqj0qpp7usi.e2b.app/mcp",
+      "hosted_url": "https://3000-ide7mymrfx1pewoyof128.e2b.app/mcp",
       "repo_url": "https://github.com/theluckystrike/usaspending-federal-contracts-grants-mcp",
       "npm": null,
       "tools_checked": "2026-12-02",
