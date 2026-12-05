@@ -11268,6 +11268,1276 @@
       ],
       "tools_checked": "2026-12-04",
       "added": "2026-12-04"
+    },
+    {
+      "repo": "openfda-drug-enforcement-mcp",
+      "topic": "OpenFDA Drug Enforcement",
+      "name": "OpenFDA Drug Enforcement",
+      "tagline": "Live FDA drug recall enforcement reports, Class I/II/III hazard classifications, recalling firms, and distribution patterns.",
+      "knows": [
+        "FDA drug recall enforcement reports and recall initiation timelines",
+        "Class I, Class II, and Class III hazard classifications and recall statuses",
+        "Recalling firm histories, distribution patterns, lot codes, and NDC links",
+        "Enforcement volume aggregations by firm, hazard class, state, and status"
+      ],
+      "sources": "Official public API at https://api.fda.gov/drug/enforcement.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-drug-enforcement-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-drug-enforcement-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Search ongoing FDA Class I drug recalls involving sterility or contamination",
+        "Aggregate FDA drug recall enforcement counts by hazard classification"
+      ],
+      "tools": [
+        {
+          "name": "search_drug_recalls",
+          "title": "Search FDA drug recall enforcement reports",
+          "description": "Search OpenFDA drug recall enforcement reports by product description, recalling firm, reason for recall, hazard classification, or status."
+        },
+        {
+          "name": "get_drug_recall_by_number",
+          "title": "Get FDA drug recall enforcement report by number",
+          "description": "Fetch full FDA drug recall enforcement details, distribution pattern, lot code info, and dates by recall number or event ID."
+        },
+        {
+          "name": "get_drug_recall_stats",
+          "title": "Get FDA drug recall enforcement statistics",
+          "description": "Aggregate FDA drug recall enforcement counts grouped by recalling firm, hazard classification, status, state, or voluntary/mandated."
+        },
+        {
+          "name": "search_recalls_by_classification",
+          "title": "Search FDA drug recalls by hazard class",
+          "description": "Filter FDA drug recall enforcement reports by hazard class (Class I, Class II, Class III) with optional status and keyword filters."
+        },
+        {
+          "name": "search_recalls_by_firm",
+          "title": "Search FDA drug recalls by recalling firm",
+          "description": "Retrieve FDA drug recall enforcement history for a specific pharmaceutical firm, manufacturer, or distributor."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "openfda-cosmetic-adverse-events-mcp",
+      "topic": "OpenFDA Cosmetic Adverse Events",
+      "name": "OpenFDA Cosmetic Adverse Events",
+      "tagline": "Live FDA cosmetic adverse event reports, suspect products, MedDRA reactions, and clinical outcomes.",
+      "knows": [
+        "FDA cosmetic adverse event reports and MoCRA safety surveillance filings",
+        "Suspect and concomitant cosmetic product roles across brands",
+        "MedDRA adverse reaction frequencies and clinical seriousness outcomes",
+        "Patient demographics and report number lookups for cosmetic safety teams"
+      ],
+      "sources": "Official public API at https://api.fda.gov/cosmetic/event.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-cosmetic-adverse-events-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-cosmetic-adverse-events-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Aggregate the top 10 MedDRA adverse reactions reported for cosmetic products",
+        "Search FDA cosmetic adverse event reports involving shampoo with Suspect product role"
+      ],
+      "tools": [
+        {
+          "name": "search_cosmetic_events",
+          "title": "Search FDA cosmetic adverse event reports",
+          "description": "Search OpenFDA cosmetic adverse event reports by product name, MedDRA reaction, clinical outcome, or product role."
+        },
+        {
+          "name": "get_cosmetic_event_by_report_number",
+          "title": "Get FDA cosmetic adverse event by report number",
+          "description": "Fetch full FDA cosmetic adverse event details including suspect products, reactions, outcomes, and patient demographics by report number."
+        },
+        {
+          "name": "get_cosmetic_event_stats",
+          "title": "Get FDA cosmetic adverse event statistics",
+          "description": "Aggregate FDA cosmetic adverse event counts grouped by reaction, outcome, product name, product role, or patient gender."
+        },
+        {
+          "name": "search_cosmetic_events_by_reaction",
+          "title": "Search FDA cosmetic adverse events by reaction",
+          "description": "Filter FDA cosmetic adverse event reports by MedDRA reaction term (e.g. \"Rash\", \"Alopecia\", \"Burning sensation\") with optional product or outcome filter."
+        },
+        {
+          "name": "search_cosmetic_events_by_outcome",
+          "title": "Search FDA cosmetic adverse events by clinical outcome",
+          "description": "Filter FDA cosmetic adverse event reports by clinical seriousness outcome (e.g. \"Hospitalization\", \"Disability\", \"Other Serious or Important Medical Event\")."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "openfda-nsde-drug-packages-mcp",
+      "topic": "OpenFDA NSDE Drug Packages",
+      "name": "OpenFDA NSDE Drug Packages",
+      "tagline": "Live FDA National Drug Code (NDC) SPL Data Elements, package NDCs, marketing dates, dosage forms, and billing units.",
+      "knows": [
+        "FDA National Drug Code (NDC) Structured Product Labeling Data Elements",
+        "10-digit and 11-digit package NDC lookups with marketing start and end dates",
+        "NDA, ANDA, BLA, and OTC monograph citation package traceability",
+        "Pharmacy billing units, dosage forms, and marketing category statistics"
+      ],
+      "sources": "Official public API at https://api.fda.gov/other/nsde.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-nsde-drug-packages-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-nsde-drug-packages-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Look up FDA NSDE marketing dates and billing unit for package NDC 69842-745-60",
+        "Aggregate FDA NSDE drug package counts by marketing category"
+      ],
+      "tools": [
+        {
+          "name": "search_nsde_packages",
+          "title": "Search FDA NSDE drug packages",
+          "description": "Search OpenFDA National Drug Code SPL Data Elements (NSDE) by proprietary name, dosage form, application number, product type, or active status."
+        },
+        {
+          "name": "get_nsde_by_package_ndc",
+          "title": "Get FDA NSDE record by package NDC",
+          "description": "Fetch full FDA NSDE package details including marketing start/end dates, application number, dosage form, and billing unit by 10-digit or 11-digit package NDC."
+        },
+        {
+          "name": "get_nsde_stats",
+          "title": "Get FDA NSDE drug package statistics",
+          "description": "Aggregate FDA NSDE drug package counts grouped by product type, marketing category, dosage form, proprietary name, or billing unit."
+        },
+        {
+          "name": "search_nsde_by_application",
+          "title": "Search FDA NSDE drug packages by application number",
+          "description": "Trace all FDA NSDE drug packages linked to a specific NDA, ANDA, BLA, or OTC monograph citation."
+        },
+        {
+          "name": "search_nsde_by_marketing_category",
+          "title": "Search FDA NSDE drug packages by marketing category",
+          "description": "Filter FDA NSDE drug packages by FDA marketing category (e.g. \"NDA\", \"ANDA\", \"BLA\", \"OTC MONOGRAPH DRUG\") with optional dosage form and active-only filter."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "openfda-substance-registry-mcp",
+      "topic": "OpenFDA Substance Registry",
+      "name": "OpenFDA Substance Registry",
+      "tagline": "Live FDA Global Substance Registration System (GSRS) chemical and biologic substance records, formulas, names, and codes.",
+      "knows": [
+        "FDA Global Substance Registration System (GSRS) chemical and biologic records",
+        "Molecular formulas, molecular weights, SMILES strings, and stereochemistry",
+        "External identifier cross-references including CAS, EINECS, RxNorm, and PubChem",
+        "Substance class aggregations across chemical, protein, polymer, and mixture types"
+      ],
+      "sources": "Official public API at https://api.fda.gov/other/substance.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-substance-registry-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-substance-registry-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Retrieve full FDA GSRS chemical structure and external codes for UNII R16CO5Y76E",
+        "Search FDA GSRS substances with molecular formula C9H8O4"
+      ],
+      "tools": [
+        {
+          "name": "search_substances",
+          "title": "Search FDA GSRS substance registry",
+          "description": "Search OpenFDA Global Substance Registration System (GSRS) chemical and biologic substances by name, UNII, external code, or substance class."
+        },
+        {
+          "name": "get_substance_by_unii",
+          "title": "Get FDA GSRS substance by UNII",
+          "description": "Fetch full FDA GSRS substance record including preferred names, synonyms, chemical structure, and external regulatory codes by 10-character UNII."
+        },
+        {
+          "name": "get_substance_stats",
+          "title": "Get FDA GSRS substance statistics",
+          "description": "Aggregate FDA GSRS substance counts grouped by substance class, external code system, name type, or definition type."
+        },
+        {
+          "name": "search_substances_by_code",
+          "title": "Search FDA GSRS substances by external code",
+          "description": "Look up FDA GSRS substance records by external identifier such as CAS Registry Number, EINECS, RxNorm, or PubChem."
+        },
+        {
+          "name": "search_substances_by_formula",
+          "title": "Search FDA GSRS substances by molecular formula",
+          "description": "Search FDA GSRS chemical substances matching an exact molecular formula (e.g. \"C9H8O4\", \"C8H9NO2\")."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "openfda-unii-identifiers-mcp",
+      "topic": "OpenFDA UNII Identifiers",
+      "name": "OpenFDA UNII Identifiers",
+      "tagline": "Live FDA Unique Ingredient Identifiers (UNII) for pharmaceutical active ingredients, display names, and batch lookup.",
+      "knows": [
+        "Official 10-character FDA Unique Ingredient Identifiers (UNII)",
+        "Active ingredient name to UNII resolution for SPL labeling and formularies",
+        "Batch UNII lookup for up to 10 pharmaceutical ingredient codes per call",
+        "UNII dataset term search and frequency statistics"
+      ],
+      "sources": "Official public API at https://api.fda.gov/other/unii.json, read live at call time. No key.",
+      "hosted_url": "https://openfda-unii-identifiers-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/openfda-unii-identifiers-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Resolve pharmaceutical active ingredient ASPIRIN to its official FDA UNII code",
+        "Look up official FDA UNII metadata for R16CO5Y76E"
+      ],
+      "tools": [
+        {
+          "name": "search_unii_records",
+          "title": "Search FDA UNII records",
+          "description": "Search OpenFDA Unique Ingredient Identifier (UNII) records by pharmaceutical active ingredient name or UNII code."
+        },
+        {
+          "name": "get_unii_by_code",
+          "title": "Get FDA UNII record by code",
+          "description": "Fetch official FDA Unique Ingredient Identifier (UNII) metadata by exact 10-character UNII code."
+        },
+        {
+          "name": "lookup_unii_by_name",
+          "title": "Resolve ingredient name to FDA UNII",
+          "description": "Resolve an exact or partial pharmaceutical active ingredient name to its official FDA UNII identifier(s)."
+        },
+        {
+          "name": "batch_lookup_uniis",
+          "title": "Batch resolve FDA UNII codes",
+          "description": "Resolve up to 10 FDA 10-character UNII codes in a single query for formulary, SPL labeling, and ingredient verification."
+        },
+        {
+          "name": "get_unii_stats",
+          "title": "Get FDA UNII dataset statistics",
+          "description": "Aggregate FDA UNII dataset counts grouped by substance name or UNII code with optional ingredient filter."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "alphafold-protein-structures-mcp",
+      "topic": "AlphaFold Protein Structures",
+      "name": "AlphaFold Protein Structures",
+      "tagline": "Zero-key DeepMind and EMBL-EBI AlphaFold 3D protein structure predictions, pLDDT confidence fractions, PAE links, and mutagenesis annotations.",
+      "knows": [
+        "DeepMind and EMBL-EBI AlphaFold DB API",
+        "3D protein structure predictions",
+        "pLDDT residue confidence scores",
+        "Predicted Aligned Error (PAE) matrices",
+        "AlphaMissense and mutagenesis annotations"
+      ],
+      "sources": "Official public API at https://alphafold.ebi.ac.uk/api/, read live at call time. No key.",
+      "hosted_url": "https://alphafold-protein-structures-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/alphafold-protein-structures-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch the AlphaFold 3D protein structure prediction and global pLDDT score for human TP53 (UniProt P04637)",
+        "Check the pLDDT confidence band fractions and PAE matrix download URLs for UniProt P04637"
+      ],
+      "tools": [
+        {
+          "name": "get_alphafold_prediction",
+          "title": "Get AlphaFold 3D structure prediction",
+          "description": "Fetch AlphaFold 3D protein structure prediction metadata for a UniProt accession (e.g. \"P04637\" for human TP53), including model entry ID, global pLDDT score, organism, and coordinate URLs."
+        },
+        {
+          "name": "get_alphafold_plddt_confidence",
+          "title": "Get AlphaFold pLDDT confidence and PAE",
+          "description": "Retrieve per-model pLDDT confidence breakdown (global score and fractions for very high >90, confident 70-90, low 50-70, very low <50) plus Predicted Aligned Error (PAE) JSON and image URLs."
+        },
+        {
+          "name": "get_alphafold_uniprot_summary",
+          "title": "Get AlphaFold 3D-Beacons UniProt summary",
+          "description": "Fetch 3D-Beacons UniProt summary metadata for a protein in AlphaFold DB, including sequence length, checksum, segment range, coverage, and model links."
+        },
+        {
+          "name": "get_alphafold_mutagenesis_annotations",
+          "title": "Get AlphaFold mutagenesis annotations",
+          "description": "Retrieve experimental mutagenesis annotations mapped to AlphaFold 3D structure residue coordinates for a UniProt accession."
+        },
+        {
+          "name": "get_alphafold_structure_files",
+          "title": "Get AlphaFold structure and PAE file URLs",
+          "description": "Retrieve direct download links for AlphaFold mmCIF, PDB, BinaryCIF, PAE matrix JSON/PNG, pLDDT JSON, MSA, and AlphaMissense substitution CSV files."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "ebi-emdb-cryoem-maps-mcp",
+      "topic": "EBI EMDB Cryo-EM Maps",
+      "name": "EBI EMDB Cryo-EM Maps",
+      "tagline": "Zero-key EMBL-EBI Electron Microscopy Data Bank 3D cryo-EM density maps, voxel metadata, resolution, biological specimens, and experiments.",
+      "knows": [
+        "EMBL-EBI EMDB REST API",
+        "3D cryo-EM density maps and contours",
+        "FSC resolution and reconstruction symmetry",
+        "macromolecular specimen composition",
+        "cryo-EM microscope imaging parameters"
+      ],
+      "sources": "Official public API at https://www.ebi.ac.uk/emdb/api/, read live at call time. No key.",
+      "hosted_url": "https://ebi-emdb-cryoem-maps-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ebi-emdb-cryoem-maps-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Search EMDB cryo-EM density map entries for bacterial RNA polymerase",
+        "Fetch full EMDB metadata, resolution, and fitted PDB IDs for EMD-0001"
+      ],
+      "tools": [
+        {
+          "name": "search_emdb_entries",
+          "title": "Search EMDB cryo-EM entries",
+          "description": "Search Electron Microscopy Data Bank (EMDB) 3D cryo-EM density map entries by keyword, macromolecule, or organism (e.g. \"ribosome\", \"spike glycoprotein\", \"polymerase\")."
+        },
+        {
+          "name": "get_emdb_entry",
+          "title": "Get EMDB cryo-EM entry",
+          "description": "Fetch full EMDB cryo-EM entry metadata including title, release status, resolution in Angstroms, authors, citation, and linked PDB coordinate IDs."
+        },
+        {
+          "name": "get_emdb_map_metadata",
+          "title": "Get EMDB 3D density map metadata",
+          "description": "Retrieve 3D cryo-EM density map file parameters, grid dimensions, voxel spacing, unit cell, axis order, contour levels, and map statistics."
+        },
+        {
+          "name": "get_emdb_sample_specimens",
+          "title": "Get EMDB biological specimen macromolecules",
+          "description": "Retrieve macromolecular subunit composition, theoretical molecular weights, EC numbers, and NCBI taxonomy organisms for an EMDB cryo-EM specimen."
+        },
+        {
+          "name": "get_emdb_experiment_details",
+          "title": "Get EMDB cryo-EM experiment details",
+          "description": "Retrieve cryo-EM structure determination parameters including microscope model, voltage, particle count, point group symmetry, and FSC resolution method."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "hpo-human-phenotypes-mcp",
+      "topic": "HPO Human Phenotypes",
+      "name": "HPO Human Phenotypes",
+      "tagline": "Zero-key Human Phenotype Ontology clinical symptoms, ontology hierarchy, and OMIM or MONDO disease-gene associations.",
+      "knows": [
+        "Jackson Laboratory HPO API",
+        "standardized clinical symptom terms",
+        "HPO parent-child ontology hierarchy",
+        "OMIM, Orphanet, and MONDO disease links",
+        "phenotype-to-human-gene associations"
+      ],
+      "sources": "Official public API at https://ontology.jax.org/api/hp/, read live at call time. No key.",
+      "hosted_url": "https://hpo-human-phenotypes-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/hpo-human-phenotypes-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Search Human Phenotype Ontology terms related to seizure",
+        "Fetch the clinical definition, synonyms, and direct child terms for HPO HP:0001250"
+      ],
+      "tools": [
+        {
+          "name": "search_hpo_terms",
+          "title": "Search HPO clinical phenotype terms",
+          "description": "Search Human Phenotype Ontology (HPO) standardized clinical symptoms and phenotypic abnormalities by keyword or synonym (e.g. \"seizure\", \"arachnodactyly\", \"cardiomyopathy\")."
+        },
+        {
+          "name": "get_hpo_term",
+          "title": "Get HPO phenotype term details",
+          "description": "Fetch full HPO clinical phenotype metadata including name, clinical definition, curator comment, synonyms, xrefs, and descendant count."
+        },
+        {
+          "name": "get_hpo_term_children",
+          "title": "Get HPO child phenotype terms",
+          "description": "List direct child (more specific) clinical phenotype terms under a given HPO term in the ontology hierarchy."
+        },
+        {
+          "name": "get_hpo_term_parents",
+          "title": "Get HPO parent phenotype terms",
+          "description": "List direct parent (broader) clinical phenotype terms above a given HPO term in the ontology hierarchy."
+        },
+        {
+          "name": "get_hpo_term_associations",
+          "title": "Get HPO disease and gene associations",
+          "description": "Retrieve OMIM, Orphanet, and MONDO diseases plus human genes associated with an HPO clinical phenotype term."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "monarch-disease-genomics-mcp",
+      "topic": "Monarch Disease Genomics",
+      "name": "Monarch Disease Genomics",
+      "tagline": "Zero-key Monarch Initiative v3 cross-species disease, clinical phenotype, and gene knowledge graph queries and histopheno profiles.",
+      "knows": [
+        "Monarch Initiative v3 API",
+        "MONDO disease ontology entities",
+        "cross-species gene-to-disease associations",
+        "disease-to-phenotype knowledge graph edges",
+        "organ-system histopheno phenotype profiles"
+      ],
+      "sources": "Official public API at https://api.monarchinitiative.org/v3/api/, read live at call time. No key.",
+      "hosted_url": "https://monarch-disease-genomics-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/monarch-disease-genomics-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch Monarch knowledge graph entity metadata and cross-references for Marfan syndrome (MONDO:0007947)",
+        "Query Monarch disease-to-phenotype associations for MONDO:0007947"
+      ],
+      "tools": [
+        {
+          "name": "search_monarch_entities",
+          "title": "Search Monarch knowledge graph entities",
+          "description": "Search the Monarch Initiative cross-species knowledge graph for diseases (MONDO), genes (HGNC), phenotypes (HP), and model organisms."
+        },
+        {
+          "name": "get_monarch_entity",
+          "title": "Get Monarch knowledge graph entity",
+          "description": "Fetch full Monarch Initiative metadata for a biomedical CURIE (e.g. \"MONDO:0007947\", \"HGNC:11998\", \"HP:0001250\"), including description, synonyms, taxon, and xrefs."
+        },
+        {
+          "name": "get_monarch_associations",
+          "title": "Get Monarch disease-gene-phenotype associations",
+          "description": "Retrieve cross-species biomedical associations (disease-to-phenotype, gene-to-disease, causal genes, modes of inheritance) for a subject or object CURIE."
+        },
+        {
+          "name": "get_monarch_histopheno",
+          "title": "Get Monarch disease histopheno profile",
+          "description": "Retrieve organ-system phenotype distribution counts (skeletal, nervous, eye, cardiovascular, musculature) for a MONDO disease identifier."
+        },
+        {
+          "name": "autocomplete_monarch_terms",
+          "title": "Autocomplete Monarch biomedical terms",
+          "description": "Fast biomedical entity autocomplete across diseases, genes, and phenotypes in the Monarch Initiative knowledge graph."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "cbioportal-cancer-studies-mcp",
+      "topic": "cBioPortal Cancer Studies",
+      "name": "cBioPortal Cancer Studies",
+      "tagline": "Zero-key cBioPortal for Cancer Genomics oncology studies, OncoTree cancer types, molecular alteration profiles, and targeted gene panels.",
+      "knows": [
+        "cBioPortal Cancer Genomics REST API",
+        "TCGA, CPTAC, and MSK oncology studies",
+        "OncoTree cancer type taxonomy",
+        "mutation, GISTIC CNA, and RNA-Seq profiles",
+        "MSK-IMPACT and MSK-ACCESS gene panels"
+      ],
+      "sources": "Official public API at https://www.cbioportal.org/api/, read live at call time. No key.",
+      "hosted_url": "https://cbioportal-cancer-studies-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/cbioportal-cancer-studies-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Search cBioPortal cancer genomics studies related to breast carcinoma",
+        "Fetch sample counts and molecular alteration profiles for cBioPortal study brca_tcga"
+      ],
+      "tools": [
+        {
+          "name": "list_cbioportal_studies",
+          "title": "List or search cBioPortal cancer studies",
+          "description": "List or keyword-search public cBioPortal cancer genomics studies (TCGA, CPTAC, MSK-IMPACT, Genie) with cancer type IDs, sample counts, and reference genomes."
+        },
+        {
+          "name": "get_cbioportal_study",
+          "title": "Get cBioPortal cancer study details",
+          "description": "Fetch full metadata for a specific cBioPortal cancer study (e.g. \"brca_tcga\", \"luad_tcga\"), including sequenced, CNA, and mRNA sample counts, citation, and PMID."
+        },
+        {
+          "name": "list_cbioportal_cancer_types",
+          "title": "List cBioPortal OncoTree cancer types",
+          "description": "List OncoTree cancer types indexed in cBioPortal with cancerTypeId, full name, short name, parent tissue, and color."
+        },
+        {
+          "name": "list_study_molecular_profiles",
+          "title": "List study molecular alteration profiles",
+          "description": "List all molecular alteration profiles (somatic mutations, GISTIC copy-number alterations, mRNA expression, protein RPPA) available in a cBioPortal cancer study."
+        },
+        {
+          "name": "list_cbioportal_gene_panels",
+          "title": "List cBioPortal targeted gene panels",
+          "description": "List targeted oncology sequencing gene panels (such as MSK-IMPACT, MSK-ACCESS, and FoundationOne panels) registered in cBioPortal."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "ecb-euro-reference-fx-mcp",
+      "topic": "ECB Euro Reference FX",
+      "name": "ECB Euro Reference FX",
+      "tagline": "Official European Central Bank daily and monthly EUR reference exchange rates, historical series, and EUR-triangulated currency conversion.",
+      "knows": [
+        "Official European Central Bank daily and monthly EUR reference exchange rates across 30 ISO currencies from data-api.ecb.europa.eu/service/data/EXR/",
+        "Historical daily and monthly EUR FX time series with period min, max, average, and percent change",
+        "Currency conversion between EUR and ECB reference currencies plus cross-currency triangulation via EUR",
+        "Multi-currency performance and high-low spread comparisons against EUR for 2 to 10 currencies",
+        "Complete catalog of 30 official ECB reference currencies with ISO codes, English names, and latest live rates"
+      ],
+      "sources": "Official public API at https://data-api.ecb.europa.eu/service/data/EXR/, read live at call time. No key.",
+      "hosted_url": "https://ecb-euro-reference-fx-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/ecb-euro-reference-fx-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch the latest official ECB daily EUR reference exchange rates for USD, GBP, JPY, and CHF",
+        "Convert 25000 USD to GBP using the latest official ECB EUR reference rates"
+      ],
+      "tools": [
+        {
+          "name": "get_ecb_latest_rates",
+          "title": "Get ECB latest EUR reference rates",
+          "description": "Fetch latest official European Central Bank daily EUR reference exchange rates for major or specified ISO currencies."
+        },
+        {
+          "name": "get_ecb_rate_history",
+          "title": "Get ECB EUR rate history",
+          "description": "Fetch daily or monthly ECB EUR reference rate time series for a currency with period min, max, average, and percent change."
+        },
+        {
+          "name": "convert_ecb_currency",
+          "title": "Convert currency using ECB rates",
+          "description": "Convert an amount between EUR and any ECB reference currency, or cross-convert two currencies via EUR triangulation."
+        },
+        {
+          "name": "compare_ecb_currencies",
+          "title": "Compare ECB currency performance",
+          "description": "Compare period percent change and high-low spread of 2 to 10 currencies against EUR over recent daily or monthly observations."
+        },
+        {
+          "name": "list_ecb_supported_currencies",
+          "title": "List ECB supported currencies",
+          "description": "List all official ECB reference exchange rate currencies with ISO codes, names, and latest available EUR rates."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "norges-bank-nordic-fx-mcp",
+      "topic": "Norges Bank Nordic FX",
+      "name": "Norges Bank Nordic FX",
+      "tagline": "Official Norges Bank Norwegian Krone (NOK) and Nordic central bank exchange rates, UNIT_MULT-normalized conversion, and Nordic cross-rate matrices.",
+      "knows": [
+        "Official Norges Bank NOK spot exchange rates from data.norges-bank.no/api/data/EXR/ with automatic UNIT_MULT normalization",
+        "Business-day and monthly Norges Bank NOK exchange rate history with period min, max, average, and percent change",
+        "Unit-normalized currency conversion between NOK and published currencies including 100-unit quotes such as JPY and HUF",
+        "Live Nordic treasury FX cross-rate matrix covering NOK, SEK, DKK, ISK, EUR, USD, and GBP",
+        "Complete Norges Bank EXR currency catalog with English names, unit multipliers, and latest NOK spot rates"
+      ],
+      "sources": "Official public API at https://data.norges-bank.no/api/data/EXR/, read live at call time. No key.",
+      "hosted_url": "https://norges-bank-nordic-fx-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/norges-bank-nordic-fx-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Get the latest official Norges Bank NOK exchange rates for EUR, USD, SEK, DKK, and JPY normalized per 1 unit",
+        "Build a live Nordic FX cross-rate matrix for NOK, SEK, DKK, ISK, EUR, USD, and GBP"
+      ],
+      "tools": [
+        {
+          "name": "get_norges_bank_latest_rates",
+          "title": "Get Norges Bank latest NOK rates",
+          "description": "Fetch latest official Norges Bank NOK spot exchange rates, normalized by UNIT_MULT to exact NOK per 1 unit."
+        },
+        {
+          "name": "get_norges_bank_rate_history",
+          "title": "Get Norges Bank NOK rate history",
+          "description": "Fetch business-day or monthly Norges Bank NOK exchange rate history for a currency with period statistics."
+        },
+        {
+          "name": "convert_nok_currency",
+          "title": "Convert currency using Norges Bank rates",
+          "description": "Convert an amount between NOK and any Norges Bank published currency, adjusting automatically for 100-unit quotes like JPY or HUF."
+        },
+        {
+          "name": "get_nordic_fx_cross_matrix",
+          "title": "Get Nordic FX cross-rate matrix",
+          "description": "Compute a live Nordic treasury cross-rate matrix (default NOK, SEK, DKK, ISK, EUR, USD, GBP) from official Norges Bank spot rates."
+        },
+        {
+          "name": "list_norges_bank_currencies",
+          "title": "List Norges Bank currencies",
+          "description": "List all currencies published in the Norges Bank EXR feed with English names, unit multipliers, and latest NOK spot rates."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "nbp-poland-fx-gold-mcp",
+      "topic": "NBP Poland FX & Gold",
+      "name": "NBP Poland FX & Gold",
+      "tagline": "Official National Bank of Poland (NBP) FX tables A, B, and C, PLN currency conversion, and official NBP gold price series.",
+      "knows": [
+        "Official National Bank of Poland FX Table A daily mid-rates, Table B weekly mid-rates, and Table C daily bid/ask rates with spread bps",
+        "Historical NBP PLN exchange rate time series over the last N trading days or custom date ranges",
+        "Currency conversion between PLN and NBP Table A currencies using official daily mid-rates",
+        "Latest official NBP gold price in PLN per gram with computed PLN, USD, and EUR per troy ounce",
+        "Historical NBP gold price series in PLN per gram and troy ounce with min, max, average, and percent change"
+      ],
+      "sources": "Official public API at https://api.nbp.pl/api/, read live at call time. No key.",
+      "hosted_url": "https://nbp-poland-fx-gold-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/nbp-poland-fx-gold-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch the latest official NBP Table C buy and sell rates and bid-ask spreads for USD, EUR, GBP, and CHF",
+        "Get the latest official National Bank of Poland gold price in PLN per gram and implied USD per troy ounce"
+      ],
+      "tools": [
+        {
+          "name": "get_nbp_exchange_table",
+          "title": "Get NBP exchange rate table",
+          "description": "Fetch the latest official National Bank of Poland FX table A (daily mid), B (weekly mid), or C (daily bid/ask buy-sell)."
+        },
+        {
+          "name": "get_nbp_currency_history",
+          "title": "Get NBP currency history",
+          "description": "Fetch historical NBP PLN exchange rates for a currency over the last N trading days or an explicit YYYY-MM-DD date range."
+        },
+        {
+          "name": "convert_pln_currency",
+          "title": "Convert currency using NBP rates",
+          "description": "Convert an amount between PLN and any NBP Table A currency, or cross-convert two currencies via PLN."
+        },
+        {
+          "name": "get_nbp_gold_price",
+          "title": "Get NBP official gold price",
+          "description": "Fetch the latest official National Bank of Poland gold price in PLN per gram, plus PLN, USD, and EUR per troy ounce."
+        },
+        {
+          "name": "get_nbp_gold_history",
+          "title": "Get NBP gold price history",
+          "description": "Fetch historical NBP official gold prices in PLN/g and PLN/troy oz over the last N publications or a date range."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "bcb-brazil-ptax-fx-mcp",
+      "topic": "BCB Brazil PTAX FX",
+      "name": "BCB Brazil PTAX FX",
+      "tagline": "Central Bank of Brazil (BCB) official PTAX FX buy and sell settlement rates, BRL conversions, and bid-ask spread analysis.",
+      "knows": [
+        "Official Central Bank of Brazil PTAX currency catalog from olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/",
+        "Official USD/BRL PTAX closing buy, sell, midpoint, and bid-ask spread in basis points",
+        "Multi-currency BCB PTAX BRL buy and sell settlement rates and USD parity for EUR, GBP, JPY, CHF, CAD, and AUD",
+        "BRL currency conversion using official PTAX buy, sell, or midpoint closing settlement rates",
+        "Multi-day PTAX trend, period percent change, and average bid-ask spread analysis in basis points"
+      ],
+      "sources": "Official public APIs at https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/, https://brasilapi.com.br/api/cambio/v1/, read live at call time. No key.",
+      "hosted_url": "https://bcb-brazil-ptax-fx-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/bcb-brazil-ptax-fx-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch the latest official Central Bank of Brazil USD/BRL PTAX closing buy and sell settlement rates",
+        "Convert 50000 USD to BRL using the latest official BCB PTAX closing sell rate"
+      ],
+      "tools": [
+        {
+          "name": "list_bcb_ptax_currencies",
+          "title": "List BCB PTAX currencies",
+          "description": "List all official foreign currencies published by the Central Bank of Brazil PTAX OData service."
+        },
+        {
+          "name": "get_bcb_usd_ptax",
+          "title": "Get BCB USD/BRL PTAX rates",
+          "description": "Fetch latest or historical official BCB USD/BRL PTAX closing buy, sell, midpoint, and spread (bps) settlement rates."
+        },
+        {
+          "name": "get_bcb_currency_ptax",
+          "title": "Get BCB currency PTAX rates",
+          "description": "Fetch official BCB PTAX BRL buy/sell rates and USD parity for any PTAX currency with bulletin filtering."
+        },
+        {
+          "name": "convert_brl_ptax",
+          "title": "Convert currency using BCB PTAX",
+          "description": "Convert an amount between BRL and USD or any BCB PTAX currency using official buy, sell, or midpoint closing rates."
+        },
+        {
+          "name": "get_bcb_ptax_spread_analysis",
+          "title": "Analyze BCB PTAX trend and spread",
+          "description": "Analyze closing BCB PTAX rate trends, min/max, percent change, and average bid-ask spread in bps over a lookback window."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "riksbank-sweden-rates-mcp",
+      "topic": "Riksbank Sweden Rates",
+      "name": "Riksbank Sweden Rates",
+      "tagline": "Sveriges Riksbank official Swedish policy rates, SEK exchange rates, official FX cross rates, and SWEA series catalog search.",
+      "knows": [
+        "Official Sveriges Riksbank monetary policy, deposit, lending, liquidity facility, and reference rates from api.riksbank.se/swea/v1/",
+        "Latest official Riksbank SEK exchange rates for USD, EUR, GBP, NOK, DKK, CHF, JPY, CNY, and PLN",
+        "Historical daily observations for any Sveriges Riksbank SWEA interest rate, bond yield, or FX series",
+        "Official Riksbank cross exchange rates between any two SEK FX series over a date window",
+        "Live catalog search across active and historical Sveriges Riksbank SWEA data series"
+      ],
+      "sources": "Official public API at https://api.riksbank.se/swea/v1/, read live at call time. No key.",
+      "hosted_url": "https://riksbank-sweden-rates-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/riksbank-sweden-rates-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch the latest Sveriges Riksbank official policy rate, deposit rate, and lending rate",
+        "Get the latest Riksbank official SEK FX rates for USD, EUR, NOK, and DKK"
+      ],
+      "tools": [
+        {
+          "name": "get_riksbank_policy_rates",
+          "title": "Get Riksbank policy and key rates",
+          "description": "Fetch latest official Sveriges Riksbank policy rate, deposit rate, lending rate, liquidity facility rate, and reference rate."
+        },
+        {
+          "name": "get_riksbank_sek_fx_rates",
+          "title": "Get Riksbank SEK FX rates",
+          "description": "Fetch latest official Sveriges Riksbank SEK exchange rates for major currencies or specified ISO codes/series IDs."
+        },
+        {
+          "name": "get_riksbank_series_history",
+          "title": "Get Riksbank SWEA series history",
+          "description": "Fetch historical observations for any Riksbank SWEA series ID over a date range or lookback window with min, max, and average."
+        },
+        {
+          "name": "get_riksbank_cross_rate",
+          "title": "Get Riksbank official FX cross rate",
+          "description": "Fetch official Riksbank cross exchange rates between two SEK FX series (e.g. SEKUSDPMI and SEKEURPMI)."
+        },
+        {
+          "name": "search_riksbank_series",
+          "title": "Search Riksbank SWEA series catalog",
+          "description": "Search and filter Sveriges Riksbank SWEA interest rate, bond yield, and FX series by keyword and active status."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "deribit-crypto-options-vol-mcp",
+      "topic": "Deribit Crypto Options Vol",
+      "name": "Deribit Crypto Options Vol",
+      "tagline": "Live Deribit institutional BTC and ETH options index prices, DVOL volatility index, perpetual funding rates, and derivatives book summaries.",
+      "knows": [
+        "Live Deribit composite spot index prices and estimated delivery prices for BTC, ETH, and SOL",
+        "Deribit DVOL 30-day forward-looking implied volatility index OHLC series",
+        "Live Deribit perpetual, futures, and options instrument tickers with mark price, IV, and open interest",
+        "Historical 1-hour and 8-hour perpetual funding rates with annualized APR",
+        "Active Deribit options and futures book summaries ranked by open interest or 24h volume"
+      ],
+      "sources": "Official public API at https://www.deribit.com/api/v2/public/, read live at call time. No key.",
+      "hosted_url": "https://deribit-crypto-options-vol-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/deribit-crypto-options-vol-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch the live Deribit BTC/USD composite index price and estimated delivery price.",
+        "Pull the last 24 hours of Deribit BTC DVOL implied volatility index candles."
+      ],
+      "tools": [
+        {
+          "name": "get_deribit_index_price",
+          "title": "Get Deribit index price",
+          "description": "Fetch the live Deribit composite spot index price and estimated delivery price for institutional benchmarks like btc_usd or eth_usd."
+        },
+        {
+          "name": "get_deribit_volatility_index",
+          "title": "Get Deribit DVOL volatility index",
+          "description": "Fetch Deribit DVOL 30-day forward-looking implied volatility index OHLC data for BTC or ETH."
+        },
+        {
+          "name": "get_deribit_ticker",
+          "title": "Get Deribit instrument ticker",
+          "description": "Retrieve live Deribit ticker data for a perpetual, future, or option instrument including mark price, index price, open interest, funding, and mark IV."
+        },
+        {
+          "name": "get_deribit_funding_history",
+          "title": "Get Deribit perpetual funding history",
+          "description": "Fetch historical hourly and 8-hour perpetual funding rates on Deribit with annualized APR and average rate."
+        },
+        {
+          "name": "get_deribit_book_summary",
+          "title": "Get Deribit options and futures book summary",
+          "description": "List active Deribit options or futures contracts for a currency, ranked by open interest or 24h volume with mark IV and prices."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "okx-spot-derivatives-mcp",
+      "topic": "OKX Spot Derivatives",
+      "name": "OKX Spot Derivatives",
+      "tagline": "Live OKX spot and perpetual swap tickers, orderbook depth, candlestick bars, funding rates, and top volume markets.",
+      "knows": [
+        "Live OKX spot and perpetual swap tickers with bid, ask, spread in bps, and 24h volume",
+        "Real-time OKX orderbook depth levels and bid/ask volume imbalance",
+        "OKX OHLCV candlestick bars across intervals from 1 minute to 1 week",
+        "Current and next OKX perpetual swap funding rates with annualized APR",
+        "Top OKX spot, swap, and futures markets ranked by 24h quote volume"
+      ],
+      "sources": "Official public APIs at https://www.okx.com/api/v5/market/, https://www.okx.com/api/v5/public/funding-rate, read live at call time. No key.",
+      "hosted_url": "https://okx-spot-derivatives-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/okx-spot-derivatives-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch the live OKX BTC-USDT spot ticker with spread in basis points and 24h volume.",
+        "Check the current OKX BTC-USDT-SWAP perpetual funding rate and annualized APR."
+      ],
+      "tools": [
+        {
+          "name": "get_okx_ticker",
+          "title": "Get OKX live ticker",
+          "description": "Fetch live OKX spot or perpetual swap ticker including last price, best bid, best ask, spread in basis points, 24h high/low, and volume."
+        },
+        {
+          "name": "get_okx_orderbook",
+          "title": "Get OKX orderbook depth",
+          "description": "Retrieve top bid and ask levels from the live OKX orderbook along with spread in bps and bid/ask volume imbalance."
+        },
+        {
+          "name": "get_okx_candles",
+          "title": "Get OKX candlestick bars",
+          "description": "Fetch OHLCV candlestick bars for an OKX spot or perpetual swap instrument."
+        },
+        {
+          "name": "get_okx_funding_rate",
+          "title": "Get OKX perpetual funding rate",
+          "description": "Fetch the live OKX perpetual swap funding rate, annualized APR, min/max bounds, and next funding timestamp."
+        },
+        {
+          "name": "list_okx_top_markets",
+          "title": "List OKX top markets by volume",
+          "description": "Rank active OKX spot, perpetual swap, or futures markets by 24h quote volume with optional symbol search."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "kucoin-crypto-markets-mcp",
+      "topic": "KuCoin Crypto Markets",
+      "name": "KuCoin Crypto Markets",
+      "tagline": "Live KuCoin crypto market tickers, 24h volume leaders, orderbook snapshots, 24h market stats, and OHLCV klines.",
+      "knows": [
+        "Live KuCoin level-1 tickers with last trade price, size, best bid, best ask, and spread in bps",
+        "KuCoin 24-hour market statistics including high, low, volume, quote turnover, and average price",
+        "Active KuCoin spot markets ranked by 24h quote turnover with quote currency filters",
+        "Top 20 level-2 bid and ask orderbook snapshots with bid/ask volume imbalance",
+        "KuCoin OHLCV kline candlesticks from 1-minute to 1-week intervals"
+      ],
+      "sources": "Official public API at https://api.kucoin.com/api/v1/market/, read live at call time. No key.",
+      "hosted_url": "https://kucoin-crypto-markets-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/kucoin-crypto-markets-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch the live KuCoin BTC-USDT level-1 ticker and spread in basis points.",
+        "Show the top 10 USDT pairs on KuCoin ranked by 24h quote turnover."
+      ],
+      "tools": [
+        {
+          "name": "get_kucoin_ticker",
+          "title": "Get KuCoin live ticker",
+          "description": "Fetch live KuCoin level-1 ticker including last trade price, size, best bid, best ask, and spread in basis points."
+        },
+        {
+          "name": "get_kucoin_24h_stats",
+          "title": "Get KuCoin 24h market stats",
+          "description": "Fetch KuCoin 24-hour market statistics including high, low, volume, quote turnover, average price, and 24h percent change."
+        },
+        {
+          "name": "get_kucoin_top_volume_markets",
+          "title": "Get KuCoin top volume markets",
+          "description": "Rank KuCoin spot markets by 24h quote turnover with optional quote currency and symbol keyword filters."
+        },
+        {
+          "name": "get_kucoin_orderbook",
+          "title": "Get KuCoin orderbook snapshot",
+          "description": "Retrieve up to 20 top bid and ask levels from the live KuCoin orderbook with spread in bps and bid/ask volume imbalance."
+        },
+        {
+          "name": "get_kucoin_klines",
+          "title": "Get KuCoin OHLCV klines",
+          "description": "Fetch OHLCV candlestick bars for a KuCoin trading pair across minute, hourly, daily, or weekly intervals."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "bybit-market-tickers-mcp",
+      "topic": "Bybit Market Tickers",
+      "name": "Bybit Market Tickers",
+      "tagline": "Live Bybit spot and linear perpetual tickers, orderbook depth, klines, open interest history, and funding rates.",
+      "knows": [
+        "Live Bybit spot, linear, and inverse tickers with mark price, index price, open interest, and 24h turnover",
+        "Real-time Bybit orderbook depth with spread in bps and bid/ask volume imbalance",
+        "Bybit OHLCV kline candlesticks from 1-minute to 1-week intervals",
+        "Historical Bybit open interest time series and percent change for perpetual contracts",
+        "Historical settled Bybit perpetual funding rates with annualized APR"
+      ],
+      "sources": "Official public API at https://api.bybit.com/v5/market/, read live at call time. No key.",
+      "hosted_url": "https://bybit-market-tickers-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/bybit-market-tickers-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Fetch the live Bybit linear perpetual ticker for BTCUSDT with open interest and funding rate.",
+        "Pull the last 12 hourly open interest data points for ETHUSDT on Bybit."
+      ],
+      "tools": [
+        {
+          "name": "get_bybit_tickers",
+          "title": "Get Bybit live tickers",
+          "description": "Fetch live Bybit spot, linear perpetual, or inverse contract tickers including last price, mark price, index price, open interest, funding rate, and 24h turnover."
+        },
+        {
+          "name": "get_bybit_orderbook",
+          "title": "Get Bybit orderbook depth",
+          "description": "Retrieve top bid and ask levels from the live Bybit orderbook along with spread in bps and bid/ask volume imbalance."
+        },
+        {
+          "name": "get_bybit_klines",
+          "title": "Get Bybit OHLCV klines",
+          "description": "Fetch OHLCV candlestick bars for a Bybit spot, linear, or inverse symbol."
+        },
+        {
+          "name": "get_bybit_open_interest",
+          "title": "Get Bybit open interest history",
+          "description": "Fetch historical open interest series and percent change for a Bybit linear or inverse perpetual contract."
+        },
+        {
+          "name": "get_bybit_funding_history",
+          "title": "Get Bybit perpetual funding history",
+          "description": "Fetch historical settled funding rates and annualized APR for a Bybit linear or inverse perpetual contract."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "blockcypher-blockchain-api-mcp",
+      "topic": "BlockCypher Blockchain API",
+      "name": "BlockCypher Blockchain API",
+      "tagline": "Live BlockCypher Bitcoin, Litecoin, Dogecoin, and Dash chain height, fee estimates, blocks, transactions, and address balances.",
+      "knows": [
+        "Live chain height, latest block hash, peer count, and unconfirmed mempool count for BTC, LTC, DOGE, and DASH",
+        "High, medium, and low priority fee estimates in sat/kB and sat/vB with standard transaction fee totals",
+        "Block header and summary inspection by height or 64-character hash including total output and fees",
+        "Transaction lookup by hash with confirmations, inputs, outputs, fees, and participating addresses",
+        "Confirmed, unconfirmed, and final address balance queries across UTXO networks"
+      ],
+      "sources": "Official public API at https://api.blockcypher.com/v1/, read live at call time. No key.",
+      "hosted_url": "https://blockcypher-blockchain-api-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/blockcypher-blockchain-api-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check live Bitcoin chain height, unconfirmed mempool count, and high/medium/low fees via BlockCypher.",
+        "Estimate BTC transaction fees in sat/vB and total satoshis for a 220 vByte transaction."
+      ],
+      "tools": [
+        {
+          "name": "get_blockcypher_chain_info",
+          "title": "Get BlockCypher chain status",
+          "description": "Fetch live blockchain height, latest block hash, peer count, unconfirmed mempool count, and fee rates for Bitcoin, Litecoin, Dogecoin, or Dash."
+        },
+        {
+          "name": "get_blockcypher_fee_estimates",
+          "title": "Get BlockCypher fee estimates",
+          "description": "Estimate high, medium, and low priority transaction fees in sat/kB, sat/vB, and total satoshis for a given transaction virtual size."
+        },
+        {
+          "name": "get_blockcypher_block",
+          "title": "Get BlockCypher block details",
+          "description": "Inspect a block by height or 64-char hash including total output value, miner fees, size, tx count, and sample transaction hashes."
+        },
+        {
+          "name": "get_blockcypher_transaction",
+          "title": "Get BlockCypher transaction details",
+          "description": "Look up a transaction by its 64-character hex hash to inspect confirmations, total value, fees, size, and participating addresses."
+        },
+        {
+          "name": "get_blockcypher_address_balance",
+          "title": "Get BlockCypher address balance",
+          "description": "Retrieve confirmed, unconfirmed, and final balance plus total received, total sent, and transaction count for a BTC, LTC, DOGE, or DASH address."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "workspace-saas-status-mcp",
+      "topic": "Workspace SaaS Status",
+      "name": "Workspace SaaS Status",
+      "tagline": "Unified live operational status, component health, and incident feeds for Slack, Zoom, Figma, and Notion.",
+      "knows": [
+        "Slack Status",
+        "Zoom Status",
+        "Figma Status",
+        "Notion Status",
+        "Enterprise SaaS Reliability"
+      ],
+      "sources": "Official public APIs at https://slack-status.com/api/v2.0.0/current, https://status.zoom.us/api/v2/summary.json, https://status.figma.com/api/v2/summary.json, https://www.notion-status.com/api/v2/summary.json, read live at call time. No key.",
+      "hosted_url": "https://workspace-saas-status-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/workspace-saas-status-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check live operational status across Slack, Zoom, Figma, and Notion and summarize any active incidents or maintenance windows.",
+        "List all degraded or non-operational Zoom components and upcoming scheduled maintenance windows."
+      ],
+      "tools": [
+        {
+          "name": "get_workspace_status_overview",
+          "title": "Get workspace status overview",
+          "description": "Fetch unified live operational status, degraded component counts, active incidents, and fleet risk across Slack, Zoom, Figma, and Notion."
+        },
+        {
+          "name": "get_provider_components",
+          "title": "Get provider components",
+          "description": "List and filter live service components for Slack, Zoom, Figma, or Notion by operational state or keyword."
+        },
+        {
+          "name": "get_active_incidents",
+          "title": "Get active incidents",
+          "description": "Retrieve currently active or unresolved incidents across Slack, Zoom, Figma, and Notion with impact and latest update."
+        },
+        {
+          "name": "get_recent_incident_history",
+          "title": "Get recent incident history",
+          "description": "Fetch recent resolved and active incident history across Slack, Zoom, Figma, and Notion sorted by latest update."
+        },
+        {
+          "name": "get_scheduled_maintenances",
+          "title": "Get scheduled maintenances",
+          "description": "List upcoming and in-progress scheduled maintenance windows across Zoom, Figma, and Notion."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "cloud-data-status-mcp",
+      "topic": "Cloud Data Status",
+      "name": "Cloud Data Status",
+      "tagline": "Unified live operational status, regional component health, and incidents for Snowflake, MongoDB Atlas, and Shopify.",
+      "knows": [
+        "Snowflake Status",
+        "MongoDB Atlas Status",
+        "Shopify Status",
+        "Cloud Data Reliability",
+        "Ecommerce Uptime"
+      ],
+      "sources": "Official public APIs at https://status.snowflake.com/api/v2/summary.json, https://status.cloud.mongodb.com/api/v2/summary.json, https://www.shopifystatus.com/api/v2/summary.json, read live at call time. No key.",
+      "hosted_url": "https://cloud-data-status-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/cloud-data-status-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Assess ETL data pipeline risk across Snowflake, MongoDB Atlas, and Shopify for AWS regions before running tonight's backfill.",
+        "Check for any active incidents or degraded checkout components on Shopify and MongoDB Atlas."
+      ],
+      "tools": [
+        {
+          "name": "get_cloud_data_status_overview",
+          "title": "Get cloud data status overview",
+          "description": "Fetch unified live operational status, degraded component counts, active incidents, and data-plane risk across Snowflake, MongoDB Atlas, and Shopify."
+        },
+        {
+          "name": "get_provider_components",
+          "title": "Get provider components",
+          "description": "Inspect and filter live regional or service components for Snowflake, MongoDB Atlas, or Shopify by status or keyword."
+        },
+        {
+          "name": "get_active_incidents",
+          "title": "Get active incidents",
+          "description": "Retrieve currently active or unresolved incidents across Snowflake, MongoDB Atlas, and Shopify with impact and latest update."
+        },
+        {
+          "name": "get_recent_incident_history",
+          "title": "Get recent incident history",
+          "description": "Fetch recent resolved and active incident history across Snowflake, MongoDB Atlas, and Shopify sorted by latest update."
+        },
+        {
+          "name": "assess_data_pipeline_risk",
+          "title": "Assess data pipeline risk",
+          "description": "Synthesize live operational health across Snowflake, MongoDB Atlas, and Shopify into an ETL and commerce continuity risk assessment."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "paas-hosting-status-mcp",
+      "topic": "PaaS Hosting Status",
+      "name": "PaaS Hosting Status",
+      "tagline": "Unified live operational status, edge component health, and incidents for Render, Fly.io, Netlify, and Docker.",
+      "knows": [
+        "Render Status",
+        "Fly.io Status",
+        "Netlify Status",
+        "Docker Status",
+        "PaaS Hosting Uptime"
+      ],
+      "sources": "Official public APIs at https://status.render.com/api/v2/summary.json, https://status.flyio.net/api/v2/summary.json, https://www.netlifystatus.com/api/v2/summary.json, https://www.dockerstatus.com/api/v2/summary.json, read live at call time. No key.",
+      "hosted_url": "https://paas-hosting-status-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/paas-hosting-status-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Run a deployment readiness check across Render, Fly.io, Netlify, and Docker and tell me if we are GO or HOLD.",
+        "Inspect Docker Hub Registry and Netlify Edge components and show the 5 most recent incidents."
+      ],
+      "tools": [
+        {
+          "name": "get_paas_status_overview",
+          "title": "Get PaaS status overview",
+          "description": "Fetch unified live operational status, degraded component counts, active incidents, and deployment readiness across Render, Fly.io, Netlify, and Docker."
+        },
+        {
+          "name": "get_provider_components",
+          "title": "Get provider components",
+          "description": "List and filter live infrastructure components for Render, Fly.io, Netlify, or Docker by status or keyword."
+        },
+        {
+          "name": "get_active_incidents",
+          "title": "Get active incidents",
+          "description": "Retrieve currently active or unresolved incidents across Render, Fly.io, Netlify, and Docker with impact and latest update."
+        },
+        {
+          "name": "get_recent_incident_history",
+          "title": "Get recent incident history",
+          "description": "Fetch recent resolved and active incident history across Render, Fly.io, Netlify, and Docker sorted by latest update."
+        },
+        {
+          "name": "check_deployment_readiness",
+          "title": "Check deployment readiness",
+          "description": "Evaluate live platform health across Render, Fly.io, Netlify, and Docker and return a GO, CAUTION, or HOLD release recommendation."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "community-platform-status-mcp",
+      "topic": "Community Platform Status",
+      "name": "Community Platform Status",
+      "tagline": "Unified live operational status, component health, and incident history for Discord and Reddit.",
+      "knows": [
+        "Discord Status",
+        "Reddit Status",
+        "Community Platform Uptime",
+        "Incident Monitoring",
+        "API Reliability"
+      ],
+      "sources": "Official public APIs at https://discordstatus.com/api/v2/summary.json, https://www.redditstatus.com/api/v2/summary.json, read live at call time. No key.",
+      "hosted_url": "https://community-platform-status-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/community-platform-status-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Check live operational status and bot API readiness across Discord and Reddit.",
+        "List recent minor or major incidents on Discord and Reddit and inspect Discord Gateway component health."
+      ],
+      "tools": [
+        {
+          "name": "get_community_status_overview",
+          "title": "Get community status overview",
+          "description": "Fetch unified live operational status, degraded component counts, active incidents, and maintenance counts across Discord and Reddit."
+        },
+        {
+          "name": "get_provider_components",
+          "title": "Get provider components",
+          "description": "Inspect and filter live subsystems for Discord or Reddit (such as API, Gateway, Voice, Desktop Web, Mobile Apps) by status or keyword."
+        },
+        {
+          "name": "get_active_incidents",
+          "title": "Get active incidents",
+          "description": "Retrieve currently active or unresolved incidents across Discord and Reddit with severity, affected components, and latest update."
+        },
+        {
+          "name": "get_recent_incident_history",
+          "title": "Get recent incident history",
+          "description": "Fetch recent incident history for Discord and Reddit with optional provider and impact severity filters."
+        },
+        {
+          "name": "assess_community_bot_and_api_health",
+          "title": "Assess community bot and API health",
+          "description": "Analyze live API, gateway, media, and web subsystem health across Discord and Reddit to score bot and webhook readiness."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
+    },
+    {
+      "repo": "open-meteo-climate-projections-mcp",
+      "topic": "Open-Meteo Climate Projections",
+      "name": "Open-Meteo Climate Projections",
+      "tagline": "CMIP6 multi-decade climate risk projections (1950-2050) for ESG reporting, physical risk, and insurance underwriting.",
+      "knows": [
+        "CMIP6 Climate Models",
+        "Physical Climate Risk",
+        "ESG Reporting",
+        "Insurance Underwriting",
+        "Heatwave and Flood Projections"
+      ],
+      "sources": "Official public API at https://climate-api.open-meteo.com/v1/climate, read live at call time. No key.",
+      "hosted_url": "https://open-meteo-climate-projections-mcp.lipmichal.workers.dev/mcp",
+      "repo_url": "https://github.com/theluckystrike/open-meteo-climate-projections-mcp",
+      "npm": null,
+      "money_site": null,
+      "prompts": [
+        "Score ESG physical climate risk for Miami (25.76, -80.19) for the 2041-2050 horizon using EC_Earth3P_HR.",
+        "Compare 1981-1990 baseline climate against 2041-2050 projections for Phoenix (33.45, -112.07) and report warming delta and extreme heat days."
+      ],
+      "tools": [
+        {
+          "name": "get_daily_climate_projections",
+          "title": "Get daily climate projections",
+          "description": "Fetch daily CMIP6 climate projections (mean/max/min temperature, precipitation, humidity, max wind) for any WGS84 site between 1950 and 2050."
+        },
+        {
+          "name": "compare_climate_decades",
+          "title": "Compare climate decades",
+          "description": "Compare a historical baseline period (e.g. 1981-1990) against a future projection window (e.g. 2041-2050) to compute warming delta and precipitation change."
+        },
+        {
+          "name": "get_multi_model_climate_ensemble",
+          "title": "Get multi-model climate ensemble",
+          "description": "Query multiple CMIP6 high-resolution models simultaneously and return ensemble mean, min, max, and inter-model spread."
+        },
+        {
+          "name": "assess_extreme_heat_and_precipitation_risk",
+          "title": "Assess extreme heat and precipitation risk",
+          "description": "Calculate annualized heatwave days, tropical nights, frost days, and heavy precipitation frequency for a target multi-year window."
+        },
+        {
+          "name": "score_esg_physical_climate_risk",
+          "title": "Score ESG physical climate risk",
+          "description": "Synthesize projected warming delta, extreme heat exposure, heavy rainfall intensity, and peak wind into a 0-100 ESG and TCFD physical risk score."
+        }
+      ],
+      "tools_checked": "2026-12-06",
+      "added": "2026-12-06"
     }
   ]
 }
